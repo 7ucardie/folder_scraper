@@ -1,0 +1,1228 @@
+{
+ "name": "Aldi",
+ "ok": true,
+ "source": "https://www.aldi.nl/aanbiedingen.html",
+ "scraped": "2026-12-01",
+ "validFrom": "2026-11-30",
+ "validUntil": "2026-12-06",
+ "validUntilGuessed": false,
+ "pages": 35,
+ "offers": [
+  {
+   "product": "Groene kiwi",
+   "size": "1 kg",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": 3.65,
+   "note": "-34%"
+  },
+  {
+   "product": "Conferencing",
+   "size": "1 kg",
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": 1.79,
+   "note": "-27%"
+  },
+  {
+   "product": "Wortels",
+   "size": "1 kg",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": 1.39,
+   "note": "-28%"
+  },
+  {
+   "product": "Aubergine",
+   "size": "per stuk",
+   "deal": null,
+   "price": 0.65,
+   "normalPrice": 0.89,
+   "note": "-27%"
+  },
+  {
+   "product": "Courgette",
+   "size": "per stuk",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Wortels",
+   "size": "1 kg",
+   "deal": "28% korting",
+   "price": 0.99,
+   "normalPrice": 1.39,
+   "note": null
+  },
+  {
+   "product": "Aubergine",
+   "size": null,
+   "deal": "27% korting",
+   "price": 0.65,
+   "normalPrice": 0.89,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Courgette",
+   "size": null,
+   "deal": "0% korting",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Spruiten",
+   "size": "750 g",
+   "deal": "37% korting",
+   "price": 1.19,
+   "normalPrice": 1.89,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Gesneden",
+   "size": "400 g",
+   "deal": "17% korting",
+   "price": 1.39,
+   "normalPrice": 1.69,
+   "note": null
+  },
+  {
+   "product": "Stoofvlees",
+   "size": "500 g",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Schoudersteak",
+   "size": null,
+   "deal": null,
+   "price": 5.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Ovenschotel kip tomaat-mozzarella of kerrie",
+   "size": "400 g",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "GOLDEN SEAFOOD Pangasiusfilets",
+   "size": "2 stuks, 230 g",
+   "deal": "25%",
+   "price": 2.79,
+   "normalPrice": 3.72,
+   "note": null
+  },
+  {
+   "product": "Boterham",
+   "size": "200 g",
+   "deal": null,
+   "price": 1.39,
+   "normalPrice": 1.81,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Brood- en toastsalade",
+   "size": "150 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "ALPEN SCHHAUS Rösti met zoete aardappel",
+   "size": "2 stuks, 300 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "RIO D'ORO Gembershot",
+   "size": "125 ml",
+   "deal": "20%",
+   "price": 0.79,
+   "normalPrice": 0.99,
+   "note": null
+  },
+  {
+   "product": "Vezelrijke crackers volkorenmeel",
+   "size": "5 stuks",
+   "deal": "-31%",
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "aardappel",
+   "size": "5 stuks, 300 g, kg = 6.63",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "product",
+   "size": "125 ml",
+   "deal": "-20%",
+   "price": 0.79,
+   "normalPrice": 0.99,
+   "note": null
+  },
+  {
+   "product": "Kokosbrokant",
+   "size": "275 g, kg = 4.54",
+   "deal": null,
+   "price": 1.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "BELLASAN Olijfolie mild",
+   "size": null,
+   "deal": "-25%",
+   "price": 5.99,
+   "normalPrice": 7.99,
+   "note": null
+  },
+  {
+   "product": "ASIA GREEN GARDEN Noodles",
+   "size": null,
+   "deal": "-13%",
+   "price": 1.89,
+   "normalPrice": 2.19,
+   "note": null
+  },
+  {
+   "product": "HOFSTEE DE DRIE EIKEN Drentse, boeren of regionale metworst",
+   "size": null,
+   "deal": "TOT -25%",
+   "price": 2.99,
+   "normalPrice": 3.99,
+   "note": null
+  },
+  {
+   "product": "BELLASAN Olijfolie mild",
+   "size": "1 l",
+   "deal": "25% korting",
+   "price": 5.99,
+   "normalPrice": 7.99,
+   "note": null
+  },
+  {
+   "product": "ASIA GREEN GARDEN Noodles",
+   "size": "280 g",
+   "deal": "15% korting",
+   "price": 1.89,
+   "normalPrice": 2.19,
+   "note": null
+  },
+  {
+   "product": "HOFSTEE DE DRIE EIKEN Drense, boeren of regionale metworst",
+   "size": "200-280 g",
+   "deal": "TOT -25%",
+   "price": 2.99,
+   "normalPrice": 3.99,
+   "note": null
+  },
+  {
+   "product": "ALL SEASONS Diepvries",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GOURMET Florentijn",
+   "size": "150 g",
+   "deal": "OP=OP",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "TRADER JOE'S Cashewnoten",
+   "size": "250 g",
+   "deal": "TOT -14%",
+   "price": 2.29,
+   "normalPrice": 2.74,
+   "note": null
+  },
+  {
+   "product": "BARISSIMO Kappiepads",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 3.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "MILSANI Protein melk drink",
+   "size": null,
+   "deal": "-13%",
+   "price": 1.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "RIO D'ORO Appel-Sinaasappelsap",
+   "size": "1 L",
+   "deal": "OP=OP",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Ballaturi Grigio of Grande...",
+   "size": "0.75 L",
+   "deal": "TOT -25%",
+   "price": 5.25,
+   "normalPrice": 6.99,
+   "note": null
+  },
+  {
+   "product": "Crafted Chardonnay...",
+   "size": "0.75 L",
+   "deal": "2 VOOR",
+   "price": 6,
+   "normalPrice": 7.98,
+   "note": null
+  },
+  {
+   "product": "Seperti emi uit afvatzakken",
+   "size": "35 STUKS",
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UNA Luchtverfrisser",
+   "size": "per stuk",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "MONCHOU Verse roomkaas",
+   "size": "100g",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CAMPINA Vla",
+   "size": "1 l",
+   "deal": null,
+   "price": 1.19,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "DE RUITER Vlokken",
+   "size": null,
+   "deal": null,
+   "price": 1.89,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HAK Bonen, linzen of kikkererwten",
+   "size": null,
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "REMIA Saus",
+   "size": "300-500 ml",
+   "deal": null,
+   "price": 1.59,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "REMIA Saus",
+   "size": "450-750 ml",
+   "deal": null,
+   "price": 2.69,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Product",
+   "size": "280-285 g",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "OLÉ Magnum pint",
+   "size": "440 ml",
+   "deal": null,
+   "price": 3.69,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Dextro en",
+   "size": "644 g",
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "PEPSI Cola regular of zero",
+   "size": "1.5 l",
+   "deal": "-25%",
+   "price": 1.79,
+   "normalPrice": 2.39,
+   "note": null
+  },
+  {
+   "product": "TEISSEIRE Limonadesiroop",
+   "size": "200 ml",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "AMSTEL OF HEINEKEN Radler 0.0% of premium pilsener 0.0% 6-pack",
+   "size": "6x33 ml",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "NU VOOR"
+  },
+  {
+   "product": "HEINEKEN Premium pack",
+   "size": "4x330 ml",
+   "deal": "NUvoor",
+   "price": 4.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "ROBIJN Wasverzachter",
+   "size": "30 wasbeurten",
+   "deal": "-33%",
+   "price": 1.99,
+   "normalPrice": 2.99,
+   "note": null
+  },
+  {
+   "product": "LIBRESSE Integerkruisjes en maandverband",
+   "size": "10-29 stuks",
+   "deal": "2 voor",
+   "price": 2,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WHISKAS Maaltijdzakjes 12-pack",
+   "size": "12x85 g",
+   "deal": "-30%",
+   "price": 4.49,
+   "normalPrice": 6.49,
+   "note": null
+  },
+  {
+   "product": "LIBRESSE Inlegkruisjes en maandverband",
+   "size": "10-20 stuks",
+   "deal": null,
+   "price": 2,
+   "normalPrice": null,
+   "note": "2 voor"
+  },
+  {
+   "product": "Chocolade of biljetten",
+   "size": "kg = 3.19",
+   "deal": "-50%",
+   "price": 0.67,
+   "normalPrice": 1.35,
+   "note": null
+  },
+  {
+   "product": "Crunchy kruidnootjespasta",
+   "size": "380 g",
+   "deal": "-20%",
+   "price": 2.15,
+   "normalPrice": 2.69,
+   "note": null
+  },
+  {
+   "product": "Sinterklaas-crèmekoejes",
+   "size": "20 stuks, 175 g",
+   "deal": "-50%",
+   "price": 0.99,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Chocoladesticks",
+   "size": "3x22 g",
+   "deal": "-50%",
+   "price": 1.34,
+   "normalPrice": 2.69,
+   "note": null
+  },
+  {
+   "product": "Kruidnootjesspasta",
+   "size": "350 g",
+   "deal": "20% korting",
+   "price": 2.15,
+   "normalPrice": 2.69,
+   "note": null
+  },
+  {
+   "product": "cremekeokjes",
+   "size": "20 stuks, 175 g",
+   "deal": "50% korting",
+   "price": 0.99,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Choco-sinaasappel",
+   "size": "200 g",
+   "deal": "50% korting",
+   "price": 1.17,
+   "normalPrice": 2.35,
+   "note": null
+  },
+  {
+   "product": "Speculaas",
+   "size": "Te stuks, kg = 2.76",
+   "deal": "50% korting",
+   "price": 0.79,
+   "normalPrice": 1.59,
+   "note": null
+  },
+  {
+   "product": "Chocoladeletter",
+   "size": null,
+   "deal": "50% korting",
+   "price": 0.84,
+   "normalPrice": 1.69,
+   "note": null
+  },
+  {
+   "product": "Gevulde speculaas 2-pack",
+   "size": null,
+   "deal": "50% korting",
+   "price": 1.49,
+   "normalPrice": 2.99,
+   "note": null
+  },
+  {
+   "product": "Zacthe pepernoten",
+   "size": null,
+   "deal": "50% korting",
+   "price": 0.59,
+   "normalPrice": 1.19,
+   "note": null
+  },
+  {
+   "product": "Chocoladeletter",
+   "size": "115 g",
+   "deal": "-50%",
+   "price": 0.84,
+   "normalPrice": 1.69,
+   "note": null
+  },
+  {
+   "product": "Gevulde speculaas 2-pack",
+   "size": "2x250 g",
+   "deal": "-50%",
+   "price": 1.49,
+   "normalPrice": 2.99,
+   "note": null
+  },
+  {
+   "product": "Zachte pepernoten",
+   "size": "250 g",
+   "deal": "-59%",
+   "price": 0.59,
+   "normalPrice": 1.49,
+   "note": null
+  },
+  {
+   "product": "Bakkerskruimels",
+   "size": "300 g",
+   "deal": "-50%",
+   "price": 0.84,
+   "normalPrice": 1.69,
+   "note": null
+  },
+  {
+   "product": "Kruidnoten uitdeelzak",
+   "size": "650 g",
+   "deal": "-50%",
+   "price": 0.94,
+   "normalPrice": 1.89,
+   "note": null
+  },
+  {
+   "product": "Sintschuimpjes",
+   "size": "300 g",
+   "deal": "-50%",
+   "price": 0.94,
+   "normalPrice": 1.89,
+   "note": null
+  },
+  {
+   "product": "Marsepein",
+   "size": "175 g",
+   "deal": "-50%",
+   "price": 0.99,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Krokante chocomix",
+   "size": "300 g",
+   "deal": "-50%",
+   "price": 0.99,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Kruidnoten",
+   "size": "1 kg",
+   "deal": "-50%",
+   "price": 1.14,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "Gourmetschotel",
+   "size": "400 g",
+   "deal": "OP=OP",
+   "price": 3.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Mini-krielaardappelen",
+   "size": "300 g",
+   "deal": "-50%",
+   "price": 0.99,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Product",
+   "size": "1 kg",
+   "deal": "-50%",
+   "price": 1.14,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "Product",
+   "size": "400 g",
+   "deal": "OP=OP",
+   "price": 3.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Mini-kriejaardappelen gekruid",
+   "size": "500 g",
+   "deal": "-21%",
+   "price": 0.85,
+   "normalPrice": 1.08,
+   "note": null
+  },
+  {
+   "product": "Tapas",
+   "size": "200g",
+   "deal": null,
+   "price": 0.95,
+   "normalPrice": 1.19,
+   "note": null
+  },
+  {
+   "product": "GOURMET Tiramisu",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GOURMET Tiramisu",
+   "size": "2x100g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CUCINA Lasagne",
+   "size": "1 kg",
+   "deal": "-18%",
+   "price": 3.99,
+   "normalPrice": 4.89,
+   "note": null
+  },
+  {
+   "product": "CUCINA Lasagne",
+   "size": "400 g",
+   "deal": "-25%",
+   "price": 2.99,
+   "normalPrice": 3.99,
+   "note": null
+  },
+  {
+   "product": "CUCINA Verse gevulde pasta",
+   "size": "250 g",
+   "deal": "-15%",
+   "price": 2.19,
+   "normalPrice": 2.59,
+   "note": null
+  },
+  {
+   "product": "CUCINA Verse gevulde tortelloni",
+   "size": "400 g",
+   "deal": "-23%",
+   "price": 1.99,
+   "normalPrice": 2.68,
+   "note": null
+  },
+  {
+   "product": "CUCINA Lasagne",
+   "size": "400 g",
+   "deal": "25% korting",
+   "price": 2.99,
+   "normalPrice": 3.99,
+   "note": null
+  },
+  {
+   "product": "CUCINA Verse gevulde pasta",
+   "size": "250 g",
+   "deal": "15% korting",
+   "price": 2.19,
+   "normalPrice": 2.59,
+   "note": null
+  },
+  {
+   "product": "CUCINA Verse gevulde tortelloni",
+   "size": "400 g",
+   "deal": "23% korting",
+   "price": 1.99,
+   "normalPrice": 2.59,
+   "note": null
+  },
+  {
+   "product": "CUCINA Tagliatelle",
+   "size": "400 g",
+   "deal": "14% korting",
+   "price": 1.49,
+   "normalPrice": 1.73,
+   "note": null
+  },
+  {
+   "product": "CUCINA Focaccia",
+   "size": "300-330 g",
+   "deal": "15% korting",
+   "price": 1.49,
+   "normalPrice": 1.75,
+   "note": null
+  },
+  {
+   "product": "Hyacint",
+   "size": null,
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Kalanchoe",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "XXL puzzelbox",
+   "size": null,
+   "deal": null,
+   "price": 24.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Puzzelboek",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Uitvouwbare spellen",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Kaartspel",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Puzzelbox",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION 4-pack uitwisselbare gelpennnen",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CRANE elektronisch dartbord",
+   "size": null,
+   "deal": null,
+   "price": 8.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CRANE Smartwatch",
+   "size": null,
+   "deal": null,
+   "price": 8.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Ledtafellamp",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Verzwaringsknuffel",
+   "size": null,
+   "deal": null,
+   "price": 8.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "TOYLINO Knuffel XL",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Opbergmand",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "DISNEY Sokkén 2",
+   "size": "2-pack",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Geurkaars in cocktailglas",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Geurkaars",
+   "size": null,
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Geurstokjes",
+   "size": null,
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION 12-pack kaarshouder",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Led lichtslinger voor kerstboom",
+   "size": null,
+   "deal": null,
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Kerst figuur",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Kerstdecoratie",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Kerstboom",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "HOME CREATION Kerstboom",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 19.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Pruimen",
+   "size": "500 g",
+   "deal": "-21%",
+   "price": 1.49,
+   "normalPrice": 1.89,
+   "note": null
+  },
+  {
+   "product": "Boeren op de ghaktbal",
+   "size": "2 stuks, 240 g",
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "KNORR Maaltijdmix",
+   "size": null,
+   "deal": "OP=OP",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "MAGGI Jus",
+   "size": null,
+   "deal": "OP=OP",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HAK Groente of appelmoes",
+   "size": null,
+   "deal": "2 VOOR",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "KNORR Maaltijdmix",
+   "size": "32-45 g",
+   "deal": null,
+   "price": 0.89,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "MAGGI Jus",
+   "size": "10-25 g",
+   "deal": null,
+   "price": 1,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HAK Groente of appelmoes",
+   "size": "230 ml",
+   "deal": null,
+   "price": 2,
+   "normalPrice": null,
+   "note": "2 VOOR"
+  },
+  {
+   "product": "FAIRTRADE OR Kokosmelk",
+   "size": "400 ml",
+   "deal": null,
+   "price": 1.89,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "NAPOLEON Soep",
+   "size": "225 g",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "PROPER Chips of popcorn",
+   "size": "70-90g",
+   "deal": null,
+   "price": 1.19,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "TAKSI Tropisch",
+   "size": "1.5 l",
+   "deal": null,
+   "price": 0.89,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "BACARDI, PASSA afwasmiddel",
+   "size": "250-275 ml",
+   "deal": null,
+   "price": 1.65,
+   "normalPrice": null,
+   "note": "VANAF"
+  },
+  {
+   "product": "afwasmiddel",
+   "size": "500-520 ml",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "reiniger",
+   "size": "400-750 ml",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "NIVEA Douchegel",
+   "size": "250 ml",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CRAE Fleece hoody",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Loungewear item",
+   "size": null,
+   "deal": null,
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Loungewear item",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "UP2FASHION Oversized hoodie-deken",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON 6-delige",
+   "size": null,
+   "deal": null,
+   "price": 69.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON Gietijzeren braadpan",
+   "size": null,
+   "deal": null,
+   "price": 24.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON Deksel",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON Ovenschaal",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AMBIANO Friteuze",
+   "size": null,
+   "deal": null,
+   "price": 34.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CROFTON Draaibaarserveerpan",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CROFTON Bamboe snijplank",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON Olie- en azijnfles",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 3.49,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON Zout- en pepermolen",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON Keukengerei",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON 3-staps",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON D-figuur",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON Keukenhanddoeken 3-pack",
+   "size": "3-pack",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "LILY & DAN Winterbor",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": "OP=OP, Per paar"
+  },
+  {
+   "product": "HOME CREATION Deken",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  }
+ ]
+}
