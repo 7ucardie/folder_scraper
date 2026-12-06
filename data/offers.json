@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-05T13:38:54.853Z",
+ "generated": "2026-12-06T13:50:45.422Z",
  "shops": {
   "hoogvliet": {
    "name": "Hoogvliet",
@@ -4924,7 +4924,7 @@
     }
    ],
    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.jumbo.com/aanbiedingen\", waiting until \"domcontentloaded\"\n",
-   "failedOn": "2026-12-05"
+   "failedOn": "2026-12-06"
   },
   "ah": {
    "name": "Albert Heijn",
