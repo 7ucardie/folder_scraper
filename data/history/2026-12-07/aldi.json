@@ -1,0 +1,1268 @@
+{
+ "name": "Aldi",
+ "ok": true,
+ "source": "https://www.aldi.nl/aanbiedingen.html",
+ "scraped": "2026-12-07",
+ "validFrom": null,
+ "validUntil": "2026-12-13",
+ "validUntilGuessed": true,
+ "pages": 33,
+ "offers": [
+  {
+   "product": "El Árbol",
+   "size": "0.75 L",
+   "deal": "2 voor",
+   "price": 6,
+   "normalPrice": 7.9,
+   "note": null
+  },
+  {
+   "product": "El Árbol de la Reserva etiqueta negra",
+   "size": "0.75 l",
+   "deal": "2 VOOR",
+   "price": 7.5,
+   "normalPrice": 9.7,
+   "note": null
+  },
+  {
+   "product": "Tonijn in",
+   "size": "348 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Bruschetta",
+   "size": "280 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gevulde groene olijven",
+   "size": "190 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Luxe kruiden",
+   "size": "70 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Bruschetta",
+   "size": "280 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Gevulde groene olijven",
+   "size": "190 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Luxe kruiden",
+   "size": "20 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Vinaigrette",
+   "size": "250 ml",
+   "deal": null,
+   "price": 2.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Compote cranberry",
+   "size": "370-400 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Speculaastopping",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Sterbroodjes",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CREMYASOFT Speculaastopping",
+   "size": "300 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "GOLDEN BRIDGE Krokante muesli protëine speculaas- of hazelnoot",
+   "size": "320-450 g",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "GOURMET Sterboodjes",
+   "size": "315 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "GOURMET Rôtisserie kip",
+   "size": "400 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "SEASONS BEST Chocoladepudding",
+   "size": "100 g",
+   "deal": null,
+   "price": 1.59,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Chocoladekransjes met nougat",
+   "size": "200 g",
+   "deal": null,
+   "price": 2.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Madeleine-jes",
+   "size": "125 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "ALDI Melk- of witte chocolate",
+   "size": "150 g",
+   "deal": null,
+   "price": 3.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Chocoladekransjes met musket",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "SEASONS BEST chocolade of winter koekjes",
+   "size": "150-328 g",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "SEASONS BEST Kransjes",
+   "size": "200 g",
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Choco Kransjes",
+   "size": "8 stuks, 120 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Choco kransjes",
+   "size": "158 g",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Chocolademelk lepel",
+   "size": "24 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Estar appel",
+   "size": "1.5 kg",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": 2.45,
+   "note": "kg = 1.19"
+  },
+  {
+   "product": "Mandarijnen",
+   "size": null,
+   "deal": "-15%",
+   "price": 1.69,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Kakifruit",
+   "size": "1 kg",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "ZESPRI Sungold kiwi's",
+   "size": null,
+   "deal": "-50 CENT",
+   "price": 3.49,
+   "normalPrice": 3.99,
+   "note": null
+  },
+  {
+   "product": "Kakifruit",
+   "size": "1 kg",
+   "deal": "0P=0P",
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Eetrijpe avocado's",
+   "size": "2 stuks",
+   "deal": "-20%",
+   "price": 1.99,
+   "normalPrice": 2.49,
+   "note": null
+  },
+  {
+   "product": "Prei",
+   "size": null,
+   "deal": "3 VOOR",
+   "price": 0.99,
+   "normalPrice": 1.45,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Bloemkool",
+   "size": "400 g",
+   "deal": null,
+   "price": 1.77,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Spinazie",
+   "size": "450 g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Extra grote kruimige aardappelen",
+   "size": "3 kg",
+   "deal": "-37%",
+   "price": 2.49,
+   "normalPrice": 3.99,
+   "note": null
+  },
+  {
+   "product": "Roasted peanuts",
+   "size": "175 g",
+   "deal": "-11%",
+   "price": 1.99,
+   "normalPrice": 2.24,
+   "note": null
+  },
+  {
+   "product": "York-, been- of slagersachterham",
+   "size": "150 g",
+   "deal": "TOT -31%",
+   "price": 1.49,
+   "normalPrice": 2.19,
+   "note": null
+  },
+  {
+   "product": "GOURMET Jamón ibérico de Cebo",
+   "size": null,
+   "deal": "0P=0P",
+   "price": 3.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "TESOROS DEL SUR Chorizo",
+   "size": null,
+   "deal": "-18%",
+   "price": 1.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CUR RYSTAR Currywor curry-ket",
+   "size": "kg = 7.88",
+   "deal": "0P=0P",
+   "price": 1.89,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Knoflook- of kruidenboter-baguette",
+   "size": "175 g",
+   "deal": "2 VOOR",
+   "price": 1.5,
+   "normalPrice": 1.79,
+   "note": null
+  },
+  {
+   "product": "Gyoza's",
+   "size": "150 g",
+   "deal": "0P=0P",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Goudse geraspte kaas 48+ jong belegen",
+   "size": "250 g",
+   "deal": "-24%",
+   "price": 1.99,
+   "normalPrice": 2.65,
+   "note": null
+  },
+  {
+   "product": "Goudse kaas belegerd 48+",
+   "size": "175 g",
+   "deal": null,
+   "price": 1.5,
+   "normalPrice": 1.7,
+   "note": null
+  },
+  {
+   "product": "Goudse kaas belegerd 48+",
+   "size": "250 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": 2.65,
+   "note": null
+  },
+  {
+   "product": "MOLENLAND Goudse kaas belegerd",
+   "size": "250 g",
+   "deal": "-30%",
+   "price": 5.69,
+   "normalPrice": 8.13,
+   "note": null
+  },
+  {
+   "product": "MILSANI Slagroom",
+   "size": "250 ml",
+   "deal": "-12%",
+   "price": 1.29,
+   "normalPrice": 1.48,
+   "note": null
+  },
+  {
+   "product": "GOURMET Mini-roombotercroissants",
+   "size": "4 stuks, 200 g",
+   "deal": "OP=OP",
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "TASTE OF BRITISH ISLES Scones",
+   "size": "4 stuks, 240 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GOLDEN BRIDGE Fijne of grove volkoren havermout",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.29,
+   "normalPrice": 1.59,
+   "note": null
+  },
+  {
+   "product": "Mini-roombotercroissants",
+   "size": "8 stuks, 200 g",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Scones",
+   "size": "4 stuks, 240 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Fijne of grove volkoren havermout",
+   "size": "1 kg",
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": 1.59,
+   "note": null
+  },
+  {
+   "product": "Soep in zak Tomatensoep",
+   "size": "570 ml",
+   "deal": "TOT -39%",
+   "price": 1.69,
+   "normalPrice": 2.79,
+   "note": null
+  },
+  {
+   "product": "Honing",
+   "size": "1 kg",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "BISCOTTO Chocoladeglaagde speculoos",
+   "size": "162 g",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "TRADER JOE'S Geroosterde gekaramelliseerde noten",
+   "size": "300 g",
+   "deal": null,
+   "price": 1.89,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "WESTMINSTER Thee",
+   "size": "20 zakjes",
+   "deal": "2 VOOR",
+   "price": 1.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Barista haverdrink",
+   "size": "1 L",
+   "deal": "-37%",
+   "price": 0.99,
+   "normalPrice": 1.59,
+   "note": null
+  },
+  {
+   "product": "Water met smaak 6-pack",
+   "size": "6x1.5 L",
+   "deal": "-18%",
+   "price": 2.39,
+   "normalPrice": 2.85,
+   "note": null
+  },
+  {
+   "product": "RIO D'ORO Winterpuur",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "SCHULTENBRÄU Bockbier",
+   "size": "330 ml",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "POWER FORCE Dikbleek eucalyptus",
+   "size": "750 ml",
+   "deal": null,
+   "price": 0.69,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "MULTIFORM Badolie",
+   "size": "250 ml",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": 3.74,
+   "note": "OP=OP"
+  },
+  {
+   "product": "LACURA SPA Douche- of lichaamsverzorging",
+   "size": "100-200 ml",
+   "deal": null,
+   "price": 2.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "MULTINORM Badolie",
+   "size": "250 ml",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "LACURA Bruisbal",
+   "size": "Per stuk",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Kogelbierstuk",
+   "size": "2 stuks, 250 g",
+   "deal": "-14%",
+   "price": 4.99,
+   "normalPrice": 5.79,
+   "note": null
+  },
+  {
+   "product": "Extra mager rundergehakt",
+   "size": "750 g",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Schouderkarbonade",
+   "size": "700 g",
+   "deal": "-19%",
+   "price": 4.49,
+   "normalPrice": 5.57,
+   "note": null
+  },
+  {
+   "product": "Gehaktschotel",
+   "size": "2 stuks, 200 g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Gehaktbal XXL",
+   "size": "500 g",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Vegan Oesterse burgers",
+   "size": "2 stuks, 200 g",
+   "deal": "-11%",
+   "price": 1.49,
+   "normalPrice": 1.69,
+   "note": "HY VAY"
+  },
+  {
+   "product": "Vegan Oosterse burgers",
+   "size": "2 stuks, 200 g",
+   "deal": "-11%",
+   "price": 1.49,
+   "normalPrice": 1.69,
+   "note": null
+  },
+  {
+   "product": "Magere oudenboerderij kaas",
+   "size": "500 g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CALVE Saus",
+   "size": "750 ml",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Kaaspreut",
+   "size": "85 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Witte crackers naturel",
+   "size": "100 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HERO Jam",
+   "size": "240-350 g",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Toffifee",
+   "size": "375 g",
+   "deal": null,
+   "price": 4.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "TUC Mini-bites",
+   "size": "109 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "DOUWE EGBERTS Filterkoffie",
+   "size": "500 g",
+   "deal": null,
+   "price": 6.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "DOUWE EGBERTS Koffiecups",
+   "size": "20 cups",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "OP=OP",
+   "size": "100 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "OP=OP",
+   "size": "500 g",
+   "deal": null,
+   "price": 6.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "OP=OP",
+   "size": "20 cups",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Coca-Cola",
+   "size": "1 l",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DOVE Deodorant",
+   "size": "150 ml",
+   "deal": "TOT -54%",
+   "price": 1.99,
+   "normalPrice": 4.39,
+   "note": null
+  },
+  {
+   "product": "Gedecorede kerstboom",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Kalanchoe",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "FERREX Boren- of bitset",
+   "size": null,
+   "deal": "OP=OP",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WORKZONE 105-delige bitset",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WORKZONE 18-delige gereedschapskoffer",
+   "size": null,
+   "deal": null,
+   "price": 17.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "FERREX Boren- of bitset",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WORKZONE Tangen- en schroevenstel",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WORKZONE Precisie-schroevendraaier-set",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WORKZONE Elektronische zaklamp met code",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "WORKZONE Zaklamp met code",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Dubbelzijdig plakband",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Winterwielset",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Deurstop of wig",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Kokosmat met kersprint",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Deurmat",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Hondenjasje",
+   "size": null,
+   "deal": null,
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "ROMED"
+  },
+  {
+   "product": "Dierenmandje",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "ROMED & CACTUS"
+  },
+  {
+   "product": "ROMEO Dierenspelgoedset",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Mini-komkommers",
+   "size": "500 g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Ossenworst",
+   "size": null,
+   "deal": "-14%",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Oude kaas salade",
+   "size": null,
+   "deal": "-18%",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Pannenkoeken",
+   "size": null,
+   "deal": "-25%",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Ossenworst",
+   "size": "267 g",
+   "deal": "-16%",
+   "price": 2.99,
+   "normalPrice": 3.59,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Oude kaas salade",
+   "size": null,
+   "deal": "-18%",
+   "price": 1.49,
+   "normalPrice": 1.82,
+   "note": null
+  },
+  {
+   "product": "DAYLICIOUS Pannenkoeken",
+   "size": null,
+   "deal": "-25%",
+   "price": 1.49,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "UNOX Ragoutchard kip",
+   "size": "400 g",
+   "deal": "OP=OP",
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HERO Dessertsaus",
+   "size": "125 ml",
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "TROLLI Kerstmix",
+   "size": "10x200 g",
+   "deal": "OP=OP",
+   "price": 1.89,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HARIBO Uitdeelzak",
+   "size": "500 g",
+   "deal": "OP=OP",
+   "price": 3.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HERO Dessertaus",
+   "size": "125 ml",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "TROLLI Kerstmix",
+   "size": "10x20 g",
+   "deal": null,
+   "price": 1.89,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HARIBO Uitdeelzak",
+   "size": "200 g, kg = 7.50",
+   "deal": null,
+   "price": 3.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "MENTOS of VÄRVA Dropmix toffees",
+   "size": "220-225 g",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "BALCONI Wafers of Panettone",
+   "size": "222-225 g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "APPELSIENTJE 100% sap",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "OCEAN SPRAY Cranberrydrink",
+   "size": null,
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "GUINNESS Draught stout",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HEINEKEN Premium pack",
+   "size": "6x0.5 l",
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "SILAN Wasverzachter",
+   "size": "35 wasbeurten",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Vogel",
+   "size": "30 stuks",
+   "deal": null,
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Vogelvoer voederautomaat",
+   "size": "250 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Vogelpindakaas 2-pack",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Wintervoedsel pakket",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Gepelde zonnebloempittten",
+   "size": null,
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Vogelpindakaas 2-pack",
+   "size": "2x350 g",
+   "deal": "OP=OP",
+   "price": 2.99,
+   "normalPrice": 4.27,
+   "note": null
+  },
+  {
+   "product": "Wintervoedsel pakket",
+   "size": "400 g - 1 kg",
+   "deal": "OP=OP",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gepelde zonnebloemitten",
+   "size": "1 kg",
+   "deal": "OP=OP",
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Teddy of dekbedon",
+   "size": null,
+   "deal": "VANAF",
+   "price": 12.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Novitesse Flanellen dekbedovertrek",
+   "size": null,
+   "deal": "VANAF",
+   "price": 29.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Katoenen hoeslaken",
+   "size": null,
+   "deal": "VANAF",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Flanellen hoeslaken",
+   "size": null,
+   "deal": "VANAF",
+   "price": 12.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Novitesse Flanellen dekbedovertrek",
+   "size": null,
+   "deal": null,
+   "price": 29.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Katoenen hoeslaken",
+   "size": null,
+   "deal": null,
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Flanellen hoeslaken",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UP2FASHION Boxershorts 5-pack",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Geurkaar cadeauverpakking",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "HOME CREATION Led-theelichten 24-pack",
+   "size": null,
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AMBIANO Aromadiffuser",
+   "size": null,
+   "deal": null,
+   "price": 14.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AMBIANO Massagemat",
+   "size": null,
+   "deal": null,
+   "price": 34.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AMBIANO Massages",
+   "size": null,
+   "deal": null,
+   "price": 17.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AMBIANO Sprayflacon",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HOME CREATION Lederen set",
+   "size": null,
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HOME CREATION Cadeau pakket",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "Per set"
+  },
+  {
+   "product": "HOME CREATION Cadeau papierset",
+   "size": null,
+   "deal": "OP=OP",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HOME CREATION Kerst inpakpapier",
+   "size": null,
+   "deal": "OP=OP",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HOME CREATION Cadeau folie",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "Per rol"
+  },
+  {
+   "product": "HOME CREATION Cadeaufolie",
+   "size": null,
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "Per rol"
+  }
+ ]
+}

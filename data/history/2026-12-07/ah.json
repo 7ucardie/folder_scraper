@@ -1,0 +1,1004 @@
+{
+ "name": "Albert Heijn",
+ "ok": true,
+ "source": "https://folder.ah.nl/bonus-week-50-2026/",
+ "scraped": "2026-12-07",
+ "validFrom": "2026-12-07",
+ "validUntil": "2026-12-13",
+ "validUntilGuessed": false,
+ "pages": 43,
+ "offers": [
+  {
+   "product": "Alle Hertog",
+   "size": "750-900 ml",
+   "deal": "tot wel 75% korting",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Gemengd gehakt",
+   "size": "500 gram",
+   "deal": "50% korting",
+   "price": 2.29,
+   "normalPrice": 4.59,
+   "note": null
+  },
+  {
+   "product": "2 schalen",
+   "size": "4 stuks",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "Alle appels en peren op schaal"
+  },
+  {
+   "product": "appels en peren",
+   "size": null,
+   "deal": "tot wel 42% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Witlof 4 stuks",
+   "size": "Minimaal 600 gram",
+   "deal": "€1 korting",
+   "price": 1.49,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "AH Hand- en perssinaasappelen en bloedsiinaasappelen",
+   "size": "2 kilo en 1.3 kilo",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "2 netten 4.49 (5.50-6.98), 1 net 2.49 (2.75-3.48)"
+  },
+  {
+   "product": "AH Blauwe bessen",
+   "size": "300 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "per bak"
+  },
+  {
+   "product": "Alle AH Frambozen",
+   "size": "125-225 gram",
+   "deal": "2e halve prijs",
+   "price": null,
+   "normalPrice": null,
+   "note": "De prijzen variëren van 4.03-5.98"
+  },
+  {
+   "product": "AH Kaki-fruit",
+   "size": null,
+   "deal": "2+2 gratis",
+   "price": null,
+   "normalPrice": 1.78,
+   "note": "Los, De schijntje is 1.78"
+  },
+  {
+   "product": "AH Mango",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 1.99,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Prei Los",
+   "size": null,
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "2 stuks"
+  },
+  {
+   "product": "AH Finest red Nederlandse trostomaten 450 gram",
+   "size": "450 gram",
+   "deal": null,
+   "price": 2.29,
+   "normalPrice": null,
+   "note": "per bak"
+  },
+  {
+   "product": "AH Biologisch rode bieten gekookt 500 gram",
+   "size": "500 gram",
+   "deal": "33% korting",
+   "price": 0.99,
+   "normalPrice": 1.49,
+   "note": "per zak"
+  },
+  {
+   "product": "AH Winterpeen",
+   "size": "1 kilo",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": 1.39,
+   "note": null
+  },
+  {
+   "product": "Alle Hak in potten en pakken",
+   "size": null,
+   "deal": "2+2 gratis",
+   "price": null,
+   "normalPrice": 2.7,
+   "note": "De actieprijzen variëren van 2.70-9.98"
+  },
+  {
+   "product": "AH Boerenkool",
+   "size": "300 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": 4.38,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Alle AH Bapao",
+   "size": null,
+   "deal": null,
+   "price": 2.75,
+   "normalPrice": 3.75,
+   "note": "3 stuks, m.u.v. dievries"
+  },
+  {
+   "product": "AH Scarrelkipfilet 2 stuks en -haasjes",
+   "size": "300 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": 4.44,
+   "note": "per pak"
+  },
+  {
+   "product": "Alle De Vegetarische Slager",
+   "size": null,
+   "deal": "50% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actieprijzen variëren van 0.99-3.14"
+  },
+  {
+   "product": "AH Bakkersbrood Les Pains Boulogne heel",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 2.39,
+   "note": null
+  },
+  {
+   "product": "Alle AH Bakkersbrood vloerbrood heel",
+   "size": null,
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": 5.38,
+   "note": "2 stuks"
+  },
+  {
+   "product": "AH Triangel meergranen bruin",
+   "size": null,
+   "deal": null,
+   "price": 0.49,
+   "normalPrice": 0.99,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Roomboter-appel- en crème-brûléeflappen",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 1.98,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Eru Goudkuipje naturel",
+   "size": "200 gram",
+   "deal": "Super bonus",
+   "price": 1.89,
+   "normalPrice": 2.89,
+   "note": "per stuk, 48+"
+  },
+  {
+   "product": "Alle AH Salades",
+   "size": "175 gram",
+   "deal": "2 stuks",
+   "price": 3.75,
+   "normalPrice": 6,
+   "note": null
+  },
+  {
+   "product": "Alle Philadelphia",
+   "size": "145-200 gram",
+   "deal": "2 stuks",
+   "price": 3.79,
+   "normalPrice": 6,
+   "note": null
+  },
+  {
+   "product": "Alle Milner",
+   "size": "150 gram",
+   "deal": "2 stuks",
+   "price": 3.99,
+   "normalPrice": 7,
+   "note": null
+  },
+  {
+   "product": "Alle AH ScharrelkipfiletVleesswaren van de versafdeling",
+   "size": null,
+   "deal": "per 100 gram",
+   "price": 2.39,
+   "normalPrice": 3,
+   "note": "Actieprijis per kilo 23.90"
+  },
+  {
+   "product": "Alle AH Kaas van de boerderij",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actieprijzen per kilo variëren van 13.37-21.77"
+  },
+  {
+   "product": "Alle AH Grillworst in plakjes van de versafdeling",
+   "size": null,
+   "deal": "per 100 gram",
+   "price": 1.69,
+   "normalPrice": 2.25,
+   "note": "Actieprijis per kilo 16.90"
+  },
+  {
+   "product": "Alle AH Pancakes en pannenkoeken 8 stuks",
+   "size": "8 stuks",
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 2.89,
+   "note": "De actieprijzen variëren van 2.29-2.89"
+  },
+  {
+   "product": "Alle Blue Band en Croma vloeibaar",
+   "size": "450 ml en wikkels",
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Alle AH Roomboter",
+   "size": "250 gram",
+   "deal": "2e halve prijs",
+   "price": 2,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Mona",
+   "size": null,
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": null,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Alle Optimel drinkyoghurt literpakken",
+   "size": null,
+   "deal": "tot 60% korting",
+   "price": 0.99,
+   "normalPrice": 2.49,
+   "note": "per stuk"
+  },
+  {
+   "product": "De Zaanse Hoeve Jong 48+ plakken",
+   "size": "Pak 190 gram",
+   "deal": null,
+   "price": 2.15,
+   "normalPrice": null,
+   "note": "Altijd laag!"
+  },
+  {
+   "product": "AH Rijstwafels naturel",
+   "size": "Pak 130 gram",
+   "deal": null,
+   "price": 0.62,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Luchtige crackers volkorenmeel",
+   "size": "Pak 290 gram",
+   "deal": null,
+   "price": 1.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Zuivelspread naturel",
+   "size": "Bakje 200 gram",
+   "deal": null,
+   "price": 1.35,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Schouderham",
+   "size": "Pakje 150 gram",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Salami",
+   "size": "Pakje 150 gram",
+   "deal": null,
+   "price": 1.76,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Filet amerikansk naturel",
+   "size": "Bakje 150 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Honig droge mixen",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 1.89,
+   "note": "De actieprijzen variëren van 1.89-3.59"
+  },
+  {
+   "product": "Alle Rio Mare",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 3.59,
+   "note": "De actieprijen variëren van 3.59-8.89"
+  },
+  {
+   "product": "Alle Go-Tan sauzen",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 2.25,
+   "note": "De actieprijen variëren van 2.25-4.99"
+  },
+  {
+   "product": "Alle Unox soep in zak",
+   "size": null,
+   "deal": "2+2 gratis",
+   "price": null,
+   "normalPrice": 6.58,
+   "note": "De actieprijen variëren van 6.58-11.50"
+  },
+  {
+   "product": "Alle Yum Yum",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 0.65,
+   "note": "De actieprijen variëren van 0.65-2.99"
+  },
+  {
+   "product": "Alle Grand'Italia",
+   "size": null,
+   "deal": "2e halve prijs",
+   "price": 2,
+   "normalPrice": 2.38,
+   "note": "De actieprijen variëren van 2.38-7.48"
+  },
+  {
+   "product": "Alle Iglo Viskraam Diepvries",
+   "size": null,
+   "deal": "2e halve prijs",
+   "price": 2,
+   "normalPrice": 7.48,
+   "note": "De actieprijen variëren van 7.48-13.33"
+  },
+  {
+   "product": "Alle LU mini-crackers",
+   "size": "2 stuks",
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": 4.44,
+   "note": null
+  },
+  {
+   "product": "Alle M&M's of Maltesers",
+   "size": "273-367 gram",
+   "deal": null,
+   "price": 4.49,
+   "normalPrice": 5.49,
+   "note": "+1 extra"
+  },
+  {
+   "product": "Alle Cheetos en Lay's Bugles",
+   "size": "100-130 gram en 125 gram",
+   "deal": "2 stuks",
+   "price": 2.99,
+   "normalPrice": 3.49,
+   "note": null
+  },
+  {
+   "product": "Alle Lay's Gourmet",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 2.99,
+   "note": null
+  },
+  {
+   "product": "Alle Haribo Starmix",
+   "size": "160-260 gram",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "Alle Dr. Oetker Suprema Diepvries",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 5.49,
+   "note": "De actieprijs variëren van 5.49-5.69"
+  },
+  {
+   "product": "Alle Oreo koek",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actieprijs variëren van 0.89-2.62"
+  },
+  {
+   "product": "Alle XXL Nutrition zuivel",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Alle Ritter Sport repen",
+   "size": "2 stuks",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": 4.98,
+   "note": null
+  },
+  {
+   "product": "Alle Oatly literpakken",
+   "size": "2 stuks",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": 5.48,
+   "note": null
+  },
+  {
+   "product": "Alle Wicky drinkpakjes",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": 1.72,
+   "note": "De actieprijs is 1.72"
+  },
+  {
+   "product": "Alle Coca-Cola of Fanta",
+   "size": "8-packs 250 ml",
+   "deal": null,
+   "price": 4.39,
+   "normalPrice": 6.89,
+   "note": null
+  },
+  {
+   "product": "Starbucks Toffee Nut Flavoured Coffee",
+   "size": "10 stuks",
+   "deal": "3 doosjes",
+   "price": 8.99,
+   "normalPrice": 14.99,
+   "note": null
+  },
+  {
+   "product": "Starbucks Smooth Caramel Flavoured Coffee",
+   "size": "10 stuks",
+   "deal": "3 doosjes",
+   "price": 8.99,
+   "normalPrice": 14.99,
+   "note": null
+  },
+  {
+   "product": "Starbucks Italian Style Roast Ristretto",
+   "size": "10 stuks",
+   "deal": "3 doosjes",
+   "price": 8.99,
+   "normalPrice": 14.99,
+   "note": null
+  },
+  {
+   "product": "Starbucks Single-Origin Colombia",
+   "size": "10 stuks",
+   "deal": "3 doosjes",
+   "price": 8.99,
+   "normalPrice": 14.99,
+   "note": null
+  },
+  {
+   "product": "Starbucks Espresso Roast",
+   "size": "10 stuks",
+   "deal": "3 doosjes",
+   "price": 8.99,
+   "normalPrice": 14.99,
+   "note": null
+  },
+  {
+   "product": "Starbucks House Blend Lungo",
+   "size": "10 stuks",
+   "deal": "3 doosjes",
+   "price": 8.99,
+   "normalPrice": 14.99,
+   "note": null
+  },
+  {
+   "product": "Alle biologische en fairtrade thee",
+   "size": null,
+   "deal": "2+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actiejprijzen variëren van 3.10-25.98"
+  },
+  {
+   "product": "Douwe Egberts Excellent",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actiejprijzen variëren van 4.87-17.24"
+  },
+  {
+   "product": "Alle Australian Bio",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actiejprijzen variëren van 3.99-12.99"
+  },
+  {
+   "product": "Alle Heineken, Brand of Birra Moretti multipacks of kratten",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "m.u.v. gekeeld. De actieprijs variëren van 4.64-19.94"
+  },
+  {
+   "product": "Alle Tripel Karmelet of LeFort multipacks",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": 13.49,
+   "note": "van 6.74-13.49"
+  },
+  {
+   "product": "Alle Stormhoek of Sol y Nieve witte wijnen",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": 5.29,
+   "note": "Zuid-Afrika/Spanje, per fles"
+  },
+  {
+   "product": "Alle craft frisdranken",
+   "size": "250-330 ml",
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "De achterprijzen variëren van 0.89-2.45"
+  },
+  {
+   "product": "Alle Karvan Cévitam",
+   "size": null,
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": 7.98,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Alle Red Bull",
+   "size": "250 ml",
+   "deal": null,
+   "price": 5.49,
+   "normalPrice": 7,
+   "note": "4 stuks, m.u.v. gekleurd"
+  },
+  {
+   "product": "Alle Affligem of Texels multipacks",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "m.u.v. gekleurd, de actieprijzen variëren van 5.54-8.54"
+  },
+  {
+   "product": "Alle herfst- of winterbieren multipacks",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "de actieprijzen variëren van 5.24-7.49"
+  },
+  {
+   "product": "Alle A-merk haarverzorging en -styling",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actieprijzen variëren van 2.19-19.99"
+  },
+  {
+   "product": "Listerine Cool Mint / Listerine Total Care",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 1.85,
+   "note": null
+  },
+  {
+   "product": "Robijn wasverzachters",
+   "size": "Um 39 wasbeurten",
+   "deal": "2 stuks",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "tot 55% korting"
+  },
+  {
+   "product": "HG Ontstopper Ontstopper",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Ajax / Antikal / Dettol allesreiniger en schoonmaaksprays",
+   "size": null,
+   "deal": "2+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Lenor",
+   "size": "per stuk",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "tot 64% korting"
+  },
+  {
+   "product": "Alle Ariel pods+ en liquid+",
+   "size": null,
+   "deal": "2+3 gratis",
+   "price": null,
+   "normalPrice": 33.18,
+   "note": "De actieprijzen variëren van 33.18-55.98"
+  },
+  {
+   "product": "Alle Oral-B elektrisch poetsen",
+   "size": null,
+   "deal": "55% korting",
+   "price": null,
+   "normalPrice": 10.79,
+   "note": "De actieprijzen variëren van 10.79-85.49"
+  },
+  {
+   "product": "Alle Edet toiletpapier",
+   "size": "16 en 24 rollen",
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actiejprijzen variëren van 3.69-17.99"
+  },
+  {
+   "product": "Edet Simply Soft",
+   "size": "24 rollen",
+   "deal": "VOORDEELPAK",
+   "price": null,
+   "normalPrice": null,
+   "note": "75% sterker"
+  },
+  {
+   "product": "Edet Ultra Soft",
+   "size": null,
+   "deal": "PAK JE ROL",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Dove en Axe deodorant",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 3.69,
+   "note": "De actieprijzen variëren van 3.69-11.99"
+  },
+  {
+   "product": "Alle Reus wasmiddelen um 23 wasbeurten en Fleuril",
+   "size": null,
+   "deal": "2+3 gratis",
+   "price": null,
+   "normalPrice": 7.98,
+   "note": "De actieprijzen variëren van 7.98-49.98"
+  },
+  {
+   "product": "Alle Dreft handafwas",
+   "size": "350-520 ml",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "4 stuks"
+  },
+  {
+   "product": "Alle WC-Eend",
+   "size": null,
+   "deal": "1+1 gratis",
+   "price": null,
+   "normalPrice": 3.75,
+   "note": "De actieprijzen variëren van 3.75-5.99"
+  },
+  {
+   "product": "Alle Sun vaatwascapsules en Finish",
+   "size": null,
+   "deal": "2+3 gratis",
+   "price": null,
+   "normalPrice": 8.58,
+   "note": "De actieprijzen variëren van 8.58-66.98"
+  },
+  {
+   "product": "AH Excellent feeststol",
+   "size": "750 gram",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": 4.99,
+   "note": null
+  },
+  {
+   "product": "Alle A-merk zoet broodbeleg en pindakaas",
+   "size": null,
+   "deal": "2+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "M.u.v. honing. De actiejprijzen variëren van 2.58-15.98"
+  },
+  {
+   "product": "Alle rode wijnen tot 0.75 liter",
+   "size": "0.75L",
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actieprijzen variëren van 1.49-29.24"
+  },
+  {
+   "product": "Blue Home gourmetset",
+   "size": null,
+   "deal": null,
+   "price": 49.99,
+   "normalPrice": null,
+   "note": "Inclusief apart regelbare ingebouwde afzuiging [traploze], Gietaluminium grillpl"
+  },
+  {
+   "product": "AH Excellent tafellakens",
+   "size": "140 x 240 cm",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "De prijzen variëren van 9.99-14.99"
+  },
+  {
+   "product": "AH Excellent servies met gouden rand",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "op op, De prijzen variëren van 2.99-7.99"
+  },
+  {
+   "product": "AH Excellent servies met bloemen",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "op op, De prijzen variëren van 1.49-3.99"
+  },
+  {
+   "product": "AH Kerstster in pot potnaat 0 12 cm",
+   "size": null,
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": 6.99,
+   "note": "per stuk"
+  },
+  {
+   "product": "Alle AH Feestrozen",
+   "size": null,
+   "deal": "€1 korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actiejprijzen variëren van 7.00-8.50"
+  },
+  {
+   "product": "Blue Home broadrooster beige",
+   "size": null,
+   "deal": null,
+   "price": 21.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "Blue Home waterkoker beige",
+   "size": "1.7 liter",
+   "deal": null,
+   "price": 21.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "Blue Home handmixer beige",
+   "size": "5 standen",
+   "deal": null,
+   "price": 19.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "Blue Home melkopschuimer met kan beige",
+   "size": null,
+   "deal": null,
+   "price": 39.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "Blue Home koffiecupmachine beige",
+   "size": "650 ml waterreservoir",
+   "deal": null,
+   "price": 59.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "Blue Home nutri blender beige",
+   "size": null,
+   "deal": null,
+   "price": 39.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "Blue Home airfryer 6 liter beige",
+   "size": null,
+   "deal": null,
+   "price": 49.99,
+   "normalPrice": null,
+   "note": "+500 Air Miles"
+  },
+  {
+   "product": "AH Excellent winter wonder reuzenrad",
+   "size": null,
+   "deal": null,
+   "price": 19.99,
+   "normalPrice": null,
+   "note": "op=op"
+  },
+  {
+   "product": "AH Excellent winterdorp ijstaart",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent winter wonder trein",
+   "size": null,
+   "deal": null,
+   "price": 19.99,
+   "normalPrice": null,
+   "note": "op=op"
+  },
+  {
+   "product": "SAMSUNG Stofzuiger Jet™ 85S Complete Teal Green - VS70H25WET",
+   "size": null,
+   "deal": null,
+   "price": 299,
+   "normalPrice": 539,
+   "note": "per set, €240 lager dan de adviesprijs"
+  },
+  {
+   "product": "PHILIPS Espressomachine 1200 Series EP1200/00",
+   "size": null,
+   "deal": null,
+   "price": 219,
+   "normalPrice": 329,
+   "note": "per stuk, €110 lager dan de adviesprijs, +2000 Air Miles 199.00"
+  },
+  {
+   "product": "TOMADO Koelkast Tafelmodel TL1470ZB zwart",
+   "size": null,
+   "deal": null,
+   "price": 145,
+   "normalPrice": 269,
+   "note": "per stuk, €124 lager dan de adviesprijs"
+  },
+  {
+   "product": "WMF 30-delige Atria bestekset",
+   "size": "Voor 6 personen",
+   "deal": null,
+   "price": 75,
+   "normalPrice": 149,
+   "note": "€74 lager, +1000 Air Miles"
+  },
+  {
+   "product": "vtwonen 16-delige porseleinen serviesset",
+   "size": "Voor 4 personen",
+   "deal": null,
+   "price": 49,
+   "normalPrice": 129,
+   "note": "€80 lager"
+  },
+  {
+   "product": "SCHOTT ZWIESEL 8-delige wijnglazensset Tulip",
+   "size": "4x + 4x",
+   "deal": null,
+   "price": 29,
+   "normalPrice": 49,
+   "note": "€20 lager, +500 Air Miles"
+  },
+  {
+   "product": "moa Wijnkoelkast",
+   "size": "Tot 28 flessen",
+   "deal": null,
+   "price": 299,
+   "normalPrice": 449,
+   "note": "€150 lager"
+  },
+  {
+   "product": "Diesel Sound of the Brave giftset",
+   "size": null,
+   "deal": null,
+   "price": 35.99,
+   "normalPrice": 46,
+   "note": "Inclusief eau de toilette spray 50 ml en Showergel 75 ml"
+  },
+  {
+   "product": "Zadig & Voltaire This is Her! giftset",
+   "size": "100 ml",
+   "deal": null,
+   "price": 49.99,
+   "normalPrice": null,
+   "note": "Inclusief eau de parfum spray 50 ml en bodylotion 50 ml"
+  },
+  {
+   "product": "Narciso Rodriguez For Her",
+   "size": null,
+   "deal": null,
+   "price": 39.99,
+   "normalPrice": 56,
+   "note": "per stuk"
+  },
+  {
+   "product": "Parfum voor hem Bilv Viktor & Rolf Spicebomb Extreme",
+   "size": "50 ml",
+   "deal": null,
+   "price": 49.99,
+   "normalPrice": 60,
+   "note": "De actieprijzen variëren van 37.99-49.99"
+  }
+ ]
+}

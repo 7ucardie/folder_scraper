@@ -1,0 +1,1236 @@
+{
+ "name": "Nettorama",
+ "ok": true,
+ "source": "https://www.nettorama.nl/actiefolder",
+ "scraped": "2026-12-07",
+ "validFrom": "2026-12-07",
+ "validUntil": "2026-12-13",
+ "validUntilGuessed": false,
+ "pages": 20,
+ "offers": [
+  {
+   "product": "Handsinaasappels",
+   "size": "net 2 kilo",
+   "deal": null,
+   "price": 1.89,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS!"
+  },
+  {
+   "product": "Varkenhaas",
+   "size": "500 gram",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Blauwe- of rode bessen of frambozen",
+   "size": "per schaal",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Conferencepeeren",
+   "size": "per kilo",
+   "deal": null,
+   "price": 1.25,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Mango",
+   "size": "2 stuks",
+   "deal": null,
+   "price": 2.5,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Masafi dadels",
+   "size": "doos 500 gram",
+   "deal": "per doos",
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Aardappelen",
+   "size": "5 kilo/zogenaamd kriel of delicatesse, s",
+   "deal": "per schaal",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Zoete aardappel",
+   "size": "600 gram",
+   "deal": null,
+   "price": 0.89,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Rode puntpaprika",
+   "size": "zak 2 stuks",
+   "deal": "per zak",
+   "price": 1.25,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Verpackte spinazie of gekrulde spinazie",
+   "size": "zak 400 gram",
+   "deal": "per zak",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Cherrytomaatjes",
+   "size": "per schaal",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "UITGEKEND VOOR 80 CENT!"
+  },
+  {
+   "product": "Verkakte spinazie of gekrulde spinazie",
+   "size": "250/pack 500 gram",
+   "deal": "per stuk",
+   "price": 0.89,
+   "normalPrice": null,
+   "note": "WIJ BLIJVEN GOEDKOOP"
+  },
+  {
+   "product": "Boerenbgroenten, broccoli- of bloemkoolroosjes, wortels, sperziebonen, pompoenblokjes of champignons",
+   "size": "300-400 gram",
+   "deal": "EXTRA LANG LAAGI",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Groentmix, broccoli- of bloemkoolroosjes, wortels, sperziebonen, pompoenblokjes of champignons",
+   "size": "300-400 gram",
+   "deal": "EXTRA LANG LAAGI",
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Andijvie fijn 250 gram boerenbad grof 300 gram Friséesla 500 gram Rucola 100 gram aardappelen 800 gram",
+   "size": null,
+   "deal": "EXTRA LANG LAAGI",
+   "price": 2.5,
+   "normalPrice": null,
+   "note": "2 zakken"
+  },
+  {
+   "product": "Verspaket maaltijd alle varianten",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Pink Lady, Jass of Granny Smith appels schaal 6 sticks",
+   "size": null,
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "per schaal"
+  },
+  {
+   "product": "Pitloos witte of rode druiven",
+   "size": "schaal 500 gram",
+   "deal": null,
+   "price": 4.5,
+   "normalPrice": null,
+   "note": "2 schalen"
+  },
+  {
+   "product": "Rode uien",
+   "size": null,
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "kilonet"
+  },
+  {
+   "product": "Saugroenten paprika, komkommer of tomaten",
+   "size": "schaal 200-275 gram",
+   "deal": null,
+   "price": 5,
+   "normalPrice": null,
+   "note": "3 schalen"
+  },
+  {
+   "product": "Bosspeen",
+   "size": null,
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Beenham culinair natural of honing mosterd style of boerenbeenham culinair natural of gerookt",
+   "size": "500 gram",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Kipfilethaagjes naturel of brinjaal of kipfiletskjes",
+   "size": "250 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Ambachtelijke Hageworst/wourst",
+   "size": "per stuk",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gebraden roeibiet, rundervlees of jambon serrano",
+   "size": "100 gram",
+   "deal": null,
+   "price": 2.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Roompeat, hamburlet, krabbles, vlees- of groentekluos",
+   "size": "400 gram",
+   "deal": null,
+   "price": 2.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Runderlappen of runderpastei",
+   "size": "400 gram",
+   "deal": null,
+   "price": 5.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Schaphoeve beerderskaas olijf-tomaat of oud",
+   "size": "250 gram",
+   "deal": null,
+   "price": 2.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Beenham, kattengedel, bourgeondische omhelst of gemengd",
+   "size": "100 gram",
+   "deal": null,
+   "price": 1.75,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "KIES & MIX",
+   "size": "4 STUKS",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HEEL BROOD",
+   "size": null,
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "ZAK 8 STUKS Bollen",
+   "size": "8 STUKS",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "ZAK 4 STUKS Reuze muesli- of rozijnen- krentenbollen",
+   "size": "4 STUKS",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Bruin meergrain",
+   "size": null,
+   "deal": "HEEL BROOD",
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Volkoren",
+   "size": null,
+   "deal": "HEEL BROOD",
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Rozemarijn",
+   "size": null,
+   "deal": "HEEL BROOD",
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Halve appelstaart met uitgroom",
+   "size": "PER STUK",
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Halve- of volkoren krentenbollen",
+   "size": "3 STUKS",
+   "deal": "ONGEKEND VOOR 80 CENT!",
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Almhof yoghurt, vla, kwark of roeeryoghurt",
+   "size": "500 gram",
+   "deal": "2 BEKERS",
+   "price": 2.5,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS!"
+  },
+  {
+   "product": "Danio romige kwark alle varianten",
+   "size": "450 gram",
+   "deal": "2 BEKERS",
+   "price": 2.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Danette Danette pistache of caramel",
+   "size": "pak 4 bakjes",
+   "deal": "PER PAK",
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "OP=OP!"
+  },
+  {
+   "product": "Unilklaas milde geraskte kaas",
+   "size": "175-200 gram",
+   "deal": "OP=OP!",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "XL ZAK"
+  },
+  {
+   "product": "Tante Fanny taarL-S, quichesofder of roombotér",
+   "size": "pak 300/400 gram",
+   "deal": "PER PAK",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "OP=OP!"
+  },
+  {
+   "product": "Jonge kaas",
+   "size": null,
+   "deal": "DISCOUNTPRIJS! 1000 GRAM",
+   "price": 6,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Tiramisu bak",
+   "size": "500 gram",
+   "deal": "PER BAK",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Ambachtelijke chocolademousse melk of wit",
+   "size": "bak 250 gram",
+   "deal": "PER BAK",
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Zuivelhoeve Boer'n yoghurt alle varianten",
+   "size": null,
+   "deal": "PER BEKER",
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "ONGEVKEND VOOR 80 CENT!"
+  },
+  {
+   "product": "gwoon® Diepvriesfruit alle varianten",
+   "size": "pak 25/250 gram",
+   "deal": "3 PAKKEN",
+   "price": 5,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS!"
+  },
+  {
+   "product": "Topking vlamtosti",
+   "size": "pak 2 stuks",
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Iglo ping & baar zeekaak sensatie alle varianten, OP=OP!",
+   "size": null,
+   "deal": "PER STUK",
+   "price": 3.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Wagner pizza fina alle varianten",
+   "size": null,
+   "deal": "3 PAKKEN",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Sigarenbroodje gestoofd rundvlees dobbelstendje pak 2x125 gram",
+   "size": null,
+   "deal": "PER PAK",
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Padifood bami of nasi goreng met groenten satésaus",
+   "size": null,
+   "deal": "PER SCHAAL",
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HekHal OP-OP!",
+   "size": "100 GRAM",
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Roze garnalen",
+   "size": null,
+   "deal": "PER PAK",
+   "price": 2.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Zalmfilet met huid AH",
+   "size": "250 gram",
+   "deal": "PAK 2 STUKS",
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Noorse gerookt zalm",
+   "size": "pak 30 gram",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "per pak"
+  },
+  {
+   "product": "Jäger kaas",
+   "size": null,
+   "deal": "DISCOUNTPRIJS",
+   "price": 6,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Tocaccia",
+   "size": null,
+   "deal": "2 STUKS",
+   "price": 2.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gemengte vissalade",
+   "size": "pak 300 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "per pak"
+  },
+  {
+   "product": "Kwekkeboom oven en airfryer kip bitterballenof Old Amsterdam croquetten",
+   "size": "pak 300 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "per pak, OP-OP!"
+  },
+  {
+   "product": "Kaasplateau of Beet",
+   "size": "schaal ca. 300 gram",
+   "deal": null,
+   "price": 6,
+   "normalPrice": null,
+   "note": "per schaal"
+  },
+  {
+   "product": "Mediterranea Tomate pizza of knoflook cibatta",
+   "size": null,
+   "deal": "2 STUKS",
+   "price": 2.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Kies & Mix Tapas diverse soorten combineer u vrijelijk",
+   "size": "5 stuks",
+   "deal": null,
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Duyvis tiger-, nootje- en borrelnootjes",
+   "size": "alle varianten, zak 275 gram",
+   "deal": null,
+   "price": 1.89,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Old Amsterdam creme brie",
+   "size": "pak 150 gram",
+   "deal": "2 PAKJES",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gerookte eend gesneden",
+   "size": "pak",
+   "deal": "OP-OP!",
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Brouwerij van de Morcosaar Amstel 1870",
+   "size": "fles 750 ml",
+   "deal": "2 X FLESSEN",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Spa",
+   "size": null,
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per fles"
+  },
+  {
+   "product": "Carbonell groene olijven zonder pit",
+   "size": "680 gram",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Heinz tomato puree",
+   "size": "140 gram",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per blik"
+  },
+  {
+   "product": "gwoon Bloemkoolstukken",
+   "size": "1 kg",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per blik"
+  },
+  {
+   "product": "Bolletje Zoute Pepsels",
+   "size": null,
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Bolletje Pepsels",
+   "size": null,
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per zak"
+  },
+  {
+   "product": "Van Gilse fris kistakhuizen",
+   "size": "6 x 10 gram",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per pak"
+  },
+  {
+   "product": "gwoon weetabix",
+   "size": "2 rollen",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "gwoon Zoetwatervissen",
+   "size": null,
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Chio pom-bär of Heartbreakers classic",
+   "size": "60/80 gram",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Smint duo boorsuiker per pak",
+   "size": "1 stuk, 50ml",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "gwoon Kattensnoep",
+   "size": "2 stuks of 100g",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Page wc-rol toiletpapier",
+   "size": "4 rollen",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Jaarbeursens per bakker",
+   "size": null,
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Wilhelmina peppermunt per zak",
+   "size": "250 gram",
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Primoro pasta",
+   "size": null,
+   "deal": null,
+   "price": 0.8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Pickwick 1-aam thee spices, herbals, green of rooibos",
+   "size": "15/20 zakjes",
+   "deal": null,
+   "price": 1.22,
+   "normalPrice": null,
+   "note": "2 PAKJES DISCOUNTPRIJS!"
+  },
+  {
+   "product": "Coca-Cola",
+   "size": "4 x 1.5 liter",
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": "PER 4-PACK, alle varianten"
+  },
+  {
+   "product": "Dr. Oetker mix voor kwark- of muesli/aardbeien",
+   "size": "pak 370-420 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "PER PAK"
+  },
+  {
+   "product": "Oatly haverdrink",
+   "size": "alle varianten, litrpak",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "PER PAK"
+  },
+  {
+   "product": "Kellogg's ontbijtgranen",
+   "size": "alle varianten, pak 330-410 gram",
+   "deal": null,
+   "price": 2.69,
+   "normalPrice": null,
+   "note": "PER PAK"
+  },
+  {
+   "product": "First Choice Cola",
+   "size": "4 x 1.5 liter",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "PER 4-PACK, alle varianten"
+  },
+  {
+   "product": "Lassie TOVER",
+   "size": "3 pakken",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS"
+  },
+  {
+   "product": "Lassie ZILVER VLIES",
+   "size": "3 pakken",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS"
+  },
+  {
+   "product": "Heineken",
+   "size": null,
+   "deal": "25% EXTRA KORTING",
+   "price": 14.22,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Grolsch",
+   "size": null,
+   "deal": "25% EXTRA KORTING",
+   "price": 13.22,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Amstel",
+   "size": null,
+   "deal": "25% EXTRA KORTING",
+   "price": 13.47,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Warsteiner",
+   "size": null,
+   "deal": "25% EXTRA KORTING",
+   "price": 14.92,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Hertog",
+   "size": null,
+   "deal": "25% EXTRA KORTING",
+   "price": 12.25,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Mouisline AARDAPPELPUREE NATUURLIJK",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "PER PAK"
+  },
+  {
+   "product": "Bertolli OLIE",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "PER FLES"
+  },
+  {
+   "product": "Knorr Jacht Saus",
+   "size": null,
+   "deal": "2 zakjes",
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS!"
+  },
+  {
+   "product": "Specialaal Bier",
+   "size": "2 x 1 flessen",
+   "deal": null,
+   "price": 8.99,
+   "normalPrice": null,
+   "note": "EXTRA LANG LAAG!"
+  },
+  {
+   "product": "Spa Touch",
+   "size": "per fles",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Hertog Jan Grand Blonde of tripel of Tripel Karmeliet",
+   "size": "per pak",
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Straffe Hendrik",
+   "size": "per fles",
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Bier assortiment",
+   "size": "xl fles",
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Pepsi, 7UP of Rivella",
+   "size": "1.5 liter",
+   "deal": "3 flessen",
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "DISCOUNTPRIJS"
+  },
+  {
+   "product": "Mars, Snickers of Twix",
+   "size": "pak 3 stuks",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Red Band of Venco XL",
+   "size": "zakje 235-280 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "XS ZAK"
+  },
+  {
+   "product": "BiFi original",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "PER PAK"
+  },
+  {
+   "product": "gwoon® kies & mix!",
+   "size": "3 zakken",
+   "deal": null,
+   "price": 5,
+   "normalPrice": null,
+   "note": "150-250 gram"
+  },
+  {
+   "product": "gwoon® cashewnoten gezouten of naturel",
+   "size": "175 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "PER BAK"
+  },
+  {
+   "product": "gwoon® biologisch hazelnoten noten mix",
+   "size": "200 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "PER ZAK"
+  },
+  {
+   "product": "Pampers alle varianten",
+   "size": "2 pakken",
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Sun pre-sport vaatwastabletten lemon",
+   "size": "XXL 64",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OH-OP"
+  },
+  {
+   "product": "Brea chardonnay wijnbrand blanc fles",
+   "size": "750 ml",
+   "deal": "2 FLESSEN",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Brea pinot gris blanc",
+   "size": "750 ml",
+   "deal": "2 FLESSEN",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Brea primitivo",
+   "size": "750 ml",
+   "deal": "2 FLESSEN",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Lala + Lügli appenzeller mzk",
+   "size": "750 ml",
+   "deal": "2 FLESSEN",
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Lala + Lügli sauvignon blanc",
+   "size": "750 ml",
+   "deal": "2 FLESSEN",
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Lala + Lügli chablis mzk",
+   "size": "750 ml",
+   "deal": "PER FLES",
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Remila BAKKEN BRADEN",
+   "size": null,
+   "deal": "5 FLESSEN",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Page toiletpapier compleet schoon",
+   "size": "2 x 16 rollen",
+   "deal": null,
+   "price": 8.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Bergé d'Oro appenzeller colombard",
+   "size": null,
+   "deal": "PER FLES",
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Castillo de Fuendejalon Colares tinto",
+   "size": null,
+   "deal": "PER FLES",
+   "price": 4.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Vini Chianti",
+   "size": "750 ml",
+   "deal": "2 FLESSEN",
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Dreft 3 in 1 power spray",
+   "size": "fles 500 ml",
+   "deal": "2 stuks",
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Andrélon shampoo of conditioner",
+   "size": null,
+   "deal": "2 stuks",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Sanicur bad & douschgel",
+   "size": "original of sensitive, herkjes",
+   "deal": "2 stuks",
+   "price": 4,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Diversos deo",
+   "size": "blk 150 ml",
+   "deal": "2 stuks",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Dobro afwasmiddel citroen",
+   "size": "fles 500 ml",
+   "deal": "2 stuks",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Sun vaatwas tabletten all in 1",
+   "size": "normaal of lemon, pak 10 stuks",
+   "deal": "2 pakken",
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Lenor pods",
+   "size": "alle varianten",
+   "deal": "2 pakken",
+   "price": 9,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Dove deo of deodorant",
+   "size": "alle varianten, 50-450 ml",
+   "deal": "2 stuks",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Always",
+   "size": "alle varianten",
+   "deal": null,
+   "price": 7,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Finish powerpasti",
+   "size": "utilizzare 1x scandetti, fit 70 stuks",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Robijn wasverzachter",
+   "size": "alle varianten, 750 ml",
+   "deal": "3 STUKS",
+   "price": 6,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Dreft platinum vaatjes",
+   "size": "tabletten uit 110 gram",
+   "deal": "MEGA PAK",
+   "price": 10.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Lenor geurkoster",
+   "size": "pak 115 gram of wasverzachter flacon 882",
+   "deal": "2 STUKS",
+   "price": 8,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Axe deo de douchegel",
+   "size": "alle varianten, 150/250 ml",
+   "deal": "2 STUKS",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Stahlotox",
+   "size": "alle varianten, gel/tube of fles 75/200 ",
+   "deal": null,
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gamier loving blends conditioner, shampoo of kaarmaker",
+   "size": "alle varianten",
+   "deal": "2 STUKS",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Elvive shampoo of conditioner",
+   "size": "alle varianten, 250-300 ml",
+   "deal": "2 STUKS",
+   "price": 7,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Oral-B",
+   "size": "alle varianten, tube 75 ml",
+   "deal": "3 STUKS",
+   "price": 6,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Libresse",
+   "size": "alle varianten",
+   "deal": "2 STUKS",
+   "price": 4,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "A-merken (various)",
+   "size": null,
+   "deal": "10% extra korting bij 2 stuks",
+   "price": null,
+   "normalPrice": null,
+   "note": "bóvenop onze lage prijzen, lage prijs garantie, op ruim 2.500 A-merken bij Netto"
+  },
+  {
+   "product": "Hertensbiefstuk OP-OP",
+   "size": "100 gram",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Geslachte eend-halve 1/2 stuk",
+   "size": "100 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Eendenlever OP-OP",
+   "size": "100 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Gerookte eend gesneden pak 95 gram OP-OP",
+   "size": "per pak",
+   "deal": null,
+   "price": 4.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Wildzwijnspicereuxi OP-OP",
+   "size": "100 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "JUMBO",
+   "size": null,
+   "deal": "BIJ 2 STUKS 10% EXTRA KORTING",
+   "price": 83.3,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Nettorama",
+   "size": null,
+   "deal": "BIJ 2 STUKS 10% EXTRA KORTING",
+   "price": 58.56,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Coolbest fruitdrink",
+   "size": "literpak",
+   "deal": "DISCOUNTPRIJS! PER PAK",
+   "price": 0.79,
+   "normalPrice": null,
+   "note": "alle fruitdrink varianten"
+  }
+ ]
+}
