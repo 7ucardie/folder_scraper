@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-09T18:18:11.414Z",
+ "generated": "2026-12-10T20:02:01.088Z",
  "shops": {
   "hoogvliet": {
    "name": "Hoogvliet",
@@ -2653,17 +2653,14 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "crystal-clear-appel-peer-4x250ml-754157DS",
       "crystal-clear-citroen-smaak-drank-1l-751380FLS",
       "crystal-clear-cranberry-smaak-drank-1l-751348FLS",
-      "crystal-clear-framboos-citroen-4-x-250ml-754159DS",
       "crystal-clear-koolzuurvrij-appel-peer-1l-752773FLS",
+      "crystal-clear-koolzuurvrij-citroen-passievrucht-1l-752777FLS",
       "crystal-clear-koolzuurvrij-framboos-bosbes-1l-752774FLS",
       "crystal-clear-koolzuurvrij-sinaasappel-mandarijn-1l-752776FLS",
       "crystal-clear-mango-sinaasappel-4-x-250ml-754158DS",
       "crystal-clear-perzik-smaak-1l-751344FLS",
-      "crystal-clear-sparkling-cherry-fles-1l-751349FLS",
-      "crystal-clear-sparkling-lemon-cactus-fles-1l-751381FLS",
       "crystal-clear-sparkling-lemon-fles-0,5l-431121FLS",
       "crystal-clear-sparkling-lemon-fles-6-x-0,5l-431121PKL",
       "pepsi-1-l-608028FLS",
@@ -2677,8 +2674,7 @@
       "pepsi-zero-lime-4x250ml-740433DS",
       "pepsi-zero-strawberry-cream-soda-330ml-740434BLK",
       "pepsi-zero-sugar-0,5-l-608048FLS",
-      "pepsi-zero-sugar-1,5-l-608046FLS",
-      "pepsi-zero-sugar-1-l-608043FLS",
+      "pepsi-zero-sugar-6-x-330ml-740281PAK",
       "pepsi-zero-sugar-cherry-flavour-15-l-608181FLS",
       "pepsi-zero-sugar-lemon-flavour-1,5-l-608182FLS",
       "sodastream-pepsi-zero-sugar-soda-mix-440-ml-778998FLS"
@@ -2692,9 +2688,11 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "jumbo-aardappelen-kruimig-stamppot-600-g-702956ZK",
       "jumbo-aardappelen-stamppot-1-kg-211819ZK",
       "jumbo-hutspot-1-kg-212150STK",
-      "maggi-zuurkool-creme-fraiche-56g-684707ZK"
+      "maggi-zuurkool-creme-fraiche-56g-684707ZK",
+      "olvarit-hutspot-met-bulgur-en-kalkoen-633401ZK"
      ]
     },
     {
@@ -2705,7 +2703,6 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "1fruit-appel-200ml-764448PAK",
       "1fruit-peer-200ml-764449PAK",
       "1fruit-sinaasappel-200ml-764460PAK"
      ]
@@ -2718,9 +2715,9 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "jumbo-biologische-rode-uien-500-g-772446NET",
       "jumbo-gesneden-rode-uien-150-g-778137ZK",
-      "jumbo-rode-uien-extra-groot-1-kg-213015NET",
-      "jumbo-rode-uien-extra-groot-3-stuks-770751NET",
+      "jumbo-gesneden-rode-uien-150-g-790927ZK",
       "jumbo-rode-uien-van-goede-aarde-500-g-213005NET"
      ]
     },
@@ -2733,21 +2730,24 @@
      "note": null,
      "products": [
       "activit-mango-passion-fruit-500ml-749119FLS",
-      "bacardi-mango-daiquiri-250ml-751802BLK",
       "bozu-mango-iced-tea-250ml-613732BLK",
       "clipper-mango-citrus-organic-infusion-20-stuks-36-g-567735DS",
       "coolbest-mango-dream-15-l-value-pack-420554PAK",
       "danio-mangopassievrucht-450gr-640112CUP",
       "jarritos-mango-370ml-667948FLS",
       "jumbo-mango-120-g-617674DS",
+      "jumbo-mango-190-g-618379DS",
       "jumbo-mango-779641STK",
       "jumbo-mango-eetrijp-2-stuks-714540PAK",
       "jumbo-mango-gedroogd-100-g-786389ZK",
       "jumbo-mango-waterijsjes-12-stuks-428925DS",
       "lowlander-mango-ipa-35-alc-bier-fles-330-ml-668874FLS",
+      "lowlander-mango-ipa-non-alc-bier-fles-330-ml-752898FLS",
       "maaza-mango-fruit-drink-1-l-62389PAK",
       "maaza-mango-no-sugar-added-1-l-616745PAK",
       "pickwick-mango-fruit-thee-20-stuks-79282KST",
+      "pirulo-mango-5-stuks-673190PAK",
+      "sisi-mango-330ml-740445BLK",
       "somersby-mango-lime-4x330ml-736004DS",
       "sportlife-mango-orange-flavour-suikervrije-kauwgom-99-g-582315POT",
       "stelz-mango-00-250ml-740238BLK"
@@ -2824,6 +2824,7 @@
      "note": null,
      "products": [
       "jumbo-geschrapte-wortelen-300-g-643950ZK",
+      "jumbo-geschrapte-wortelen-500-g-212166STK",
       "jumbo-snack-wortel-bleekselderij-200-g-736508ZK",
       "nestle-baby-snack-wavy-chips-appel-wortel-12-36-maanden-35-g-774266STK"
      ]
@@ -2836,14 +2837,18 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "hak-spinazie-330-g-97354POT",
       "hak-spinazie-630-g-112370POT",
+      "hak-spinazie-met-room-345-g-785193POT",
       "iglo-spinazie-a-la-creme-500-g-388824DS",
-      "iglo-spinazie-fijn-gehakt-500-g-388775DS",
-      "iglo-spinazie-fijn-gehakt-750-g-64548DS",
+      "iglo-spinazie-a-la-creme-750-g-64554DS",
       "iglo-spinazie-met-boursin-450-g-752539DS",
+      "jumbo-baby-spinazie-100-g-362303ZK",
       "jumbo-biologisch-baby-spinazie-50-g-709938ZK",
       "jumbo-spinazie-a-la-creme-450-g-610253DS",
-      "jumbo-spinazie-a-la-creme-800-g-766251DS"
+      "jumbo-spinazie-a-la-creme-800-g-766251DS",
+      "jumbo-spinazie-cordon-bleu-500-g-516737BAK",
+      "olvarit-spinazie-kip-aardappel-12-maanden-250-g-172404POT"
      ]
     },
     {
@@ -2884,6 +2889,7 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "jumbo-griekse-gehaktschotel-verspakket-3-4-personen-736007DS",
       "jumbo-verspakket-griekse-gehaktschotel-3-4-personen-779069STK"
      ]
     },
@@ -2903,6 +2909,7 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "jumbo-griekse-gehaktschotel-verspakket-3-4-personen-736007DS",
       "jumbo-verspakket-griekse-gehaktschotel-3-4-personen-779069STK"
      ]
     },
@@ -2922,7 +2929,6 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "jumbo-s-verse-soep-bospaddenstoel-truffelsmaak-500-g-723700EM",
       "jumbo-s-verse-soep-indiase-stijl-linzen-500-g-730199BKR",
       "jumbo-s-verse-soep-mosterd-spekjes-500-g-723669EM",
       "jumbo-s-verse-soep-oosterse-stijl-pompoen-500-g-729880BKR",
@@ -2943,9 +2949,7 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "jumbo-tempeh-naturel-395g-680367BAK",
       "jumbo-tofu-met-rooksmaak-200g-680369BAK",
-      "jumbo-tofu-naturel-375g-680366STK",
       "jumbo-tofu-reepjes-asian-style-180g-680368STK"
      ]
     },
@@ -2985,8 +2989,6 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "jumbo-plantaardige-kip-schnitzel-2-stuks-681344TRA",
-      "jumbo-plantaardige-kip-schnitzel-voordeelverpakking-4-stuks-681018TRA",
       "jumbo-scharrelkip-kip-krokant-schnitzel-2-stuks-515000BAK"
      ]
     },
@@ -3033,7 +3035,10 @@
      "deal": null,
      "price": 1,
      "normalPrice": null,
-     "note": null
+     "note": null,
+     "products": [
+      "jumbo-triangels-meergranen-2-stuks-143559PAK"
+     ]
     },
     {
      "product": "Kaneelbroodjes",
@@ -3072,8 +3077,6 @@
       "campina-vla-hopjes-smaak-500-ml-527063PAK",
       "campina-vla-limited-edition-1l-673390PAK",
       "campina-vla-rum-smaak-rozijnen-1-l-737711PAK",
-      "campina-vla-slagroom-vanillesmaak-1-l-527089PAK",
-      "campina-vla-vanille-smaak-1-l-526921DSL",
       "campina-vla-vanille-smaak-1-l-526921PAK",
       "campina-vla-vanillesmaak-500-ml-526972PAK",
       "chocolade-vla-1-l-751932PAK",
@@ -3126,8 +3129,8 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "chocomel-0-suiker-toegevoegd-1-l-203654PAK",
       "chocomel-0-suiker-toegevoegd-6x200ml-61330BLK",
-      "chocomel-0-suiker-toegevoegd-voordeelpak-1,5-l-408949PAK",
       "chocomel-6-x-200-ml-61470PAK",
       "chocomel-cacaodrank-high-protein-750ml-736182PAK",
       "chocomel-chocolademelk-dark-1l-781487PAK",
@@ -3138,8 +3141,10 @@
       "chocomel-plantaardig-1-l-523885PAK",
       "chocomel-protein-cacaodrank-300ml-pet-771956FLS",
       "chocomel-vol-1-l-75729PAK",
+      "chocomel-vol-blik-4-x-6-x-250ml-540724TRL",
       "chocomel-vol-blik-6-x-250ml-540724PAK",
-      "chocomel-vol-utz-mb-24x200ml-755383TRA"
+      "chocomel-vol-voordeel-8-x-1,5-l-92679DSL",
+      "chocomel-voordeelpak-1,5-l-92679PAK"
      ]
     },
     {
@@ -3155,6 +3160,7 @@
       "hipro-protein-drink-bosbes-300-ml-585526FLS",
       "hipro-protein-drink-framboos-aardbei-300ml-433886DSL",
       "hipro-protein-drink-framboos-aardbei-300ml-433886FLS",
+      "hipro-protein-drink-mango-300ml-494984DSL",
       "hipro-protein-drink-mango-300ml-494984FLS",
       "hipro-protein-drink-perzik-passievrucht-300-ml-547423FLS",
       "hipro-protein-drink-stracciatella-300ml-547424FLS",
@@ -3178,15 +3184,13 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "danio-luchtige-kwark-aardbei-2-x-125-g-310557PAK",
       "danio-luchtige-kwark-aardbei-vanillesmaak-2-x-125-g-876844BAK",
       "danio-luchtige-kwark-bosbes-2-x-125-g-310573PAK",
-      "danio-romige-kwark-aardbei-450g-681954BKR",
-      "danio-romige-kwark-bosbes-450g-522817BKR",
+      "danio-luchtige-kwark-vanille-perzik-passievrucht-2-x-125g-610710PAK",
       "danio-romige-kwark-kers-450-g-409201CUP",
       "danio-romige-kwark-mango-kiwi-banaan-450-g-81085PAK",
       "danio-romige-kwark-perzik-450-g-692581BKR",
-      "danio-romige-kwark-vanille-smaak-450-g-886440BKR"
+      "danio-romige-kwark-stracciatella-450-g-384291BKR"
      ]
     },
     {
@@ -3244,7 +3248,8 @@
       "la-vache-qui-rit-cheez-dippers-8-x-35-g-584685DS",
       "la-vache-qui-rit-cheez-dippers-naturel-5-x-35-g-777843DS",
       "la-vache-qui-rit-light-8st-133g-720449PAK",
-      "la-vache-qui-rit-smeerkaas-40-naturel-8-puntjes-120-g-543975CUP"
+      "la-vache-qui-rit-smeerkaas-40-naturel-8-puntjes-120-g-543975CUP",
+      "la-vache-qui-rit-smeerkaas-chili-120-g-760291STK"
      ]
     },
     {
@@ -3263,9 +3268,9 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "boursin-cuisine-230-g-507367CUP",
+      "boursin-cuisine-light-met-knoflook-en-fijne-kruiden-230-g-756043CUP",
       "boursin-cuisine-tomaat-mediterrane-kruiden-230-g-740881CUP",
-      "boursin-garlic-herbs-roomkaas-150-g-188115STK",
-      "boursin-garlic-herbs-roomkaas-80-g-532495STK",
       "boursin-plantaardig-knoflook-kruiden-150g-703160DS",
       "boursin-roomkaas-knoflook-fijne-kruiden-125-g-213204BAK"
      ]
@@ -3278,7 +3283,7 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "jumbo-gekookte-gelderse-worst-200-g-730462STK",
+      "jumbo-gelderse-gekookte-worst-260-g-737835STK",
       "jumbo-gelderse-gekookte-worst-300-g-730463STK",
       "jumbo-gelderse-gekookte-worst-ca-100-g-733469KGR",
       "jumbo-gelderse-gekookte-worst-voordeelverpakking-ca-200-g-737838KGR"
@@ -3292,14 +3297,14 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "jumbo-amsterdamse-leverworst-ca-115-g-645769KGR",
       "jumbo-biologisch-leverworst-ca-120-g-669697KGR",
       "jumbo-leverworst-250-g-656530STK",
       "jumbo-leverworst-500-g-674044STK",
+      "jumbo-leverworst-ca-100-g-657050KGR",
+      "jumbo-plakjes-leverworst-175-g-608236BAK",
       "jumbo-saks-leverworst-kleintjes-3-stuks-a-35-g-68903ZK",
       "jumbo-saksische-leverworst-225-g-647656STK",
-      "jumbo-slagers-leverworst-225-g-647187STK",
-      "jumbo-slagers-leverworst-ca-130-g-641369KGR"
+      "jumbo-slagers-leverworst-225-g-647187STK"
      ]
     },
     {
@@ -3316,10 +3321,12 @@
       "jumbo-hoola-s-ui-kruiden-chips-100-g-758860ZK",
       "jumbo-italiaanse-kruiden-14-g-718304BUS",
       "jumbo-italiaanse-kruiden-55-g-721523BUS",
+      "jumbo-kaasblokjes-kruiden-jong-48-100-g-577087CUP",
       "jumbo-kingsize-pinda-s-zeezout-kruiden-350-g-576907ZK",
       "jumbo-knoflook-100-g-82080NET",
       "jumbo-knoflook-250-g-524704ZK",
       "jumbo-knoflook-50-g-721526BUS",
+      "jumbo-knoflook-dip-170-g-675254CUP",
       "jumbo-knoflook-gerookt-2-stuks-387553NET",
       "jumbo-kruiden-soepcroutons-75-g-429867ZK",
       "jumbo-paneermeel-kruiden-150-g-302275DS",
@@ -3327,6 +3334,7 @@
       "jumbo-s-groentetopping-knoflook-italiaanse-kruiden-60-g-779119EM",
       "jumbo-tomatenblokjes-met-kruiden-400-g-744312BLK",
       "kruidencreme-100-g-570068KP",
+      "remia-knoflook-tafelsaus-300ml-739061FLS",
       "verse-knoflook-213178STK",
       "verstegen-knoflook-met-molen-43-g-143049STK",
       "yildriz-knoflook-turkse-kebab-265-ml-550754FLS"
@@ -3406,32 +3414,25 @@
      "products": [
       "jumbo-ansjovis-filets-in-olijfolie-46-g-717189BLK",
       "jumbo-filet-a-la-minute-gemarineerd-kip-ca-230-g-635915KGR",
-      "jumbo-filet-americain-3-x-35-g-294765ZK",
       "jumbo-filet-americain-carpaccio-150-g-141853BAK",
-      "jumbo-filet-americain-mager-150-g-607398BAK",
+      "jumbo-filet-americain-mager-150-g-618469BAK",
       "jumbo-filet-americain-martino-150-g-63125BAK",
       "jumbo-filet-americain-met-ui-150-g-618500BAK",
-      "jumbo-filet-americain-naturel-150-g-281072BAK",
-      "jumbo-filet-americain-naturel-150-g-291849BAK",
-      "jumbo-filet-americain-naturel-150-g-626537BAK",
-      "jumbo-filet-americain-naturel-70-g-54399STK",
       "jumbo-filet-americain-peper-150-g-291889BAK",
       "jumbo-filet-americain-plantaardig-150-g-662484CUP",
       "jumbo-filet-americain-speciaal-175-g-207108BAK",
+      "jumbo-filet-americain-ui-150-g-291880BAK",
       "jumbo-filet-d-ardenne-ca-100-g-645705KGR",
       "jumbo-filet-de-saxe-ca-100-g-214904KGR",
-      "jumbo-pate-met-eend-adult-100-g-789903CUP",
       "jumbo-pate-met-fazant-ca-125-g-768209KGR",
       "jumbo-pate-met-gekonfijte-uitjes-ca-140-g-381019KGR",
       "jumbo-pate-met-haas-rijke-wildsmaak-ca-125-g-768210KGR",
       "jumbo-pate-met-ree-lichte-wildsmaak-ca-125-g-768208KGR",
       "jumbo-pate-wildzijn-cranberry-ca-125-g-768206KGR",
-      "jumbo-scharrelkip-filet-ca-415g-596700KGR",
       "jumbo-scharrelkip-filet-gemarineerd-2-stuks-596716KGR",
       "jumbo-vegetarische-filet-americain-175-g-719274TRA",
       "jumbo-vegetarische-filet-americain-peper-175-g-719273TRA",
       "jumbo-wilde-zalm-filet-675-g-487780ZK",
-      "profi-pate-firmowy-van-gevogelte-en-varkensvlees-250-g-787502CUP",
       "profi-pate-van-gevogelte-en-varkensvlees-met-tomaten-250-g-787501CUP",
       "sheba-in-pate-met-zalm-22-x-85-g-190659DSL",
       "sheba-in-pate-met-zalm-85-g-190659CUP"
@@ -3483,20 +3484,22 @@
      "products": [
       "knorr-asperge-cup-a-soup-3-x-175-ml-391057DS",
       "knorr-champignon-creme-cup-a-soup-10-x-175-ml-391050DS",
-      "knorr-chinese-kip-cup-a-soup-3-x-175-ml-394581DS",
+      "knorr-champignon-creme-cup-a-soup-3-x-175-ml-391053DS",
       "knorr-cup-a-soup-chinese-tomaat-3-x-175-ml-391056DS",
       "knorr-cup-a-soup-franse-ui-3-x-175-ml-391061DS",
+      "knorr-cup-a-soup-indiase-kerrie-3-x-175-ml-391059DS",
       "knorr-cup-a-soup-kip-10-x-175-ml-391055DS",
-      "knorr-cup-a-soup-kip-3-x-175-ml-391054DS",
       "knorr-cup-a-soup-koninginnen-3-x-175-ml-645657DS",
       "knorr-cup-a-soup-rundvlees-10-x-175ml-393200DS",
-      "knorr-cup-a-soup-tomaat-3-x-175-ml-391451DS",
+      "knorr-cup-a-soup-tomaat-10-x-175-ml-391052DS",
       "knorr-cup-a-soup-tomaat-creme-3-x-175-ml-391452DS",
       "knorr-erwt-cup-a-soup-3-x-175-ml-393433DS",
       "knorr-groente-cup-a-soup-10-x-175-ml-417072DS",
+      "knorr-groente-cup-a-soup-3-x-175-ml-391453DS",
       "knorr-hongaarse-goulash-cup-a-soup-3-x-175-ml-391457DS",
       "knorr-mosterd-cup-a-soup-3-x-175-ml-391458DS",
-      "knorr-pittige-tomaat-cup-a-soup-3-x-175-ml-391058DS"
+      "knorr-pittige-tomaat-cup-a-soup-3-x-175-ml-391058DS",
+      "knorr-rundvlees-cup-a-soup-3-x-175-ml-391060DS"
      ]
     },
     {
@@ -3507,7 +3510,6 @@
      "normalPrice": null,
      "note": null,
      "products": [
-      "van-wijngaarden-s-zaanse-mayonaise-200ml-499177TUB",
       "van-wijngaarden-s-zaanse-yoghurt-mayonaise-325ml-649893FLS"
      ]
     },
@@ -3547,6 +3549,8 @@
       "conimex-kroepoek-cassave-75g-764380ZK",
       "conimex-kroepoek-jakarta-pittig-75-g-765938ZK",
       "conimex-kroepoek-java-764381ZK",
+      "conimex-kroepoek-naturel-73-g-443598ZK",
+      "conimex-kroepoek-sate-75-g-764383ZK",
       "conimex-vegan-kroepoek-jakarta-75-g-765954ZK"
      ]
     },
@@ -3623,7 +3627,6 @@
      "note": null,
      "products": [
       "chio-chips-kettle-cooked-sea-salt-150-g-169219ZK",
-      "chio-chips-kettle-cooked-sweet-chilli-red-pepper-150-g-169231ZK",
       "chio-chips-salt-150-g-748160ZK",
       "chio-heartbreakers-classic-chips-30-g-687713ZK",
       "chio-heartbreakers-classic-party-pack-chips-170-g-398401ZK",
@@ -3644,23 +3647,28 @@
       "verkade-chocorondjes-melkchocolade-koekjes-150-g-705652PAK",
       "verkade-crunchy-haverkoek-koekjes-255-g-739215PAK",
       "verkade-crunchy-haverkoek-melkchocolade-koekjes-262-g-739214PAK",
+      "verkade-crunchy-meringue-framboos-witte-chocoladereep-90-g-779440PAK",
       "verkade-dubai-style-melkchocoladereep-93-g-738166PAK",
       "verkade-extra-puur-chocoladereep-90-g-690382PAK",
       "verkade-extra-puur-hazelnoot-chocoladereep-90-g-690383PAK",
       "verkade-frou-frou-vanille-wafels-61135PAK",
       "verkade-hazelnoot-melkchocolade-reep-90-g-690380PAK",
+      "verkade-knappertjes-koekjes-162119PAK",
       "verkade-kookchocolade-74-cacao-200-g-158609STK",
       "verkade-lange-nekken-melkchocolade-koekjes-5x2-stuks-73806PAK",
       "verkade-maria-biscuits-koekjes-200-g-162120STK",
       "verkade-melkchocolade-reep-90-g-690367PAK",
       "verkade-melkchocolade-voordeelreep-135-g-777020PAK",
       "verkade-nizza-kaneel-koekjes-240-g-226098STK",
+      "verkade-nizza-kokos-koekjes-240-g-212301STK",
       "verkade-nizza-kokos-melkchocolade-koekjes-177-g-546752PAK",
       "verkade-nobo-sprits-melkchocolade-koekjes-150-g-546733PAK",
+      "verkade-nobo-sprits-naturel-koekjes-150-g-525414PAK",
       "verkade-ovengebakken-shuttels-kaas-ui-150-g-161912DS",
       "verkade-prinses-aardbei-koekjes-5x2-stuks-653214DS",
       "verkade-puur-chocolade-voordeelreep-135-g-776969PAK",
       "verkade-puur-chocoladereep-90-g-690369PAK",
+      "verkade-san-francisco-naturel-koekjes-250-g-714061PAK",
       "verkade-san-francisco-naturel-zero-toegevoegd-suiker-267-g-714065PAK",
       "verkade-san-francisco-volkoren-koekjes-261-g-714067PAK",
       "verkade-smiles-koekjes-5x5-stuks-165481DS",
@@ -3678,7 +3686,6 @@
      "note": null,
      "products": [
       "jumbo-eierkoeken-10-stuks-605237ZK",
-      "jumbo-eierkoeken-4-stuks-554234ZK",
       "jumbo-eierkoeken-volkoren-300-g-365131ZK"
      ]
     },
@@ -3693,11 +3700,8 @@
       "croky-bolognese-flavour-200-g-651802ZK",
       "croky-chips-bolognese-100g-646753ZK",
       "croky-chips-explosions-paprika-150g-687707ZK",
-      "croky-chips-explosions-sweet-chili-150g-486344ZK",
-      "croky-chips-explosions-thai-curry-150g-773986ZK",
       "croky-chips-mexicano-200g-687709ZK",
       "croky-chips-naturel-200g-651801ZK",
-      "croky-chips-paprika-100g-646752ZK",
       "croky-chips-pop-d-potatoes-bolognese-85g-754677ZK",
       "croky-chips-snackbar-frikandel-speciaal-130g-730554ZK",
       "croky-paprika-flavour-200-g-651679ZK",
@@ -3706,10 +3710,11 @@
       "croky-pop-d-potatoes-paprika-flavour-85-g-754678ZK",
       "croky-snack-bolognese-rings-75g-423739ZK",
       "croky-snacks-patatas-fritas-paprika-100g-687706ZK",
+      "croky-tortilla-bolognese-flavour-160-g-702205ZK",
       "croky-tortilla-nacho-cheese-flavour-160-g-702203ZK",
       "croky-tortilla-paprika-flavour-160-g-702204ZK",
       "croky-tubes-nacho-cheese-flavour-100-g-637148ZK",
-      "croky-tubes-paprika-flavour-100-g-637146ZK"
+      "croky-tubes-sweet-chili-flavour-100-g-637147ZK"
      ]
     },
     {
@@ -3740,25 +3745,28 @@
      "note": "Alleen online",
      "products": [
       "duyvis-borrelnootjes-cheetos-chipito-200-g-760305ZK",
+      "duyvis-borrelnootjes-cocktail-pinda-noten-125-gr-201430STK",
       "duyvis-borrelnootjes-cocktail-pinda-noten-12x125-gr-201430DSL",
+      "duyvis-borrelnootjes-cocktail-pinda-noten-275-gr-354722ZK",
       "duyvis-borrelnootjes-cocktail-pinda-noten-450-gr-711680ZK",
       "duyvis-borrelnootjes-lay-s-patatje-joppie-200-g-760304ZK",
       "duyvis-borrelnootjes-oriental-pinda-noten-275-gr-355138ZK",
+      "duyvis-borrelnootjes-poesta-pinda-noten-275-gr-354590ZK",
       "duyvis-borrelnootjes-provencale-pinda-noten-125-gr-201419STK",
       "duyvis-borrelnootjes-provencale-pinda-noten-12x125-gr-201419DSL",
+      "duyvis-borrelnootjes-provencale-pinda-noten-275-gr-354724ZK",
       "duyvis-borrelnootjes-provencale-pinda-noten-450-gr-711679ZK",
       "duyvis-borrelnootjes-thai-sweet-chill-200-g-790358ZK",
       "duyvis-cashew-noten-zeezout-125-gr-18099ZK",
       "duyvis-feestnootjes-honey-bbq-pinda-noten-275g-744175ZK",
+      "duyvis-gezouten-pinda-noten-235-gr-59996ZK",
       "duyvis-gezouten-pinda-noten-370-g-59998ZK",
       "duyvis-oven-baked-pinda-s-honing-175-gr-94170ZK",
       "duyvis-oven-baked-pinda-s-original-225-gr-192005STK",
-      "duyvis-oven-roasted-gezouten-cashews-125-gr-524842ZK",
       "duyvis-oven-roasted-noten-mix-125-gr-524846ZK",
       "duyvis-pinda-s-ongezouten-235-gr-192008STK",
       "duyvis-pinda-s-teriyaki-gemarineerd-225-gr-192009STK",
-      "duyvis-tijgernootjes-bacon-kaas-pinda-noten-275-gr-354725ZK",
-      "duyvis-tijgernootjes-bacon-kaas-pinda-noten-450-gr-711681ZK"
+      "duyvis-tijgernootjes-bbq-paprika-pinda-noten-275-gr-354726ZK"
      ]
     },
     {
@@ -3769,12 +3777,11 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "jumbo-appel-rondo-koeken-6-stuks-300887PAK",
       "jumbo-appelkruimel-koeken-met-roomboter-300-g-192779PAK",
-      "jumbo-gevulde-koeken-met-roomboter-400-g-543216TRA",
       "jumbo-kokoskransen-koeken-6-stuks-292080STK",
       "jumbo-lekker-vrij-van-gluten-gevulde-koek-60-g-336478PAK",
       "jumbo-melkchocolade-koeken-met-suikerdecoratie-200-g-641934TRA",
-      "jumbo-mini-gevulde-koeken-met-roomboter-270-g-468323TRA",
       "jumbo-mini-roze-koek-6-stuks-605499PAK",
       "jumbo-pinda-koeken-met-melkchocolade-200-g-571808TRA",
       "jumbo-roze-koek-6-stuks-605501PAK"
@@ -3883,7 +3890,48 @@
      "deal": null,
      "price": 1,
      "normalPrice": null,
-     "note": "voor 1.00"
+     "note": "voor 1.00",
+     "products": [
+      "crystal-clear-citroen-smaak-drank-1l-751380FLS",
+      "crystal-clear-cranberry-smaak-drank-1l-751348FLS",
+      "crystal-clear-koolzuurvrij-appel-peer-1l-752773FLS",
+      "crystal-clear-koolzuurvrij-citroen-passievrucht-1l-752777FLS",
+      "crystal-clear-koolzuurvrij-framboos-bosbes-1l-752774FLS",
+      "crystal-clear-koolzuurvrij-sinaasappel-mandarijn-1l-752776FLS",
+      "crystal-clear-mango-sinaasappel-4-x-250ml-754158DS",
+      "crystal-clear-perzik-smaak-1l-751344FLS",
+      "crystal-clear-sparkling-lemon-fles-0,5l-431121FLS",
+      "crystal-clear-sparkling-lemon-fles-6-x-0,5l-431121PKL",
+      "pepsi-1-l-608028FLS",
+      "pepsi-frisdrank-0,5-l-608044FLS",
+      "pepsi-frisdrank-1,5-l-608047FLS",
+      "pepsi-regular-6x330ml-740280PAK",
+      "pepsi-regular-multipack-fles-4x1,5l-618268PAK",
+      "pepsi-zero-caffeine-vrij-frisdrank-1,5-l-608026FLS",
+      "pepsi-zero-cream-soda-330ml-740435BLK",
+      "pepsi-zero-fles-multipack-4x1,5l-621114PAK",
+      "pepsi-zero-lime-4x250ml-740433DS",
+      "pepsi-zero-strawberry-cream-soda-330ml-740434BLK",
+      "pepsi-zero-sugar-0,5-l-608048FLS",
+      "pepsi-zero-sugar-6-x-330ml-740281PAK",
+      "pepsi-zero-sugar-cherry-flavour-15-l-608181FLS",
+      "pepsi-zero-sugar-lemon-flavour-1,5-l-608182FLS",
+      "royal-club-0-suiker-tonic-classic-4x250ml-718901DS",
+      "royal-club-bitter-lemon-0-4-x-250ml-709785DS",
+      "royal-club-bitter-lemon-0-suiker-fles-1l-429639FLS",
+      "royal-club-bitter-lemon-fles-1l-469606FLS",
+      "royal-club-ginger-ale-fles-1l-429203FLS",
+      "royal-club-ginger-beer-1l-436015FLS",
+      "royal-club-lemon-soda-4x250ml-740461DS",
+      "royal-club-pink-grapefruit-0-1l-666855FLS",
+      "royal-club-pink-grapefruit-0-4-x-250ml-709767DS",
+      "royal-club-rose-lemonade-0-suiker-pet-1-l-480353FLS",
+      "royal-club-shandy-blik-6-x-330ml-540557PAK",
+      "royal-club-spritz-4x250ml-740444DS",
+      "royal-club-tonic-classic-0-suiker-fles-1l-436014FLS",
+      "royal-club-tonic-fles-1l-429671FLS",
+      "sodastream-pepsi-zero-sugar-soda-mix-440-ml-778998FLS"
+     ]
     },
     {
      "product": "Appelsientje FruitDrink",
@@ -3911,7 +3959,8 @@
       "powerade-cherry-isotonic-sports-drink-500-ml-608185FLS",
       "powerade-golden-mango-isotonic-sports-drink-500-ml-669740FLS",
       "powerade-mountain-blast-isotonic-sports-drink-12-x-500-ml-608187PKL",
-      "powerade-mountain-blast-isotonic-sports-drink-500-ml-608187FLS"
+      "powerade-mountain-blast-isotonic-sports-drink-500-ml-608187FLS",
+      "powerade-mountain-blast-vitamin-b6-zero-sugar-500-ml-669742FLS"
      ]
     },
     {
@@ -3927,13 +3976,10 @@
       "fanta-cassis-500ml-pet-432253FLS",
       "fanta-cassis-6-x-4-x-250-ml-533240PKL",
       "fanta-crimson-cherry-250-ml-740999BLK",
-      "fanta-exotic-zero-sugar-1,5-l-428556FLS",
       "fanta-exotic-zero-sugar-4-x-250-ml-533241TRA",
-      "fanta-lemon-zero-sugar-1,5-l-428557FLS",
       "fanta-lemon-zero-sugar-4-x-250-ml-533237PAK",
       "fanta-lemon-zero-sugar-500-ml-432254FLS",
       "fanta-met-sinaasappelsap-500-ml-434372FLS",
-      "fanta-orange-1,5-l-428478FLS",
       "fanta-orange-1-l-428477FLS",
       "fanta-orange-102-gratis-12-x-250-ml-533235PAK",
       "fanta-orange-12-x-500ml-434372PKL",
@@ -3943,12 +3989,11 @@
       "fanta-orange-frisdrank-8-x-250-ml-533221DS",
       "fanta-orange-mini-8-x-150-ml-533223DS",
       "fanta-orange-zero-sugar-0,5-l-479104FLS",
-      "fanta-orange-zero-sugar-1,5-l-428550FLS",
       "fanta-orange-zero-sugar-1-l-462869FLS",
       "fanta-orange-zero-sugar-12-x-330-ml-553393PAK",
+      "fanta-orange-zero-sugar-24-x-330-ml-585914PAK",
       "fanta-zero-sugar-exotic-taste-500-ml-672223FLS",
       "fanta-zero-sugar-orange-8-x-250-ml-562220DS",
-      "fanta-zero-sugar-pineapple-grapefruit-1,5-l-713658FLS",
       "fanta-zero-sugar-pineapple-grapefruit-250-ml-713659BLK"
      ]
     },
@@ -3968,11 +4013,11 @@
      "normalPrice": null,
      "note": "voor 1.00",
      "products": [
-      "bullit-energy-drink-6-x-250-ml-540467PAK",
       "bullit-energy-drink-suikervrij-crazy-passion-250ml-539058BLK",
       "bullit-energy-drink-suikervrij-full-berry-250ml-539060BLK",
       "bullit-energy-drink-suikervrij-mango-miracle-250ml-538565BLK",
       "bullit-energy-drink-suikervrij-tray-24-x-250ml-539064TRL",
+      "bullit-energy-drink-tray-24-x-250ml-539066TRL",
       "bullit-sugar-free-6-x-250-ml-539062DS",
       "red-bull-cherry-edition-250ml-763391TRL",
       "red-bull-energy-drink-250-ml-538728TRL",
@@ -3982,10 +4027,8 @@
       "red-bull-energy-drink-sugar-free-71-250ml-678123DS",
       "red-bull-energy-drink-sugar-free-ice-edition-12-x-250ml-738378TRL",
       "red-bull-energy-drink-suikervrij-250ml-537671DSL",
+      "red-bull-energy-drink-suikervrij-4-x-250ml-539076PAK",
       "red-bull-energy-drink-suikervrij-voordeelverpakking-6-x-250ml-539074PAK",
-      "red-bull-energy-drink-voordeelverpakking-6-x-250ml-539075PAK",
-      "red-bull-energy-drink-watermeloensmaak-the-red-edition-12-x-250-ml-539067TRL",
-      "red-bull-energy-drink-white-peach-250ml-699715TRL",
       "red-bull-energy-drink-zero-250ml-539113TRL",
       "red-bull-energy-drink-zero-4-x-250ml-741705DS",
       "red-bull-energy-regular-71-250ml-678122DS",
@@ -4005,11 +4048,9 @@
       "arizona-green-tea-met-honing-1,5l-161336PAK",
       "arizona-green-tea-met-honing-500ml-432795FLS",
       "arizona-green-tea-met-honing-perzik-500-ml-432793FLS",
-      "arizona-green-tea-with-honey-peach-juice-1,5-l-270993PAK",
       "arizona-iced-tea-met-perziksmaak-500ml-459395FLS",
       "arizona-iced-tea-perzik-1-l-445186FLS",
       "arizona-iced-tea-perzik-330-ml-540469BLK",
-      "arizona-original-green-tea-1-l-445182FLS",
       "arizona-original-green-tea-met-honing-330-ml-540468BLK",
       "arizona-white-tea-blueberry-500ml-437222FLS"
      ]
@@ -4040,8 +4081,6 @@
       "mogu-mogu-lychee-1-liter-785735FLS",
       "mogu-mogu-mango-smaak-met-nata-de-coco-1000-ml-437075FLS",
       "mogu-mogu-mango-smaak-met-nata-de-coco-320-ml-445362FLS",
-      "mogu-mogu-meloensmaak-met-nata-de-coco-320-ml-445363FLS",
-      "mogu-mogu-watermeloensmaak-met-nata-de-coco-320-ml-436736FLS",
       "mogu-mogu-zwarte-bessensmaak-met-nata-de-coco-1-l-437076FLS"
      ]
     },
@@ -4053,6 +4092,7 @@
      "normalPrice": null,
      "note": "voor 1.00",
      "products": [
+      "coolbest-fruitdrink-mango-1-l-609139PAK",
       "coolbest-fruitdrink-orange-1l-609191PAK",
       "coolbest-fruitdrink-passionfruit-1-l-609193PAK",
       "coolbest-fruitdrink-pineapple-1-l-609195PAK"
@@ -4069,12 +4109,16 @@
       "spa-touch-bruisend-blackcurrant-1l-429146FLS",
       "spa-touch-bruisend-blackcurrant-6-x-50-cl-431089DSL",
       "spa-touch-bruisend-cherry-1l-607623FLS",
+      "spa-touch-bruisend-cherry-50cl-607624FLS",
+      "spa-touch-bruisend-grapefruit-1l-436315FLS",
       "spa-touch-bruisend-lemon-4-x-1-l-553392PAK",
       "spa-touch-bruisend-lemon-50cl-431083FLS",
       "spa-touch-bruisend-lemon-6-x-50-cl-431083DSL",
       "spa-touch-bruisend-watermelon-kiwi-1l-469607FLS",
       "spa-touch-bruisend-watermelon-kiwi-6-x-50cl-431096DSL",
-      "spa-touch-mocktail-bruisend-mojito-1l-617508FLS"
+      "spa-touch-mocktail-bruisend-mojito-1l-617508FLS",
+      "spa-touch-mocktail-bruisend-passion-fizz-1l-617507FLS",
+      "spa-touch-passion-fizz-smaak-bruisend-50-cl-679466FLS"
      ]
     },
     {
@@ -4115,7 +4159,6 @@
       "amstel-pils-24x330ml-734730TRA",
       "amstel-pilsener-bier-blik-6-x-330ml-536532PAK",
       "amstel-pilsener-bier-blik-6-x-500ml-538519PAK",
-      "amstel-pilsener-bier-blik-tray-24-x-500ml-536534TRA",
       "amstel-pilsener-bier-fles-krat-24-x-300ml-656909KRT",
       "amstel-radler-00-12x330ml-745212DS",
       "amstel-radler-citroen-00-bier-blik-4-x-6-x-330ml-538530TRL",
@@ -4132,7 +4175,8 @@
       "jupiler-belgische-pils-bier-blikken-6-x-250ml-669470DS",
       "jupiler-belgische-pils-bier-blikken-6-x-44-cl-634676DS",
       "stella-artois-krat-24x330ml-736232KRT",
-      "stella-artois-premium-pils-bier-fles-6x33cl-731440DS"
+      "stella-artois-premium-pils-bier-fles-6x33cl-731440DS",
+      "stella-artois-premium-pilsner-bier-blik-6x355ml-731444DS"
      ]
     },
     {
@@ -4147,11 +4191,13 @@
       "montaignan-chardonnay-375ml-578306FLS",
       "montaignan-chardonnay-750ml-278404DSL",
       "montaignan-chardonnay-750ml-278404FLS",
+      "montaignan-grenache-rose-750ml-278405FLS",
       "montaignan-grenache-rose-box-2,25-l-555477DS",
       "montaignan-grenache-rose-pays-d-oc-igp-6-x-750ml-278405DSL",
       "montaignan-merlot-375ml-578305FLS",
-      "montaignan-sauvignon-blanc-6-x-750ml-578304DSL",
-      "montaignan-sauvignon-blanc-750ml-578304FLS",
+      "montaignan-merlot-6-x-750ml-512894DSL",
+      "montaignan-merlot-750ml-512894FLS",
+      "montaignan-merlot-box-2,25-l-554825DS",
       "montaignan-syrah-6-x-750-ml-278406DSL",
       "montaignan-syrah-750ml-278406FLS"
      ]
@@ -4169,7 +4215,8 @@
       "jean-balmont-chardonnay-750ml-684473FLS",
       "jean-balmont-merlot-750ml-684475FLS",
       "jean-balmont-muscat-moelleux-750-ml-686142FLS",
-      "jean-balmont-rose-750ml-684476FLS"
+      "jean-balmont-rose-750ml-684476FLS",
+      "jean-balmont-sauvignon-blanc-750ml-684474FLS"
      ]
     },
     {
@@ -4181,7 +4228,6 @@
      "note": null,
      "products": [
       "ritorna-montepulciano-d-abruzzo-750-ml-777610FLS",
-      "ritorna-pinot-grigio-750-ml-777595FLS",
       "ritorna-pinot-grigio-blush-750-ml-777599FLS",
       "ritorna-rosso-750-ml-777597FLS"
      ]
@@ -4217,12 +4263,15 @@
      "note": null,
      "products": [
       "hertog-jan-bockbier-speciaalbier-fles-6-x-30-cl-478016PAK",
+      "hertog-jan-grand-prestige-speciaalbier-6-x-30-cl-431033DS",
       "hertog-jan-karakter-speciaalbier-6-x-30-cl-431130DS",
       "hertog-jan-tripel-speciaalbier-fles-6-x-30-cl-589354PAK",
       "hertog-jan-weizener-speciaalbier-blik-6-x-33-cl-567470PAK",
       "hertog-jan-weizener-speciaalbier-fles-6-x-30-cl-508082PAK",
       "tripel-karmeliet-04-bier-fles-4-x-330ml-741451DS",
       "tripel-karmeliet-belgisch-bier-blikken-4-x-33-cl-602731PAK",
+      "tripel-karmeliet-bier-fles-750-ml-507990FLS",
+      "tripel-karmeliet-bier-flessen-4-x-33-cl-693899TRA",
       "tripel-karmeliet-speciaalbier-fles-12x25cl-722580DS"
      ]
     },
@@ -4240,7 +4289,6 @@
       "amstel-pils-24x330ml-734730TRA",
       "amstel-pilsener-bier-blik-6-x-330ml-536532PAK",
       "amstel-pilsener-bier-blik-6-x-500ml-538519PAK",
-      "amstel-pilsener-bier-blik-tray-24-x-500ml-536534TRA",
       "amstel-pilsener-bier-fles-krat-24-x-300ml-656909KRT",
       "amstel-radler-00-12x330ml-745212DS",
       "amstel-radler-citroen-00-bier-blik-4-x-6-x-330ml-538530TRL",
@@ -4261,10 +4309,10 @@
      "note": "Alleen online",
      "products": [
       "heineken-0-12x330ml-745211PAK",
+      "heineken-00-24x330ml-734732TRA",
       "heineken-premium-pilsener-00-bier-blik-6-x-330ml-539046PAK",
       "heineken-premium-pilsener-00-bier-draaidop-fles-12-x-250ml-200606PAK",
       "heineken-premium-pilsener-00-bier-draaidop-fles-6-x-250ml-181319PAK",
-      "heineken-premium-pilsener-00-bier-fles-krat-24-x-300ml-348745KRT",
       "heineken-premium-pilsener-bier-blik-24-x-330ml-tray-539042DS",
       "heineken-premium-pilsener-bier-blik-6-x-330ml-539049PAK",
       "heineken-premium-pilsener-bier-blik-6-x-500ml-539048PAK",
@@ -4292,6 +4340,7 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "jumbo-s-traybake-bloemkool-aardappel-mix-met-gele-curry-smaak-450-g-780286ZK",
       "jumbo-s-traybake-broccoli-wortel-edamame-mix-met-yakitori-smaak-450-g-780285ZK",
       "jumbo-s-traybake-broccoli-wortel-mix-450-g-673175ZK",
       "jumbo-s-traybake-knolselderij-pompoen-mix-450-g-673176ZK",
@@ -4325,8 +4374,7 @@
       "snickers-chocolade-repen-5-x-50g-153500PAK",
       "snickers-ijs-repen-chocolade-pinda-caramel-5-stuks-742446DS",
       "snickers-minis-chocolade-pinda-caramel-repen-uitdeelzak-333g-509021ZK",
-      "snickers-protein-chocolade-pinda-karamel-reep-47g-636148PAK",
-      "snickers-white-ijsrepen-witte-chocolade-5-stuks-742444DS"
+      "snickers-protein-chocolade-pinda-karamel-reep-47g-636148PAK"
      ]
     },
     {
@@ -4338,7 +4386,9 @@
      "note": null,
      "products": [
       "libresse-black-daily-liners-normal-30-stuks-283130STK",
+      "libresse-inleg-all-fluid-pro-xl-20-stuks-759913DS",
       "libresse-inleg-extra-long-22-stuks-759911DS",
+      "libresse-inleg-regular-32-stuks-759912ZK",
       "libresse-inleg-regular-bigpack-58-stuks-620113DS",
       "libresse-inleg-string-30-stuks-759917DS",
       "libresse-maxi-goodnight-wings-maandverband-10-stuks-81395PAK",
@@ -4351,21 +4401,22 @@
       "libresse-v-protection-maandverbanden-ultra-with-wings-regular-flow-big-pack-26-stuks-548498ZK",
       "tena-discreet-extra-plus-verbanden-8-stuks-557498PAK",
       "tena-discreet-extra-verbanden-10-stuks-300782STK",
+      "tena-discreet-maxi-verbanden-6-stuks-557499DS",
       "tena-discreet-normal-night-nachtverbanden-10-stuks-426091ZK",
+      "tena-discreet-normal-verbanden-12-stuks-183913STK",
       "tena-discreet-ultra-mini-inlegkruisjes-28-stuks-112699PAK",
       "tena-discreet-ultra-mini-plus-24-stuks-715714ZK",
-      "tena-discreet-ultra-mini-plus-inlegkruisjes-2-x-24-stuks-303752PAK",
       "tena-discreet-ultra-normal-verband-16-stuks-715715ZK",
       "tena-discreet-with-instadry-zone-extra-duo-pack-2-x-10-stuks-483647ZK",
-      "tena-lady-maxi-night-nachtverbanden-6-stuks-423280ZK",
+      "tena-lady-discreet-normal-verbanden-duo-pack-2-x-12-stuks-215556STK",
       "tena-lady-ultra-mini-plus-inlegkruisjes-24-stuks-494724DS",
-      "tena-lights-sensitive-inlegkruisjes-long-20-stuks-171216ZK",
       "tena-lights-sensitive-ultra-verbanden-normal-16-stuks-550697ZK",
       "tena-men-active-fit-12-stuks-621477DS",
       "tena-men-protective-shield-14-stuks-423269DS",
       "tena-silhouette-hoge-taille-broekje-creme-maat-m-36-44-plus-9-stuks-645288ZK",
       "tena-silhouette-noir-inlegkruisjes-26-stuks-379381ZK",
-      "tena-silhouette-noir-mini-verbanden-18-stuks-379382ZK"
+      "tena-silhouette-noir-mini-verbanden-18-stuks-379382ZK",
+      "tena-silhouette-plus-broekje-maat-l-8-stuks-644866ZK"
      ]
     },
     {
@@ -4377,8 +4428,7 @@
      "note": null,
      "products": [
       "prodent-tandpasta-cool-mint-41-x-75-ml-619185BLS",
-      "prodent-tandpasta-cool-mint-75-ml-551747TUB",
-      "prodent-tandpasta-menthol-power-75-ml-691843TUB"
+      "prodent-tandpasta-cool-mint-75-ml-551747TUB"
      ]
     },
     {
@@ -4406,13 +4456,16 @@
      "note": null,
      "products": [
       "aquafresh-clean-control-soft-dagelijkse-tandenborstel-1-stuk-100-plasticvrije-verpakking-451702BLS",
+      "aquafresh-clean-flex-hard-dagelijkse-tandenborstel-21-gratis-in-100-plasticvrije-verpakking-451700BLS",
       "aquafresh-cleanflex-medium-dagelijkse-tandenborstel-21-gratis-in-100-plasticvrije-verpakking-451648BLS",
       "aquafresh-complete-care-crystal-white-75-ml-757014TUB",
       "aquafresh-complete-care-original-75-ml-767176TUB",
+      "aquafresh-coolmint-tandpasta-5-stuks-686943DS",
       "aquafresh-coolmint-tandpasta-75-ml-759233TUB",
       "aquafresh-flex-interdental-medium-dagelijkse-tandenborstel-21-gratis-in-100-plasticvrije-verpakking-451704BLS",
       "aquafresh-fresh-mint-aquafresh-fresh-minty-tandpasta-125ml-746381TUB",
       "aquafresh-fresh-minty-3-in-1-tandpasta-75-ml-741639TUB",
+      "aquafresh-tandsteen-control-75-ml-757255TUB",
       "aquafresh-white-renew-deep-clean-tandpasta-75-ml-759279TUB",
       "aquafresh-white-renew-long-lasting-75-ml-759866TUB",
       "aquafresh-white-shine-tandpasta-5-stuks-686944DS",
@@ -4432,6 +4485,7 @@
       "dagravit-kids-vitamine-d-aquosum-25-ml-432430STK",
       "dagravit-kids-xtra-vitaminion-6-12-jaar-60-stuks-486579STK",
       "dagravit-totaal-30-multivitaminen-dragees-100-stuks-459372STK",
+      "dagravit-totaal-30-multivitaminen-dragees-200-stuks-451890STK",
       "dampo-hoestpastilles-24st-764264DS",
       "natterman-bronchicum-extra-sterk-hoeststroop-200-ml-451019STK",
       "natterman-droge-hoest-en-keelpijn-150ml-702826DS",
@@ -4468,7 +4522,37 @@
      "deal": null,
      "price": 27.99,
      "normalPrice": null,
-     "note": null
+     "note": null,
+     "products": [
+      "pampers-99-water-60-babydoekjes-741515ZK",
+      "pampers-aqua-soft-touch-babydoekjes-48-doekjes-739152PAK",
+      "pampers-baby-dry-maat-3-104-luiers-738920STK",
+      "pampers-baby-dry-maat-4-90-luiers-738921STK",
+      "pampers-baby-dry-maat-5-78-luiers-738922STK",
+      "pampers-baby-dry-maat-6-68-luiers-739036STK",
+      "pampers-baby-dry-pants-luierbroekjes-maat-4-84-luierbroekjes-680918ZK",
+      "pampers-baby-dry-pants-maat-4-27-luierbroekjes-739039ZK",
+      "pampers-baby-dry-pants-maat-5-23-luierbroekjes-739043ZK",
+      "pampers-baby-dry-pants-maat-5-72-luierbroekjes-739150DS",
+      "pampers-baby-dry-pants-maat-6-62-luierbroekjes-739151DS",
+      "pampers-baby-dry-pants-maat-8-16-luierbroekjes-741489ZK",
+      "pampers-fresh-clean-babydoekjes-320-doekjes-739054PAK",
+      "pampers-fresh-clean-babydoekjes-52-doekjes-741516ZK",
+      "pampers-night-pants-maat-4-25-luierbroekjes-741493DS",
+      "pampers-night-pants-maat-4-40-luierbroekjes-677585ZK",
+      "pampers-night-pants-maat-5-22-luierbroekjes-741494DS",
+      "pampers-night-pants-maat-6-19-luierbroekjes-741513DS",
+      "pampers-night-pants-maat-7-17-luierbroekjes-741514ZK",
+      "pampers-premium-protection-maat-1-41-luiers-740514ZK",
+      "pampers-premium-protection-maat-2-108-luiers-741491STK",
+      "pampers-premium-protection-maat-2-36-luiers-740515ZK",
+      "pampers-premium-protection-maat-5-66-luiers-739156DS",
+      "pampers-premium-protection-maat-6-20-luiers-739038ZK",
+      "pampers-premium-protection-maat-7-17-luiers-741488ZK",
+      "pampers-premium-protection-pants-maat-4-19-luierbroekjes-677589ZK",
+      "pampers-sensitive-babydoekjes-240-doekjes-741495ZK",
+      "pampers-sensitive-babydoekjes-52-doekjes-739153PAK"
+     ]
     },
     {
      "product": "Alle Olivarit potjes",
@@ -4488,6 +4572,7 @@
      "products": [
       "nestl-little-steps-1-zuigelingenmelk-standaard-0-6-maanden-800-g-586733PKL",
       "nestle-baby-biscuit-met-chocoladestukjes-12-maanden-150-g-672369ZK",
+      "nestle-baby-cereals-biscuit-6-maanden-250-g-303109DS",
       "nestle-baby-cereals-multifruit-12-maanden-1-l-134733DS",
       "nestle-baby-cereals-multigranen-6-maanden-160-g-719375DS",
       "nestle-baby-reepje-bosbes-smaak-vanaf-12-maanden-25-g-586729DS",
@@ -4506,8 +4591,7 @@
       "nestle-little-steps-peutermelk-3-jaar-4-x-1-l-454898DSL",
       "nestle-little-steps-volledige-zuigelingenvoeding-0-6-maanden-200-ml-716816PAK",
       "nestle-pyjamapapje-banaan-6-maanden-baby-pap-4-x-3-x-250-ml-475992TRL",
-      "nestle-pyjamapapje-biscuit-6-baby-pap-4-x-3-stuks-475596TRL",
-      "nestle-pyjamapapje-vanille-6-baby-pap-4-x-3-stuks-479207TRL"
+      "nestle-pyjamapapje-biscuit-6-baby-pap-4-x-3-stuks-475596TRL"
      ]
     },
     {
@@ -4528,8 +4612,10 @@
      "products": [
       "page-compleet-schoon-vochtig-toiletpapier-450375ZK",
       "page-compleet-schoon-vochtig-toiletpapier-maxi-450432ZK",
+      "page-puur-vochtig-toiletpapier-38-stuks-507418ZK",
       "page-vochtig-toiletpapier-aloe-vera-450371ZK",
       "page-vochtig-toiletpapier-aloe-vera-maxi-507416ZK",
+      "page-vochtig-toiletpapier-sensitive-450373ZK",
       "page-vochtig-toiletpapier-sensitive-maxi-450431ZK"
      ]
     },
@@ -4550,22 +4636,20 @@
      "note": null,
      "products": [
       "color-reus-gel-855ml-19-wasbeurten-733796FLS",
+      "fleuril-black-wasmiddel-29wb-700395FLS",
       "fleuril-color-wasmiddel-29wb-700391FLS",
       "fleuril-white-light-wasmiddel-29wl-700392FLS",
       "la-fleur-cecile-rose-750ml-742531FLS",
       "witte-reus-de-luxe-delicate-magnolia-50g-759291DS",
-      "witte-reus-deluxe-delicate-magnolia-100g-759276DS",
-      "witte-reus-kracht-actief-bloesem-50g-711779DS",
-      "witte-reus-kracht-actief-lavendel-50g-712142DS",
+      "witte-reus-de-luxe-lovely-jasmine-50g-759292DS",
+      "witte-reus-gel-855ml-19-wasbeurten-733775FLS",
+      "witte-reus-kracht-actief-citrus-50gr-759290DS",
       "witte-reus-kracht-actief-oceaan-50-g-711433DS",
       "witte-reus-poeder-115kg-23-wasbeurten-733769DS",
-      "witte-reus-pro-nature-munt-eucalyptus-50g-711777DS",
-      "witte-reus-self-active-eucalyptus-50g-753140DS",
+      "witte-reus-self-active-hygiene-100g-753143DS",
       "witte-reus-self-active-hygiene-50g-753146DS",
-      "witte-reus-self-active-lavendel-50g-753129DS",
-      "witte-reus-toiletblok-kracht-actief-oceaan-2-x-50g-711431DS",
-      "witte-reus-wellness-scents-harmony-50g-759280DS",
-      "witte-reus-wellness-scents-vitality-50g-759274DS"
+      "witte-reus-self-active-pacific-50g-753147DS",
+      "witte-reus-toiletblok-kracht-actief-oceaan-2-x-50g-711431DS"
      ]
     },
     {
@@ -4578,16 +4662,15 @@
      "products": [
       "lenor-fresh-air-wasverzachter-50-wasbeurten-739565FLS",
       "lenor-fresh-air-wasverzachter-50-wasbeurten-739566FLS",
-      "lenor-fresh-air-wasverzachter-50-wasbeurten-739568FLS",
       "lenor-geurbooster-240g-739548DS",
       "lenor-geurbooster-240g-739561DS",
       "lenor-geurparels-zeebries-155g-669930TUB",
       "lenor-geurparels-zeebries-6-x-155-g-669930DSL",
-      "lenor-pods-was-capsules-15-669722DS",
       "lenor-pods-was-capsules-15-669724DS",
-      "lenor-unstoppables-geurbooster-240g-739549DS",
-      "lenor-unstoppables-geurbooster-240g-739560DS",
+      "lenor-vloeibaar-wasverzachter-amber-orchidee-55-wasbeurten-739563FLS",
       "lenor-vloeibaar-wasverzachter-zeebries-55-wasbeurten-739564FLS",
+      "lenor-wasmiddel-vloeibaar-detergent-20-wasbeurten-zeebries-739051FLS",
+      "lenor-wasmiddel-vloeibare-wasmiddel-20-beurten-amber-orchidee-739056FLS",
       "lenor-wasverzachter-55-wasbeurten-739562FLS"
      ]
     },
@@ -4607,8 +4690,7 @@
       "glorix-zonder-bleek-ocean-750-ml-745177FLS",
       "sun-all-in-1-vaatwastabletten-citroen-19-tabletten-621510DS",
       "sun-all-in-1-vaatwastabletten-citroen-19-tabletten-x-7-stuks-621510DSL",
-      "sun-d-or-reine-claude-limonadesiroop-1l-667118FLS",
-      "sun-d-or-siroop-framboos-1-l-144098FLS",
+      "sun-all-in-1-vaatwastabletten-citroen-60-tabletten-621513DS",
       "sun-intense-power-18-vaatwascapsules-772303PAK",
       "sun-intense-power-42-capsules-772301PAK",
       "sun-intense-power-8-x-18-vaatwascapsules-772303DSL",
@@ -4616,13 +4698,12 @@
       "sun-spoelglans-1l-741241FLS",
       "sun-spoelglansmiddel-dry-shine-500-ml-621479FLS",
       "sun-ultra-power-degreasing-18-vaatwascapsules-772302PAK",
+      "sun-ultra-power-degreasing-38-vaatwascapsules-772300PAK",
       "sun-ultra-power-degreasing-5-x-18-vaatwascapsules-772302DSL",
       "sun-ultra-power-plus-38-vaatwascapsules-772266PAK",
-      "sun-ultra-power-plus-vaatwascapsules-18-stuks-766513PAK",
       "sun-vaatwasmachine-verfrisser-citroen-1-stuk-530197BLS",
       "sun-vaatwasmachinereiniger-in-wash-4-doses-622973DS",
-      "sun-vaatwaspoeder-classic-80-wasbeurten-369631FLS",
-      "zespri-sun-gold-kiwifruit-750g-701139BAK"
+      "sun-vaatwaspoeder-classic-80-wasbeurten-369631FLS"
      ]
     },
     {
@@ -4633,6 +4714,7 @@
      "normalPrice": null,
      "note": null,
      "products": [
+      "cillit-bang-badkamerreiniger-750ml-758829FLS",
       "cillit-bang-expert-lime-grime-750ml-757883STK",
       "cillit-bang-ultra-paste-470g-757884DS",
       "finish-glans-protector-voor-de-vaatwasser-50-wasbeurten-753864BLS",
@@ -4643,7 +4725,6 @@
       "finish-quantum-regular-vaatwastabletten-44-stuks-574506ZK",
       "finish-ultimate-plus-regular-18-stuks-753128ZK",
       "finish-ultimate-plus-regular-32-stuks-753127ZK",
-      "finish-ultimate-regular-16-753142ZK",
       "finish-ultimate-regular-27-stuks-753141ZK",
       "finish-ultimate-regular-vaatwastabletten-44-capsules-688528ZK",
       "finish-vaatwasser-verfrisser-citroen-60-wasbeurten-753863BLS"
@@ -4663,8 +4744,9 @@
       "air-wick-elektrische-luchtverfrisser-lavendel-navulling-508220BLS",
       "air-wick-elektrische-luchtverfrisser-magnolia-kersenbloesem-navulling-19ml-570220BLS",
       "air-wick-essential-mist-automatische-luchtverfrisser-innerlijke-rust-navulling-559464BLS",
-      "air-wick-essential-mist-kalmerende-sterjasmijn-pioen-navulling-20-ml-559463BLS",
+      "air-wick-freshmatic-automatische-spray-luchtverfrisser-pure-fresh-lentedauw-navulling-559459BUS",
       "air-wick-freshmatic-automatische-spray-luchtverfrisser-pure-fresh-lentedauw-starterkit-250ml-626906BUS",
+      "air-wick-freshmatic-pure-fresh-aziatische-kersenbloesem-navulling-250-ml-559460BUS",
       "air-wick-geur-neutraliserende-spray-luchtverfrisser-eucalyptus-freesia-494511FLS",
       "air-wick-geur-neutraliserende-spray-ochtenddauw-witte-jasmijn-568441FLS",
       "air-wick-pure-aziatische-kersenbloesem-250-ml-369852BUS",
@@ -4700,7 +4782,6 @@
       "neutral-vloeibaar-wasmiddel-zwart-6-x-20-wasbeurten-474843DSL",
       "neutral-vloeibare-handzeep-0-250-ml-174978STK",
       "neutral-vloeibare-handzeep-parfumvrij-6-x-250-ml-174978DSL",
-      "neutral-waspoeder-kleur-18-wasbeurten-135614DS",
       "neutral-waspoeder-parfumvrij-wit-18-wasbeurten-134052KST",
       "neutral-wasverzachter-parfumvrij-27-wasbeurten-474846FLS",
       "neutral-wasverzachter-parfumvrij-5-x-27-wasbeurten-474846DSL",
@@ -4751,7 +4832,7 @@
     }
    ],
    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.jumbo.com/aanbiedingen\", waiting until \"domcontentloaded\"\n",
-   "failedOn": "2026-12-09"
+   "failedOn": "2026-12-10"
   },
   "ah": {
    "name": "Albert Heijn",
