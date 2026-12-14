@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-13T19:23:15.562Z",
+ "generated": "2026-12-14T21:25:35.152Z",
  "shops": {
   "hoogvliet": {
    "name": "Hoogvliet",
@@ -4849,158 +4849,488 @@
     }
    ],
    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.jumbo.com/aanbiedingen\", waiting until \"domcontentloaded\"\n",
-   "failedOn": "2026-12-13"
+   "failedOn": "2026-12-14"
   },
   "ah": {
    "name": "Albert Heijn",
    "ok": true,
-   "source": "https://folder.ah.nl/bonus-week-50-2026/",
-   "scraped": "2026-12-07",
-   "validFrom": "2026-12-07",
-   "validUntil": "2026-12-13",
+   "source": "https://folder.ah.nl/bonus-week-51-2026/",
+   "scraped": "2026-12-14",
+   "validFrom": "2026-12-14",
+   "validUntil": "2026-12-20",
    "validUntilGuessed": false,
-   "pages": 43,
+   "pages": 27,
    "offers": [
     {
-     "product": "Alle Hertog",
-     "size": "750-900 ml",
-     "deal": "tot wel 75% korting",
-     "price": 1.49,
+     "product": "Alle A-merk lijstjes en -bonbons",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 2.19,
+     "note": null
+    },
+    {
+     "product": "AH Excellent gerookte zalm",
+     "size": "300 gram",
+     "deal": null,
+     "price": 5.99,
      "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent gerookte zalm",
+     "size": "300 gram",
+     "deal": "50% korting",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle AH Zaanlander 48+ in plakken van de verpakking",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Calvé en Hellmann's sauzen",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Roerbakgroenten",
+     "size": "400 gram",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 2.29,
      "note": null,
      "products": [
-      "wi105019/hertog-jan-bockbier-6-pack",
-      "wi131412/hertog-jan-assortiment-geschenkverpakking",
-      "wi158733/hertog-jan-weizener-6-pack",
-      "wi188379/hertog-ijssalon-mini-pecan-karamel-vanille",
-      "wi194906/hertog-jan-natuurzuiver-bier-6-pack",
-      "wi209479/hertog-ijssalon-mini-drie-chocolades",
-      "wi209566/hertog-ijssalon-mini-aardbeien-meringue",
-      "wi218350/hertog-jan-grand-prestige",
-      "wi221373/hertog-ijssalon-drie-chocolades",
-      "wi221726/hertog-slagroomijs",
-      "wi221728/hertog-ijssalon-vanille",
-      "wi226544/hertog-ijssalon-aardbei-meringue-vanille",
-      "wi231194/hertog-jan-natuurzuiver-bier",
-      "wi234170/hertog-jan-grand-prestige-bier",
-      "wi2708/hertog-jan-natuurzuiver-bier-krat",
-      "wi408139/hertog-ijssalon-pecan-karamel-vanille",
-      "wi419811/hertog-ijssalon-amarena-kers-vanille",
-      "wi429593/hertog-ijssalon-yoghurt-bosvruchten",
-      "wi466520/hertog-ijssalon-advocaat-royaal",
-      "wi471354/hertog-jan-0-0-alcoholvrij-bier-6-pack",
-      "wi471356/hertog-jan-0-0-alcoholvrij-bier-6-pack",
-      "wi474460/hertog-ijssalon-mini-koffie-royaal",
-      "wi480095/hertog-jan-pils-24-pack",
-      "wi491866/hertog-jan-karakter",
-      "wi491924/hertog-jan-grand-prestige-6-pack",
-      "wi491925/hertog-jan-karakter-6-pack",
-      "wi491926/hertog-jan-tripel-6-pack",
-      "wi506781/hertog-ijssalon-citroentaart-meringue",
-      "wi515664/hertog-ijssalon-mini-citroentaart-meringue",
-      "wi515681/hertog-ijssalon-vegan-vanille",
-      "wi519842/hertog-jan-weizener-6-pack",
-      "wi540041/hertog-jan-natuurzuiver-bier",
-      "wi540081/hertog-jan-natuurzuiver-bier-6-pack",
-      "wi557822/hertog-jan-grand-pilsener",
-      "wi562442/hertog-ijssalon-tiramisu",
-      "wi588937/hertog-jan-natuurzuiver-bier-12-pack",
-      "wi589398/hertog-jan-0-0-alcoholvrij-bier-krat",
-      "wi589900/hertog-ijsalon-tiramisu",
-      "wi96577/hertog-jan-natuurzuiver-bier-6-pack"
+      "wi133277/ah-roerbakgroente-italiaans-champignons",
+      "wi185765/ah-roerbakgroente-mexicaans",
+      "wi41080/ah-roerbakgroente-italiaans",
+      "wi41084/ah-roerbakgroente-hollands",
+      "wi418283/ah-roerbakgroente-italiaans-fijngesneden"
      ]
     },
     {
-     "product": "AH Gemengd gehakt",
-     "size": "500 gram",
-     "deal": "50% korting",
-     "price": 2.29,
-     "normalPrice": 4.59,
+     "product": "AH Vastkoekende aardappelen",
+     "size": "3 kilo",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Lurpak",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 2.89,
      "note": null,
      "products": [
+      "wi172761/lurpak-smeerbaar-ongezouten",
+      "wi172762/lurpak-smeerbaar-gezouten",
+      "wi451444/lurpak-smeerbaar-ongezouten",
+      "wi548039/lurpak-roomboter-ongezouten",
+      "wi548040/lurpak-roomboter-gezouten",
+      "wi548041/lurpak-smeerbaar-gezouten",
+      "wi581984/lurpak-smeerbaar-ongezouten-500g-2-pack"
+     ]
+    },
+    {
+     "product": "Alle Heks'nkaas 200 gram",
+     "size": "200 gram",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Innocent 80-330 ml",
+     "size": "80-330 ml",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Starbucks ijskoffie gekookt",
+     "size": "220ml",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Campina via literpakken en kwark 500 gram",
+     "size": "500 gram",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Kwekkeboom oven & airfryer snacks",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": "Dapperies"
+    },
+    {
+     "product": "Alle Knorr wereldgerechten, Cup-a-Soup, Good snacks & maaltijdmixen",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Samyang",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 1.99,
+     "note": null,
+     "products": [
+      "wi503859/samyang-buldak-hot-chicken-ramen",
+      "wi503862/samyang-hot-chicken-ramen-cheese",
+      "wi565172/samyang-buldak-hot-chicken-ramen-carbonara",
+      "wi577270/samyang-buldank-hot-chicken-sauce"
+     ]
+    },
+    {
+     "product": "Alle Fever-Tree 0.5 liter",
+     "size": "0.5 liter",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Café Royal",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 4.49,
+     "note": null,
+     "products": [
+      "wi455875/cafe-royal-ristretto-capsules",
+      "wi455878/cafe-royal-caramel-capsules",
+      "wi455879/cafe-royal-hazelnut-capsules",
+      "wi455963/cafe-royal-doppio-espresso-capsules",
+      "wi457441/cafe-royal-espresso-forte-big-pack-capsules",
+      "wi457442/cafe-royal-lungo-forte-capsules",
+      "wi457784/cafe-royal-lungo-forte-capsules",
+      "wi457785/cafe-royal-espresso-forte-capsules",
+      "wi495612/cafe-royal-dark-chocolate-capsules",
+      "wi502958/cafe-royal-vanilla-capsules",
+      "wi523568/cafe-royal-cinnamon-capsules",
+      "wi523569/cafe-royal-amaretti-capsules",
+      "wi566655/cafe-royal-lungo-classico-capsules",
+      "wi572491/cafe-royal-espresso-decaffeinato-capsules"
+     ]
+    },
+    {
+     "product": "Alle illy",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 5.49,
+     "note": null,
+     "products": [
+      "wi127407/illy-classico-100-arabica-koffiebonen",
+      "wi221440/illy-intenso-100-arabica-koffiebonen",
+      "wi457801/illy-classico-lungo-capsules",
+      "wi457802/illy-classico-espresso-capsules",
+      "wi457804/illy-forte-espresso-capsules",
+      "wi481090/illy-decaffeinato-espresso-capsules",
+      "wi551466/illy-intenso-lungo-capsules",
+      "wi63423/illy-classico-100-arabica-snelfiltermaling"
+     ]
+    },
+    {
+     "product": "Mijn Bonus Box",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": "Kies elke week 5 persoonlijke Bonusaanbiedingen in de AH app"
+    },
+    {
+     "product": "Alle Pepsi 7UP, Rivella en Sisi 1.5 liter flessen",
+     "size": "1.5L",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 2.79,
+     "note": "De actieprijs blijkbaar van 2.79-3.19",
+     "products": [
+      "wi196062/rivella-original",
+      "wi237894/rivella-cranberry"
+     ]
+    },
+    {
+     "product": "Alle 0.0 Groelsch, Amstel, Bavaria en Warsteiner",
+     "size": "6x 330ml",
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi108416/bavaria-pilsener-6-pack",
+      "wi113025/warsteiner-pilsener-6-pack",
+      "wi132334/bavaria-0-0-bier-6-pack",
+      "wi169183/bavaria-0-0-wit-6-pack",
+      "wi193449/amstel-pilsener-bier-6-pack",
+      "wi210142/amstel-radler-citroen-bier-6-pack",
+      "wi222563/amstel-radler-citroen-0-0-6-pack",
+      "wi225456/bavaria-0-0-fruity-rose-6-pack",
+      "wi409171/warsteiner-alkoholfrei-pilsener-6-pack",
+      "wi482994/warsteiner-alcoholvrij-pilsener",
+      "wi516665/bavaria-0-0-fruity-ginger-lime-6-pack",
+      "wi524310/warsteiner-herb-alkoholfrei-6-pack",
+      "wi548612/bavaria-0-0-ipa-6-pack",
+      "wi571811/bavaria-0-0-fruity-lemon-lime-6-pack"
+     ]
+    },
+    {
+     "product": "Alle Tempo",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": 1.89,
+     "note": "van 1.89-3.39",
+     "products": [
+      "wi130604/tempo-soft-en-sensitive",
+      "wi484311/tempo-natural-en-soft-box-4-laags-zakdoeken",
+      "wi505241/tempo-light-box-3-laags-zakdoeken",
+      "wi510779/tempo-original-box-4-laags-zakdoeken",
+      "wi560961/tempo-orignal-zakdoeken-en-tissues-pakket",
+      "wi59931/tempo-original-4-laags-zakdoeken",
+      "wi82822/tempo-complete-care-4-laags-zakdoeken"
+     ]
+    },
+    {
+     "product": "Hamsterééééen Meer dan 1000 2e producten gratis",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Perfect Fit en Sheba maaltijdzakjes",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi407140/perfect-fit-indoor-1-kip",
+      "wi490694/perfect-fit-natural-vitality-met-kip-kalkoen",
+      "wi490695/perfect-fit-natural-vitality-met-zalm-oceaanvis"
+     ]
+    },
+    {
+     "product": "Alle Dreft vaatwascapsules en handafwas",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi424932/dreft-platinum-vaatwascapsules-regular",
+      "wi571443/dreft-platinum-plus-vaatwascapsules-deep-clean",
+      "wi571444/dreft-platinum-plus-vaatwascapsules-citroen",
+      "wi571447/dreft-platinum-plus-vaatwascapsules-citroen",
+      "wi571450/dreft-platinum-plus-deep-clean-vaatwascapsules",
+      "wi583255/dreft-platinum-plus-vaatwascapsules-original",
+      "wi587718/dreft-platinum-plus-vaatwascapsules-original",
+      "wi587721/dreft-platinum-plus-vaatwascapsules-citroen",
+      "wi600230/dreft-platinum-miracle-vaatwascapsules-citroen",
+      "wi600231/dreft-platinum-miracle-maxi-vaatwascapsules",
+      "wi600232/dreft-platinum-miracle-mega-vaatwascapsules"
+     ]
+    },
+    {
+     "product": "Alle A-merk handzeep",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Nestlé pap",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Oral-B tandenborstel en Aquafresh",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi211046/aquafresh-white-en-shine-tandpasta",
+      "wi211047/aquafresh-freshmint-3-in-1-bescherming-tandpasta",
+      "wi211048/aquafresh-tandsteen-controle-tandpasta",
+      "wi211051/aquafresh-intense-white-tandpasta",
+      "wi214672/aquafresh-freshmint-mondspray",
+      "wi215015/aquafresh-white-en-shine-3-pack",
+      "wi228812/aquafresh-flex-interdental-medium-tandenborstel",
+      "wi228814/aquafresh-clean-en-flex-hard-tandenborstel",
+      "wi228815/aquafresh-clean-en-flex-medium-tandenborstel",
+      "wi370884/aquafresh-complete-care-fresh-mint",
+      "wi575958/aquafresh-all-in-one-protection-antibacterial",
+      "wi575959/aquafresh-all-in-one-protection-pure-breath",
+      "wi589058/oral-b-pulsar-clean-tandenborstel",
+      "wi589060/oral-b-pro-deep-clean-tandenborstel",
+      "wi589061/oral-b-pro-clean-tandenborstel",
+      "wi589062/oral-b-pro-clean-tandenborstel",
+      "wi589063/oral-b-pro-3d-white-tandenborstel",
+      "wi589064/oral-b-io2-zwart-elektrische-tandenborstel"
+     ]
+    },
+    {
+     "product": "Alle A-merk geurkaarsen, diffusers en -theelichtjes",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Varta niet-oplaadbare batterijen",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle Loving Blends en Elvive",
+     "size": null,
+     "deal": "2e gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi460875/loving-blends-honinggoud-shampoo",
+      "wi460876/loving-blends-milde-haver-shampoo",
+      "wi460877/loving-blends-kokosmelk-en-macadamia-shampoo",
+      "wi460878/loving-blends-kokosmelk-en-macadamia-conditioner",
+      "wi460881/loving-blends-milde-haver-conditioner",
+      "wi460882/loving-blends-argan-en-camelia-shampoo",
+      "wi460883/loving-blends-argan-en-cameliaolie-conditioner",
+      "wi460884/loving-blends-avocado-olie-shampoo",
+      "wi460885/loving-blends-avocado-olie-intens-voedende-conditioner",
+      "wi460888/loving-blends-honinggoud-conditioner",
+      "wi549901/loving-blends-hair-remedy-honing-goud-masker",
+      "wi550768/loving-blends-avocado-olie-haarmasker",
+      "wi569384/loving-blends-rice-water-infusion-shampoo",
+      "wi569387/loving-blends-rice-water-infusion-conditioner",
+      "wi589367/loving-blends-honing-goud-shampoo-refill",
+      "wi589371/loving-blends-sun-kissed-chamomile-lightening-elixer",
+      "wi589929/loving-blends-avocado-olie-en-shea-boter-shampoo-refill",
+      "wi590976/loving-blends-herstellend-refill-pakket",
+      "wi590977/loving-blends-krul-shampoo-refill-pakket",
+      "wi600160/loving-blends-argan-en-cameliaolie-shampoo-refill"
+     ]
+    },
+    {
+     "product": "AH Tomatenpasta gezeefd",
+     "size": "Pak 500 gram",
+     "deal": null,
+     "price": 0.58,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Tortilla naturel wraps medium",
+     "size": "8 stuks",
+     "deal": null,
+     "price": 0.95,
+     "normalPrice": null,
+     "note": "Altijd laag!"
+    },
+    {
+     "product": "AH Terra kidneybonen",
+     "size": "Blik 400 gram",
+     "deal": null,
+     "price": 0.65,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi168814/ah-terra-biologisch-kidneybonen",
+      "wi182914/ah-terra-kidneybonen",
+      "wi30428/ah-terra-kidneybonen",
+      "wi469878/ah-terra-biologisch-kidneybonen",
+      "wi471761/ah-terra-kidneybonen-groen"
+     ]
+    },
+    {
+     "product": "AH Terra plantaardig rughahkt",
+     "size": "Pak 200 gram",
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Terra plantaardig kipstuges",
+     "size": "Pak 300 gram",
+     "deal": null,
+     "price": 2.59,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Gemengd gehakt",
+     "size": "Pak 300 gram",
+     "deal": null,
+     "price": 2.59,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi556663/ah-gemengd-gehakt",
+      "wi561331/ah-gemengd-gehakt",
       "wi561333/ah-gemengd-gehakt",
       "wi561366/ah-gemengd-gekruid-gehakt"
      ]
     },
     {
-     "product": "2 schalen",
-     "size": "4 stuks",
+     "product": "AH Scharrelkipdijfiletblokjes",
+     "size": "Zak 300 gram",
      "deal": null,
      "price": 3.99,
      "normalPrice": null,
-     "note": "Alle appels en peren op schaal"
-    },
-    {
-     "product": "appels en peren",
-     "size": null,
-     "deal": "tot wel 42% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi124429/flevosap-appel",
-      "wi128780/ah-appels",
-      "wi129364/jazz-appels-schaal",
-      "wi132491/dubbelfrisss-appel-en-perzik",
-      "wi164414/flevosap-appel",
-      "wi195824/de-appelaere-appelsap",
-      "wi230218/pere-ventura-colleccion-privada-cava-reserva-brut",
-      "wi230219/pere-ventura-colleccion-privada-cava-res-brut-rose",
-      "wi230764/jazz-appels",
-      "wi366619/kanzi-appels",
-      "wi374432/pere-ventura-coleccion-privada-cava-gran-reserva",
-      "wi37598/dixap-appel",
-      "wi377716/het-sapgilde-appel-perensap-bio",
-      "wi377719/ah-appelsap",
-      "wi377726/ah-appelsap",
-      "wi378030/ah-appelsap",
-      "wi378090/ah-appelsap-6-pack",
-      "wi388742/olvarit-appel-aardbei-peer-6m",
-      "wi388745/olvarit-appel-zuivel-bosbes-12m",
-      "wi388750/olvarit-appel-perzik-mango-12m",
-      "wi388752/olvarit-appel-banaan-peer-8m",
-      "wi388932/olvarit-appel-4m",
-      "wi388938/olvarit-appel-banaan-sinaasappel-6m",
-      "wi388947/olvarit-appel-peer-framboos-12m",
-      "wi389225/olvarit-appel-mango-banaan-4m",
-      "wi403957/van-de-boom-appel",
-      "wi403967/van-de-boom-appel-6-pack",
-      "wi447162/kanzi-appels-zak",
-      "wi485568/ah-appelsap",
-      "wi490393/sprank-appels-schaal",
-      "wi490394/sprank-appels-zak",
-      "wi490395/sprank-appels",
-      "wi520310/ah-appel-aardbei-blauwe-bes",
-      "wi520758/dubbelfrisss-appel-en-perzik-6-pack",
-      "wi550421/ah-pere-joseph-50",
-      "wi600711/ah-appel-pecan-karamel-slofjes",
-      "wi816/ah-appel-abrikozen-compote"
-     ]
-    },
-    {
-     "product": "AH Witlof 4 stuks",
-     "size": "Minimaal 600 gram",
-     "deal": "€1 korting",
-     "price": 1.49,
-     "normalPrice": 2.29,
      "note": null
     },
     {
-     "product": "AH Hand- en perssinaasappelen en bloedsiinaasappelen",
-     "size": "2 kilo en 1.3 kilo",
-     "deal": null,
-     "price": 2.49,
-     "normalPrice": null,
-     "note": "2 netten 4.49 (5.50-6.98), 1 net 2.49 (2.75-3.48)",
+     "product": "AH Groene kiwi's",
+     "size": "bak 1 kilo",
+     "deal": "€1 korting",
+     "price": null,
+     "normalPrice": 4.99,
+     "note": null,
      "products": [
-      "wi96271/ah-perssinaasappelen"
+      "wi129242/ah-groene-kiwi-s"
      ]
     },
     {
      "product": "AH Blauwe bessen",
      "size": "300 gram",
      "deal": null,
-     "price": 3.99,
+     "price": 3.69,
      "normalPrice": null,
      "note": "per bak",
      "products": [
@@ -5008,1479 +5338,1118 @@
      ]
     },
     {
-     "product": "Alle AH Frambozen",
-     "size": "125-225 gram",
-     "deal": "2e halve prijs",
+     "product": "AH Meloen",
+     "size": null,
+     "deal": "30% korting",
      "price": null,
      "normalPrice": null,
-     "note": "De prijzen variëren van 4.03-5.98",
+     "note": "alleen beschikbaar in de aangegeven weken: 2.09-2.58",
      "products": [
-      "wi129138/ah-frambozen",
-      "wi132396/ah-extra-jam-frambozen",
-      "wi203861/ah-frambozen",
-      "wi513739/ah-zakje-met-frambozen",
-      "wi587049/ah-elektrolyten-poeder-frambozen-smaak"
+      "wi107671/ah-cantaloupe-meloen",
+      "wi141/ah-galia-meloen",
+      "wi416472/ah-dino-meloen",
+      "wi510667/ah-verse-meloen-melange",
+      "wi586041/ah-galia-meloen",
+      "wi594142/ah-verse-cantaloupe-meloen",
+      "wi596608/ah-sorbetijs-meloen",
+      "wi67839/ah-vers-geperst-sap-ananas-meloen-mango"
      ]
     },
     {
-     "product": "AH Kaki-fruit",
-     "size": null,
-     "deal": "2+2 gratis",
-     "price": null,
-     "normalPrice": 1.78,
-     "note": "Los, De schijntje is 1.78",
-     "products": [
-      "wi197314/ah-kaki-fruit"
-     ]
-    },
-    {
-     "product": "AH Mango",
-     "size": null,
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": 1.99,
-     "note": "per stuk"
-    },
-    {
-     "product": "AH Prei Los",
-     "size": null,
-     "deal": null,
-     "price": 0.99,
-     "normalPrice": null,
-     "note": "2 stuks"
-    },
-    {
-     "product": "AH Finest red Nederlandse trostomaten 450 gram",
-     "size": "450 gram",
-     "deal": null,
-     "price": 2.29,
-     "normalPrice": null,
-     "note": "per bak"
-    },
-    {
-     "product": "AH Biologisch rode bieten gekookt 500 gram",
-     "size": "500 gram",
+     "product": "AH Avocado",
+     "size": "3 stuks",
      "deal": "33% korting",
-     "price": 0.99,
-     "normalPrice": 1.49,
-     "note": "per zak"
-    },
-    {
-     "product": "AH Winterpeen",
-     "size": "1 kilo",
-     "deal": null,
-     "price": 0.99,
-     "normalPrice": 1.39,
-     "note": null,
-     "products": [
-      "wi4076/ah-winterpeen"
-     ]
-    },
-    {
-     "product": "Alle Hak in potten en pakken",
-     "size": null,
-     "deal": "2+2 gratis",
-     "price": null,
-     "normalPrice": 2.7,
-     "note": "De actieprijzen variëren van 2.70-9.98"
-    },
-    {
-     "product": "AH Boerenkool",
-     "size": "300 gram",
-     "deal": null,
-     "price": 2.49,
-     "normalPrice": 4.38,
-     "note": "2 stuks",
-     "products": [
-      "wi51768/ah-boerenkool"
-     ]
-    },
-    {
-     "product": "Alle AH Bapao",
-     "size": null,
-     "deal": null,
-     "price": 2.75,
-     "normalPrice": 3.75,
-     "note": "3 stuks, m.u.v. dievries",
-     "products": [
-      "wi120328/ah-bapao-kipsate",
-      "wi31392/ah-bapao-rundvlees",
-      "wi33018/ah-bapao-kip",
-      "wi560641/ah-bapao-pittige-kip",
-      "wi560648/ah-terra-bapao-groente",
-      "wi595144/ah-bapao-pittig-rundvlees"
-     ]
-    },
-    {
-     "product": "AH Scarrelkipfilet 2 stuks en -haasjes",
-     "size": "300 gram",
-     "deal": null,
-     "price": 3.99,
-     "normalPrice": 4.44,
-     "note": "per pak"
-    },
-    {
-     "product": "Alle De Vegetarische Slager",
-     "size": null,
-     "deal": "50% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actieprijzen variëren van 0.99-3.14",
-     "products": [
-      "wi226705/vegetarische-slager-vegan-kipstuckjes",
-      "wi226706/vegetarische-slager-vegan-lecker-burgerlijk",
-      "wi226707/vegetarische-slager-vegan-geroockte-speckjes",
-      "wi371073/vegetarische-slager-braadwurst",
-      "wi388899/vegetarische-slager-kipworst",
-      "wi388901/vegetarische-slager-spaanse-worst",
-      "wi389626/vegetarische-slager-boterhamworst",
-      "wi397381/vegetarische-slager-vegan-rul-gehackt",
-      "wi412823/vegetarische-slager-vegan-petit-pate",
-      "wi414982/vegetarische-slager-vegan-petit-filet-americain",
-      "wi444762/vegetarische-slager-vegan-roockworst",
-      "wi475113/vegetarische-slager-vegan-auf-wieder-schnitzel",
-      "wi493519/vegetarische-slager-vegan-kipleckere-nuggets",
-      "wi502390/vegetarische-slager-vegan-pluimfeestburger",
-      "wi548743/vegetarische-slager-vegan-kip-krockant",
-      "wi548752/vegetarische-slager-little-willies",
-      "wi548765/vegetarische-slager-vegan-kipstuckjes-xl",
-      "wi560679/vegetarische-slager-hamplackjes",
-      "wi563882/vegetarische-slager-vegan-zweedsche-gehacktballetjes",
-      "wi570155/vegetarische-slager-cordon-blij",
-      "wi580481/vegetarische-slager-vegan-rul-gehackt-xl",
-      "wi587228/vegetarische-slager-let-it-beef"
-     ]
-    },
-    {
-     "product": "AH Bakkersbrood Les Pains Boulogne heel",
-     "size": null,
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": 2.39,
+     "price": 2.99,
+     "normalPrice": 4.47,
      "note": null
     },
     {
-     "product": "Alle AH Bakkersbrood vloerbrood heel",
-     "size": null,
-     "deal": null,
-     "price": 3.49,
-     "normalPrice": 5.38,
-     "note": "2 stuks"
-    },
-    {
-     "product": "AH Triangel meergranen bruin",
-     "size": null,
-     "deal": null,
-     "price": 0.49,
-     "normalPrice": 0.99,
-     "note": "per stuk",
-     "products": [
-      "wi230731/ah-triangel-meergranen-bruin"
-     ]
-    },
-    {
-     "product": "AH Roomboter-appel- en crème-brûléeflappen",
-     "size": null,
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": 1.98,
-     "note": "2 stuks"
-    },
-    {
-     "product": "Eru Goudkuipje naturel",
-     "size": "200 gram",
-     "deal": "Super bonus",
-     "price": 1.89,
-     "normalPrice": 2.89,
-     "note": "per stuk, 48+",
-     "products": [
-      "wi478229/eru-goudkuipje-naturel"
-     ]
-    },
-    {
-     "product": "Alle AH Salades",
-     "size": "175 gram",
-     "deal": "2 stuks",
-     "price": 3.75,
-     "normalPrice": 6,
-     "note": null,
-     "products": [
-      "wi376545/ah-ei-salade",
-      "wi376547/ah-kip-sate-salade",
-      "wi376548/ah-kip-kerrie-salade",
-      "wi376558/ah-kip-karamba-salade",
-      "wi444811/ah-eitje-preitje-salade",
-      "wi479538/ah-gevuld-eitje-salade",
-      "wi560994/ah-club-sandwich-salade",
-      "wi560995/ah-sparerib-salade",
-      "wi560996/ah-beenham-mosterd-salade",
-      "wi571544/ah-ei-truffel-salade",
-      "wi583592/ah-pulled-chicken-teriyaki-salade",
-      "wi590092/ah-kip-jalapeno-salade",
-      "wi590093/ah-surimi-krab-salade"
-     ]
-    },
-    {
-     "product": "Alle Philadelphia",
-     "size": "145-200 gram",
-     "deal": "2 stuks",
-     "price": 3.79,
-     "normalPrice": 6,
-     "note": null,
-     "products": [
-      "wi162763/philadelphia-bieslook",
-      "wi162764/philadelphia-knoflook-en-fijne-kruiden",
-      "wi384174/philadelphia-zonder-lactose",
-      "wi384175/philadelphia-original",
-      "wi384176/philadelphia-light",
-      "wi384177/philadelphia-original-xl",
-      "wi518778/philadelphia-extra-proteine",
-      "wi553897/philadelphia-plantaardig"
-     ]
-    },
-    {
-     "product": "Alle Milner",
-     "size": "150 gram",
-     "deal": "2 stuks",
+     "product": "AH Mandarijnen",
+     "size": "2 stuks",
+     "deal": "tot wel 30% korting",
      "price": 3.99,
-     "normalPrice": 7,
-     "note": null,
+     "normalPrice": 5.7,
+     "note": "net 1 kilo en mandarijnen met blad bak 650 gram"
+    },
+    {
+     "product": "AH (Biologisch) Zoete kleine appeltjes",
+     "size": "zak 1 kilo",
+     "deal": "25% korting",
+     "price": null,
+     "normalPrice": null,
+     "note": "De actieprijs varieert van 2.24-3.23",
      "products": [
-      "wi421292/milner-oud-30-plakken",
-      "wi572635/milner-jong-belegen-20-plakken",
-      "wi572636/milner-komijn-30-plakken",
-      "wi572637/milner-jong-30-plakken",
-      "wi572638/milner-jong-belegen-30-plakken",
-      "wi572639/milner-belegen-30-plakken",
-      "wi572640/milner-extra-belegen-30-plakken"
+      "wi600996/ah-biologisch-zoete-kleine-appeltjes"
      ]
     },
     {
-     "product": "Alle AH ScharrelkipfiletVleesswaren van de versafdeling",
-     "size": null,
-     "deal": "per 100 gram",
-     "price": 2.39,
-     "normalPrice": 3,
-     "note": "Actieprijis per kilo 23.90"
+     "product": "AH Snoepgroente tomaat",
+     "size": "500 gram",
+     "deal": "39% korting",
+     "price": 3.99,
+     "normalPrice": 6.58,
+     "note": "2 bakken",
+     "products": [
+      "wi471641/ah-snoepgroente-tomaat"
+     ]
     },
     {
-     "product": "Alle AH Kaas van de boerderij",
+     "product": "Alle AH Gesneden 2- tot 4-persoonsversppakketten",
+     "size": null,
+     "deal": "€1 korting",
+     "price": null,
+     "normalPrice": 5.49,
+     "note": null
+    },
+    {
+     "product": "AH Scharrelkipgehakt naturel",
+     "size": "500 gram",
+     "deal": null,
+     "price": 3.99,
+     "normalPrice": 6.49,
+     "note": null
+    },
+    {
+     "product": "Alle AH Spreepepies",
+     "size": null,
+     "deal": "2e halve prijs",
+     "price": null,
+     "normalPrice": null,
+     "note": "alleen van 2.83-7.48"
+    },
+    {
+     "product": "Alle AH Stampotten 2-vaks maaltijden",
+     "size": "500 gram",
+     "deal": null,
+     "price": 3.75,
+     "normalPrice": 4.39,
+     "note": null
+    },
+    {
+     "product": "AH Runderggehakt",
+     "size": "500 gram",
+     "deal": null,
+     "price": 4.49,
+     "normalPrice": 5.29,
+     "note": null
+    },
+    {
+     "product": "Alle Bonduelle 255-400 gram en diepvriesgroenten",
+     "size": null,
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": 3.99,
+     "note": "2 stuks"
+    },
+    {
+     "product": "Bonduelle jonge Veldertjes",
+     "size": null,
+     "deal": "54% korting",
+     "price": null,
+     "normalPrice": null,
+     "note": "2 stuks"
+    },
+    {
+     "product": "AH Biologisch flesompoen",
+     "size": null,
+     "deal": "30% korting",
+     "price": null,
+     "normalPrice": 2.09,
+     "note": null
+    },
+    {
+     "product": "Johna",
+     "size": "175 gram",
+     "deal": "51% korting",
+     "price": 3.99,
+     "normalPrice": 4.58,
+     "note": "2 stuks"
+    },
+    {
+     "product": "Almhof Choco",
      "size": null,
      "deal": "25% korting",
      "price": null,
      "normalPrice": null,
-     "note": "De actieprijzen per kilo variëren van 13.37-21.77",
-     "products": [
-      "wi163847/ah-kaas-vd-boerderij-belegen-50-stuk",
-      "wi188826/ah-kaas-vd-boerderij-jong-belegen-50-stuk",
-      "wi197958/ah-kaas-vd-boerderij-extra-belegen-50-stuk",
-      "wi198046/ah-kaas-vd-boerderij-belegen-50-plak",
-      "wi239370/ah-kaas-vd-boerderij-belegen-30-plak",
-      "wi239371/ah-kaas-vd-boerderij-belegen-30-stuk",
-      "wi239373/ah-kaas-vd-boerderij-jong-belegen-50-plak",
-      "wi239374/ah-kaas-van-de-boerderij-oud-50-plak",
-      "wi516495/ah-kaas-van-de-boerderij-extra-belegen-50",
-      "wi539847/ah-kaas-vd-boerderij-jong-belegen-50-stuk"
-     ]
-    },
-    {
-     "product": "Alle AH Grillworst in plakjes van de versafdeling",
-     "size": null,
-     "deal": "per 100 gram",
-     "price": 1.69,
-     "normalPrice": 2.25,
-     "note": "Actieprijis per kilo 16.90"
-    },
-    {
-     "product": "Alle AH Pancakes en pannenkoeken 8 stuks",
-     "size": "8 stuks",
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 2.89,
-     "note": "De actieprijzen variëren van 2.29-2.89"
-    },
-    {
-     "product": "Alle Blue Band en Croma vloeibaar",
-     "size": "450 ml en wikkels",
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 1.99,
      "note": null,
      "products": [
-      "wi114820/blue-band-finesse-voor-koken",
-      "wi214655/blue-band-iedere-dag-vloeibaar",
-      "wi214674/blue-band-iedere-dag-vloeibaar-voordeelfles",
-      "wi31482/blue-band-voor-koken-bakken-en-braden-voordeelpak",
-      "wi3826/blue-band-halvarine-palmolievrij-voordeelpak",
-      "wi3834/blue-band-voor-koken-bakken-en-braden",
-      "wi49816/blue-band-goede-start-met-calcium",
-      "wi514805/blue-band-heerlijk-romig-ongezouten",
-      "wi514807/blue-band-heerlijk-romig-ongezouten",
-      "wi552788/blue-band-halvarine-palmolievrij",
-      "wi583040/blue-band-finesse-plantaardig-alternatief-kookroom",
-      "wi583041/blue-band-finesse-plantaardig-alternatief-slagroom"
+      "wi384052/almhof-hoekje-choco-balls-naturel-yoghurt",
+      "wi437389/almhof-hoekje-choco-cookie-vanille-yoghurt",
+      "wi474625/almhof-choco-met-echte-slagroom-original",
+      "wi474626/almhof-choco-met-echte-slagroom-wit-vanille",
+      "wi493085/almhof-choco-met-echte-slagroom-karamel",
+      "wi575533/almhof-hoekje-choco-balls-plantaardig",
+      "wi575534/almhof-hoekje-choco-flakes-plantaardig"
      ]
     },
     {
-     "product": "Alle AH Roomboter",
-     "size": "250 gram",
+     "product": "Chocomel",
+     "size": "240-52.15",
+     "deal": "2+1 gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi136245/chocomel-0-suiker-toegevoegd-6-pack",
+      "wi136247/chocomel-halfvol-6-pack",
+      "wi136248/chocomel-vol-6-pack",
+      "wi188228/chocomel-dark",
+      "wi209791/chocomel-halfvol-voordeelpak",
+      "wi209792/chocomel-vol-voordeelpak",
+      "wi2465/chocomel-vol",
+      "wi2466/chocomel-halfvol",
+      "wi319574/chocomel-0-suiker-toegevoegd",
+      "wi487062/chocomel-0-suiker-toegevoegd",
+      "wi487533/chocomel-vol",
+      "wi487534/chocomel-vol-6-pack",
+      "wi503094/chocomel-lactosevrij",
+      "wi538249/chocomel-plantaardig",
+      "wi580486/chocomel-vol",
+      "wi585881/chocomel-protein",
+      "wi599707/chocomel-voordeelpak-0-suiker-toegevoegd",
+      "wi67828/chocomel-vol-0-suiker-toegevoegd"
+     ]
+    },
+    {
+     "product": "Pickwick 1-kopsthee 15-20 zakjes",
+     "size": null,
+     "deal": "25% korting",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Blue Band halvarine palmolievrij voordeelpak",
+     "size": "500 gram",
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": 2.19,
+     "note": "per stuk",
+     "products": [
+      "wi3826/blue-band-halvarine-palmolievrij-voordeelpak"
+     ]
+    },
+    {
+     "product": "Unox ragout",
+     "size": null,
+     "deal": null,
+     "price": 3.49,
+     "normalPrice": 5.98,
+     "note": "2 stuks",
+     "products": [
+      "wi123804/unox-ragout-champignon"
+     ]
+    },
+    {
+     "product": "AH Excellent feeststol",
+     "size": "500 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": 3.79,
+     "note": null
+    },
+    {
+     "product": "Alle AH Goudse kaas in stukken van de zelfbedieningsafdeling",
+     "size": null,
+     "deal": "3+1 gratis",
+     "price": null,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Alle AH Bakkerbrood Les Pains heel",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 3.49,
+     "normalPrice": 5.38,
+     "note": null
+    },
+    {
+     "product": "AH Voorkamstuk van de vleesafdeling",
+     "size": "per 100 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": 3.97,
+     "note": null
+    },
+    {
+     "product": "Alle Danerolles",
+     "size": null,
      "deal": "2e halve prijs",
      "price": 2,
      "normalPrice": null,
      "note": null,
      "products": [
-      "wi127486/ah-roomboter-gezouten-in-kuip",
-      "wi127487/ah-roomboter-ongezouten",
-      "wi142575/ah-roomboter-spritsen",
-      "wi193236/ah-roomboter-ongezouten",
-      "wi239421/ah-biologisch-roomboter-gezouten",
-      "wi2456/ah-roomboter-gezouten",
-      "wi429611/ah-roomboter-met-plantaardige-olie-ongezout",
-      "wi558529/ah-roomboter-halfvol",
-      "wi58082/ah-biologisch-roomboter-ongezouten"
+      "wi216365/danerolles-pains-au-chocolat",
+      "wi367954/danerolles-croissants-party-mini-s",
+      "wi3791/danerolles-croissants-classic",
+      "wi4172/danerolles-croissants-extra-large",
+      "wi456617/danerolles-cinnamon-swirls"
      ]
     },
     {
-     "product": "Alle Mona",
+     "product": "Alle AH Borrelbroden",
      "size": null,
      "deal": null,
-     "price": 3.49,
-     "normalPrice": null,
-     "note": "2 stuks",
+     "price": 3.99,
+     "normalPrice": 5.98,
+     "note": "2 stuks"
+    },
+    {
+     "product": "Alle A-merk oliën",
+     "size": null,
+     "deal": "25% korting",
+     "price": null,
+     "normalPrice": 8.04,
+     "note": "variëren van 0.84-14.99"
+    },
+    {
+     "product": "Alle AH Hummus, spread & dips en salades van de versafdelinge",
+     "size": null,
+     "deal": null,
+     "price": 5.99,
+     "normalPrice": 10.99,
+     "note": "3 stuks, *Kluv Heintjes",
      "products": [
-      "wi187531/mona-toetje-van-de-maand",
-      "wi193673/mona-pudding-vanille-met-aardbeiensaus-duo",
-      "wi193675/mona-pudding-griesmeel-rode-bessensaus-duo",
-      "wi212537/mona-vanillepudding-met-aardbeiensaus",
-      "wi3858/mona-griesmeelpudding-met-rode-bessensaus"
+      "wi217309/ah-terra-plantaardige-hummus-naturel",
+      "wi217310/ah-terra-plantaardige-hummus-pikant-versafdeling",
+      "wi217311/ah-terra-plantaardige-hummus-pompoen",
+      "wi234523/ah-terra-plantaardige-hummus-zongedroogde-tomaat",
+      "wi415739/ah-terra-plantaardige-hummus-gegrilde-groente",
+      "wi435122/ah-kleine-salade-couscous-hummus",
+      "wi435671/ah-hummus-pesto",
+      "wi438961/ah-terra-plantaardige-hummus-naturel",
+      "wi438962/ah-terra-plantaardige-hummus-pikant",
+      "wi451466/ah-terra-plantaardig-biologische-hummus-naturel",
+      "wi451722/ah-terra-plantaardige-hummus-zongedroogde-tomaat",
+      "wi494061/ah-terra-plantaardige-hummus-zoete-peper",
+      "wi553905/ah-terra-hummus-mediterraanse-tapenade",
+      "wi561000/ah-terra-plantaardige-hummus-naturel",
+      "wi562158/ah-terra-plantaardig-hummus-harissa",
+      "wi576321/ah-terra-plantaardig-hummus-kruidige-mango"
      ]
     },
     {
-     "product": "Alle Optimel drinkyoghurt literpakken",
+     "product": "Alle AH Excellent Greenfields carpaccio",
      "size": null,
-     "deal": "tot 60% korting",
-     "price": 0.99,
-     "normalPrice": 2.49,
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": 4.19,
      "note": "per stuk"
     },
     {
-     "product": "De Zaanse Hoeve Jong 48+ plakken",
-     "size": "Pak 190 gram",
-     "deal": null,
-     "price": 2.15,
-     "normalPrice": null,
-     "note": "Altijd laag!",
-     "products": [
-      "wi197226/de-zaanse-hoeve-goudse-jong-48-plakken-voordeel",
-      "wi197227/de-zaanse-hoeve-jong-belegen-48-plakken-voordeelpak",
-      "wi444861/de-zaanse-hoeve-jong-48-plakken",
-      "wi444863/de-zaanse-hoeve-jong-belegen-48-plakken"
-     ]
-    },
-    {
-     "product": "AH Rijstwafels naturel",
-     "size": "Pak 130 gram",
-     "deal": null,
-     "price": 0.62,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi412903/ah-rijstwafels-naturel",
-      "wi58492/ah-biologisch-rijstwafels-naturel"
-     ]
-    },
-    {
-     "product": "AH Luchtige crackers volkorenmeel",
-     "size": "Pak 290 gram",
-     "deal": null,
-     "price": 1.19,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi196377/ah-luchtige-crackers-volkorenmeel"
-     ]
-    },
-    {
-     "product": "AH Zuivelspread naturel",
-     "size": "Bakje 200 gram",
-     "deal": null,
-     "price": 1.35,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi506228/ah-zuivelspread-naturel"
-     ]
-    },
-    {
-     "product": "AH Schouderham",
-     "size": "Pakje 150 gram",
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi188733/ah-schouderham-grootverpakking",
-      "wi543346/ah-schouderham",
-      "wi550828/ah-schouderham"
-     ]
-    },
-    {
-     "product": "AH Salami",
-     "size": "Pakje 150 gram",
-     "deal": null,
-     "price": 1.76,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi132221/ah-salami-grootverpakking",
-      "wi170741/ah-biologisch-salami",
-      "wi217300/ah-salami-met-geitenkaas",
-      "wi400699/ah-pizza-salami",
-      "wi454460/ah-salami-milano",
-      "wi462810/ah-pizza-krokante-salami",
-      "wi543385/ah-salami",
-      "wi560665/ah-salami",
-      "wi567266/ah-excellent-salami-pikant",
-      "wi567272/ah-excellent-salami-met-venkelzaad",
-      "wi570398/ah-excellent-salami-met-zomertruffel",
-      "wi572413/ah-excellent-salami-met-venkel",
-      "wi595032/ah-salami-minder-vet",
-      "wi597793/ah-verse-pizza-amerikaans-spicy-salami",
-      "wi732/ah-pizzabroodjes-salami"
-     ]
-    },
-    {
-     "product": "AH Filet amerikansk naturel",
-     "size": "Bakje 150 gram",
-     "deal": null,
+     "product": "AH Excellent luxe ragout",
+     "size": null,
+     "deal": "vanaf",
      "price": 1.99,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Alle Honig droge mixen",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 1.89,
-     "note": "De actieprijzen variëren van 1.89-3.59"
-    },
-    {
-     "product": "Alle Rio Mare",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 3.59,
-     "note": "De actieprijen variëren van 3.59-8.89",
-     "products": [
-      "wi160326/rio-mare-tuna-for-pasta-puttanesca",
-      "wi163354/rio-mare-tonijn-in-water",
-      "wi163379/rio-mare-insalatissime-tuna-salad-messicana",
-      "wi195664/rio-mare-insalatissime-tuna-salad-mais",
-      "wi195942/rio-mare-pate-tonijn",
-      "wi223390/rio-mare-insalatissime-tuna-salad-couscous",
-      "wi329153/rio-mare-tuna-for-pasta-arrabbiata",
-      "wi437204/rio-mare-tonijn-in-olijfolie-rode-peper",
-      "wi437207/rio-mare-tonno-al-naturale",
-      "wi455138/rio-mare-tonijn-limone-e-pepe-nero",
-      "wi583818/rio-mare-tuna-salad-insalatissime-autumn",
-      "wi589101/rio-mare-tonijnmoot-in-olijfolie-3-pack",
-      "wi589102/rio-mare-tonijnmoot-in-olijfolie-2-pack",
-      "wi589103/rio-mare-tonijnmoot-in-olijfolie",
-      "wi589104/rio-mare-tonijnmoot-in-olijfolie",
-      "wi589129/rio-mare-tonijnmoot-in-olijfolie-2-pack"
-     ]
-    },
-    {
-     "product": "Alle Go-Tan sauzen",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 2.25,
-     "note": "De actieprijen variëren van 2.25-4.99"
-    },
-    {
-     "product": "Alle Unox soep in zak",
-     "size": null,
-     "deal": "2+2 gratis",
-     "price": null,
-     "normalPrice": 6.58,
-     "note": "De actieprijen variëren van 6.58-11.50"
-    },
-    {
-     "product": "Alle Yum Yum",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 0.65,
-     "note": "De actieprijen variëren van 0.65-2.99",
-     "products": [
-      "wi130068/yum-yum-duck-flavour-instant-noodles",
-      "wi130084/yum-yum-chicken-flavour-instant-noodles",
-      "wi130085/yum-yum-shrimp-flavour-instant-noodles",
-      "wi212415/yum-yum-beef-flavour-instant-noodles",
-      "wi212514/yum-yum-chicken-flavour-instant-noodles",
-      "wi212515/yum-yum-shrimp-flavour-instant-noodles",
-      "wi212516/yum-yum-beef-flavour-instant-noodles",
-      "wi212517/yum-yum-vegetable-flavour-instant-noodles",
-      "wi421481/yum-yum-curry-flavour-instant-noodles",
-      "wi447688/yum-yum-japanese-chicken-cup-instant-noedels",
-      "wi447689/yum-yum-japanese-chicken-flavour-instant-noodles",
-      "wi472868/yum-yum-thai-coconut-soup",
-      "wi485581/yum-yum-thai-spicy-soup",
-      "wi504934/yum-yum-chicken-5-pack",
-      "wi546628/yum-yum-thai-red-curry-instant-noodles",
-      "wi589028/nongshim-shin-ramyun-tom-yum-noodles",
-      "wi597826/ah-stoomsoep-tom-yum"
-     ]
-    },
-    {
-     "product": "Alle Grand'Italia",
-     "size": null,
-     "deal": "2e halve prijs",
-     "price": 2,
-     "normalPrice": 2.38,
-     "note": "De actieprijen variëren van 2.38-7.48"
-    },
-    {
-     "product": "Alle Iglo Viskraam Diepvries",
-     "size": null,
-     "deal": "2e halve prijs",
-     "price": 2,
-     "normalPrice": 7.48,
-     "note": "De actieprijen variëren van 7.48-13.33"
-    },
-    {
-     "product": "Alle LU mini-crackers",
-     "size": "2 stuks",
-     "deal": null,
-     "price": 3.49,
-     "normalPrice": 4.44,
-     "note": null
-    },
-    {
-     "product": "Alle M&M's of Maltesers",
-     "size": "273-367 gram",
-     "deal": null,
-     "price": 4.49,
-     "normalPrice": 5.49,
-     "note": "+1 extra",
-     "products": [
-      "wi127231/ah-biologisch-eieren-s-m-l",
-      "wi168502/ah-biologisch-eieren-s-m-l",
-      "wi171437/m-en-m-s-pinda-melk-chocolade-maxi",
-      "wi221560/m-en-m-s-melk-chocolade",
-      "wi221580/m-en-m-s-melk-chocolade",
-      "wi221797/m-en-m-s-crispy-melkchocolade-maxi",
-      "wi228068/m-en-m-s-pinda-melk-chocolade",
-      "wi33658/ah-verse-scharreleieren-s-m",
-      "wi442938/ah-biologisch-eieren-s-m-l",
-      "wi442940/ah-biologisch-eieren-s-m-l",
-      "wi459169/m-en-m-s-biscuits",
-      "wi471069/maltesers-melkchocolade",
-      "wi479760/natuurfarm-de-boed-10-scharrel-eieren-s-m-l",
-      "wi493561/maltesers-melkchocolade",
-      "wi515674/m-en-m-s-gezouten-karamel-melk-chocolade-maxi",
-      "wi569837/m-en-m-s-crispy-melk-chocolade",
-      "wi569845/m-en-m-s-pinda-melk-chocolade",
-      "wi572147/m-en-m-s-minis-melk-chocolade",
-      "wi587077/m-en-m-s-chocolade-snoepjes-mix-pakket",
-      "wi594147/m-en-m-s-crispy-chocolade-party",
-      "wi594148/m-en-m-s-chocolade-party",
-      "wi594149/m-en-m-s-pinda-chocolade-party",
-      "wi599862/maltesers-melkchocolade-funsize"
-     ]
-    },
-    {
-     "product": "Alle Cheetos en Lay's Bugles",
-     "size": "100-130 gram en 125 gram",
+     "product": "AH Excellent mini bladers deepbakjes kerstboom",
+     "size": "Pak 4 stuks",
      "deal": "2 stuks",
-     "price": 2.99,
-     "normalPrice": 3.49,
-     "note": null,
-     "products": [
-      "wi229807/lay-s-bugles-nacho-cheese",
-      "wi387614/cheetos-nibb-it-rings",
-      "wi387615/cheetos-nibb-it-sticks",
-      "wi442596/lay-s-bugles-nacho-cheese",
-      "wi457477/cheetos-chipito-kaas",
-      "wi459940/lay-s-bugles-nacho-cheese-flavour",
-      "wi477606/lay-s-bugles-sweet-chilli",
-      "wi477762/lay-s-bugles-naturel",
-      "wi506600/cheetos-chipito-kaas",
-      "wi517004/cheetos-nibb-it-sticks",
-      "wi526745/cheetos-nibb-it-rings",
-      "wi558012/lay-s-bugles-nacho-cheese-24-pack",
-      "wi590922/lay-s-bugles-nacho-cheese-snackbox",
-      "wi590924/lay-s-bugles-peanut",
-      "wi590930/cheetos-nibb-it-sticks-24-pack"
-     ]
-    },
-    {
-     "product": "Alle Lay's Gourmet",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 2.99,
+     "price": 3.29,
+     "normalPrice": 3.98,
      "note": null
     },
     {
-     "product": "Alle Haribo Starmix",
-     "size": "160-260 gram",
+     "product": "AH Excellent mini bladers deepbakjes hamster-vorm",
+     "size": "Pak 6 stuks",
+     "deal": "2 stuks",
+     "price": 3.29,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent elitesoli getennoas-honing",
+     "size": "Pak 250 gram",
+     "deal": "2 pers.",
+     "price": 3.19,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent rol petitecaramelle-sarde liem",
+     "size": "Pak 250 gram",
+     "deal": "2 pers.",
+     "price": 3.19,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent Greenfields carpaccio-bonbon truffel",
+     "size": "Pak 4 stuks",
+     "deal": "2 pers.",
+     "price": 7.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent zahn-amusses",
+     "size": "Schaal 135 gram",
+     "deal": "3-4 pers.",
+     "price": 6.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent zahn en crout",
+     "size": "Pak 250 gram",
+     "deal": "3-4 pers.",
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent gekleurde groenten",
+     "size": "Zak 400 gram",
+     "deal": "2 pers.",
+     "price": 2.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent varkensfilet-rollada naturel",
+     "size": "Ongeveer 570 gram",
+     "deal": "3-4 pers.",
+     "price": 5.99,
+     "normalPrice": 12,
+     "note": null
+    },
+    {
+     "product": "AH Excellent varkensfilet-rollada naturel",
+     "size": "8 pers.",
      "deal": null,
-     "price": 1.69,
-     "normalPrice": 2.29,
+     "price": 9.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent haesbaeck met rozemarijn en kaas",
+     "size": "Schaal 650 gram",
+     "deal": "per stuk",
+     "price": 2.59,
+     "normalPrice": null,
      "note": null,
      "products": [
-      "wi439299/haribo-starmix-multi-pack",
-      "wi451265/haribo-starmix",
-      "wi596596/haribo-starmix"
+      "wi159522/knorr-kaas-saus",
+      "wi163847/ah-kaas-vd-boerderij-belegen-50-stuk",
+      "wi164268/bolletje-kaas-pepsels",
+      "wi168235/ah-kaas-belegen-20-plakken",
+      "wi170772/ah-kaas-bolletjes-roomkaas",
+      "wi188826/ah-kaas-vd-boerderij-jong-belegen-50-stuk",
+      "wi197958/ah-kaas-vd-boerderij-extra-belegen-50-stuk",
+      "wi198046/ah-kaas-vd-boerderij-belegen-50-plak",
+      "wi209800/ah-kaas-en-bieslook-soesjes-met-creme",
+      "wi230859/ah-kaas-croissant",
+      "wi239370/ah-kaas-vd-boerderij-belegen-30-plak",
+      "wi239371/ah-kaas-vd-boerderij-belegen-30-stuk",
+      "wi239373/ah-kaas-vd-boerderij-jong-belegen-50-plak",
+      "wi239374/ah-kaas-van-de-boerderij-oud-50-plak",
+      "wi398522/maggi-kaas-saus",
+      "wi411164/ah-kaas-uienbroodje",
+      "wi440472/ah-kaas-ruitbroodje-wit",
+      "wi441110/ah-kaas-uien-bollen",
+      "wi447644/ah-kaas-smaak-flips",
+      "wi471556/ah-kaas-croissants",
+      "wi474798/ah-kaas-pesto-dip",
+      "wi516495/ah-kaas-van-de-boerderij-extra-belegen-50",
+      "wi539847/ah-kaas-vd-boerderij-jong-belegen-50-stuk",
+      "wi579823/ah-kaas-rode-pesto-dip",
+      "wi599000/vivera-kaas-nuggets"
      ]
     },
     {
-     "product": "Alle Dr. Oetker Suprema Diepvries",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 5.49,
-     "note": "De actieprijs variëren van 5.49-5.69"
-    },
-    {
-     "product": "Alle Oreo koek",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
+     "product": "AH Excellent mini pommes duchesses",
+     "size": "Doos 600 gram",
+     "deal": "per stuk",
+     "price": 3.29,
      "normalPrice": null,
-     "note": "De actieprijs variëren van 0.89-2.62"
+     "note": null
     },
     {
-     "product": "Alle XXL Nutrition zuivel",
-     "size": null,
+     "product": "AH Excellent beenham met honing-mosterdasus",
+     "size": "Schaal 1250 gram",
+     "deal": "6 pers.",
+     "price": 14.88,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent roetie",
+     "size": "Bak 350 gram",
+     "deal": "per stuk",
+     "price": 3.29,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent porchetta-rollada",
+     "size": "Schaal 800 gram",
+     "deal": "8 pers.",
+     "price": 9.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent haricots verts met spek",
+     "size": "Doos 500 gram",
+     "deal": "per stuk",
+     "price": 2.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent glitterspray",
+     "size": "Pak 4-6 gram",
+     "deal": null,
+     "price": 1.59,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "AH Excellent suikerspin goud",
+     "size": "Pak 40 gram",
      "deal": null,
      "price": 1.49,
      "normalPrice": null,
      "note": "per stuk"
     },
     {
-     "product": "Alle Ritter Sport repen",
-     "size": "2 stuks",
+     "product": "AH Excellent winterdorp-ijstaart",
+     "size": "Diepvries Pak 673 gram",
+     "deal": null,
+     "price": 9.99,
+     "normalPrice": null,
+     "note": "8 pers."
+    },
+    {
+     "product": "AH Excellent kerstboom-ijstaart goud",
+     "size": "Diepvries Pak 455 gram",
+     "deal": null,
+     "price": 9.99,
+     "normalPrice": null,
+     "note": "6 pers."
+    },
+    {
+     "product": "AH Excellent appelstrudel",
+     "size": "Diepvries Pak 600 gram",
      "deal": null,
      "price": 2.99,
-     "normalPrice": 4.98,
-     "note": null
-    },
-    {
-     "product": "Alle Oatly literpakken",
-     "size": "2 stuks",
-     "deal": null,
-     "price": 3.99,
-     "normalPrice": 5.48,
-     "note": null
-    },
-    {
-     "product": "Alle Wicky drinkpakjes",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": 1.72,
-     "note": "De actieprijs is 1.72"
-    },
-    {
-     "product": "Alle Coca-Cola of Fanta",
-     "size": "8-packs 250 ml",
-     "deal": null,
-     "price": 4.39,
-     "normalPrice": 6.89,
-     "note": null
-    },
-    {
-     "product": "Starbucks Toffee Nut Flavoured Coffee",
-     "size": "10 stuks",
-     "deal": "3 doosjes",
-     "price": 8.99,
-     "normalPrice": 14.99,
-     "note": null
-    },
-    {
-     "product": "Starbucks Smooth Caramel Flavoured Coffee",
-     "size": "10 stuks",
-     "deal": "3 doosjes",
-     "price": 8.99,
-     "normalPrice": 14.99,
-     "note": null
-    },
-    {
-     "product": "Starbucks Italian Style Roast Ristretto",
-     "size": "10 stuks",
-     "deal": "3 doosjes",
-     "price": 8.99,
-     "normalPrice": 14.99,
-     "note": null
-    },
-    {
-     "product": "Starbucks Single-Origin Colombia",
-     "size": "10 stuks",
-     "deal": "3 doosjes",
-     "price": 8.99,
-     "normalPrice": 14.99,
-     "note": null
-    },
-    {
-     "product": "Starbucks Espresso Roast",
-     "size": "10 stuks",
-     "deal": "3 doosjes",
-     "price": 8.99,
-     "normalPrice": 14.99,
-     "note": null,
-     "products": [
-      "wi456058/starbucks-nespresso-decaf-espresso-roast-capsules",
-      "wi456079/starbucks-nespresso-espresso-roast-capsules",
-      "wi456081/starbucks-nespresso-blonde-espresso-roast-capsules",
-      "wi572474/starbucks-blonde-espresso-roast-decaf-capsules"
-     ]
-    },
-    {
-     "product": "Starbucks House Blend Lungo",
-     "size": "10 stuks",
-     "deal": "3 doosjes",
-     "price": 8.99,
-     "normalPrice": 14.99,
-     "note": null,
-     "products": [
-      "wi456069/starbucks-nespresso-house-blend-lungo-capsules"
-     ]
-    },
-    {
-     "product": "Alle biologische en fairtrade thee",
-     "size": null,
-     "deal": "2+1 gratis",
-     "price": null,
      "normalPrice": null,
-     "note": "De actiejprijzen variëren van 3.10-25.98",
-     "products": [
-      "wi381388/ah-biologisch-groene-thee-gember-sinaasappel",
-      "wi381394/ah-biologisch-groene-thee-oranjebloesem",
-      "wi381406/ah-biologisch-groene-thee-munt",
-      "wi458809/ah-biologisch-groene-thee-puur",
-      "wi508323/ah-biologisch-groene-thee-citroengras",
-      "wi508325/ah-biologisch-groene-thee-mandarijn-sinaasappel",
-      "wi567247/ah-biologisch-groene-thee-jasmin",
-      "wi567273/ah-biologisch-groene-thee-gember-citroengras",
-      "wi585633/de-kleine-keuken-biologische-thee-honingbos-kamille-6m"
-     ]
+     "note": "5-6 pers."
     },
     {
-     "product": "Douwe Egberts Excellent",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actiejprijzen variëren van 4.87-17.24",
-     "products": [
-      "wi164579/douwe-egberts-excellent-gold-koffiebonen",
-      "wi196156/douwe-egberts-excellent-mocca-koffiebonen",
-      "wi381370/douwe-egberts-excellent-gold-oploskoffie",
-      "wi523265/douwe-egberts-excellent-gold-koffiebonen",
-      "wi557749/douwe-egberts-excellent-select-filterkoffie",
-      "wi557750/douwe-egberts-excellent-mocca-filterkoffie",
-      "wi557751/douwe-egberts-excellent-gold-filterkoffie",
-      "wi557752/douwe-egberts-excellent-black-filterkoffie",
-      "wi557753/douwe-egberts-excellent-gold-filterkoffie"
-     ]
-    },
-    {
-     "product": "Alle Australian Bio",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actiejprijzen variëren van 3.99-12.99"
-    },
-    {
-     "product": "Alle Heineken, Brand of Birra Moretti multipacks of kratten",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "m.u.v. gekeeld. De actieprijs variëren van 4.64-19.94",
-     "products": [
-      "wi119846/heineken-premium-pilsener-6-pack",
-      "wi132972/heineken-premium-pilsener-draaidop-6-pack",
-      "wi173807/heineken-premium-pilsener-draaidop-12-pack",
-      "wi173808/heineken-premium-pilsener-draaidop-24-pack",
-      "wi185152/heineken-premium-pilsener",
-      "wi210145/heineken-premium-pilsener-krat",
-      "wi227163/brand-pilsener-bier-krat",
-      "wi228139/brand-pilsener",
-      "wi230914/heineken-premium-pilsener",
-      "wi231285/brand-dubbelbock-6-pack",
-      "wi231286/brand-weizen-6-pack",
-      "wi236949/brand-oud-bruin-6-pack",
-      "wi238774/brand-ipa-6-pack",
-      "wi363747/brand-oud-bruin",
-      "wi408931/heineken-premium-pilsener-0-0-draaidop",
-      "wi408932/heineken-premium-pilsener-0-0",
-      "wi409164/heineken-premium-pilsener-0-0-draaidop-6-pack",
-      "wi409165/heineken-premium-pilsener-0-0-6-pack",
-      "wi434104/brand-weizen-0-0",
-      "wi434128/heineken-premium-pilsener-0-0-draaidop-12-pack",
-      "wi434194/brand-weizen-0-0-6-pack",
-      "wi460362/brand-ipa-0-0-6-pack",
-      "wi472483/heineken-premium-pilsener-blade-fust",
-      "wi475977/heineken-premium-pilsener-0-0-krat",
-      "wi476283/brand-pilsener-6-pack",
-      "wi48359/brand-pilsener",
-      "wi505715/brand-krachtig-blond-6-pack",
-      "wi516334/oliehoorn-brander-mayonaise",
-      "wi516421/heineken-silver",
-      "wi516487/heineken-silver-6-pack",
-      "wi556650/heineken-premium-pilsner-voordeelpack-10-pack",
-      "wi568353/brand-garage-passion-mama",
-      "wi568354/brand-garage-mango-mama",
-      "wi569780/brand-new-england-ipa",
-      "wi591666/heineken-0-0-24-pack",
-      "wi596842/heineken-retro-pilsener-6-pack",
-      "wi600211/heineken-pilsner-0-0-12-pack",
-      "wi63581/heineken-premium-pilsener-24-pack",
-      "wi80101/heineken-pilsener",
-      "wi98859/brand-pilsener-6-pack"
-     ]
-    },
-    {
-     "product": "Alle Tripel Karmelet of LeFort multipacks",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": 13.49,
-     "note": "van 6.74-13.49"
-    },
-    {
-     "product": "Alle Stormhoek of Sol y Nieve witte wijnen",
-     "size": null,
-     "deal": null,
-     "price": 3.99,
-     "normalPrice": 5.29,
-     "note": "Zuid-Afrika/Spanje, per fles",
-     "products": [
-      "wi160497/stormhoek-cabernet-sauvignon-merlot",
-      "wi160499/stormhoek-chardonnay-viognier",
-      "wi160504/stormhoek-cape-rose",
-      "wi164119/stormhoek-sauvignon-blanc",
-      "wi192803/stormhoek-pinot-grigio",
-      "wi192807/stormhoek-moscato",
-      "wi497797/stormhoek-pinotage-malbec"
-     ]
-    },
-    {
-     "product": "Alle craft frisdranken",
-     "size": "250-330 ml",
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": null,
-     "note": "De achterprijzen variëren van 0.89-2.45"
-    },
-    {
-     "product": "Alle Karvan Cévitam",
-     "size": null,
-     "deal": null,
-     "price": 5.99,
-     "normalPrice": 7.98,
-     "note": "2 stuks",
-     "products": [
-      "wi366747/karvan-cevitam-siroop-go-aardbeien",
-      "wi530962/karvan-cevitam-refresh-zero-citroen-siroop",
-      "wi530991/karvan-cevitam-original-tropical-siroop",
-      "wi530992/karvan-cevitam-zero-aardbei-siroop",
-      "wi530993/karvan-cevitam-zero-cassis-siroop",
-      "wi530994/karvan-cevitam-zero-bosvruchten",
-      "wi530995/karvan-cevitam-zero-framboos-siroop",
-      "wi530997/karvan-cevitam-zero-multivruchten-siroop",
-      "wi530998/karvan-cevitam-original-bosvruchten-siroop",
-      "wi530999/karvan-cevitam-original-sinaasappel-siroop",
-      "wi531000/karvan-cevitam-original-ice-tea-peach-siroop",
-      "wi531001/karvan-cevitam-original-aardbei-siroop",
-      "wi531002/karvan-cevitam-original-cassis-siroop",
-      "wi531003/karvan-cevitam-original-grenadine-siroop",
-      "wi531004/karvan-cevitam-original-framboos-siroop",
-      "wi561872/karvan-cevitam-zero-grenadine-siroop",
-      "wi561873/karvan-cevitam-zero-watermeloen-en-aardbei-siroop",
-      "wi568309/karvan-cevitam-refresh-zero-limoen-en-munt-siroop",
-      "wi594325/karvan-cevitam-refresh-zero-sinaasappel-en-gember"
-     ]
-    },
-    {
-     "product": "Alle Red Bull",
-     "size": "250 ml",
-     "deal": null,
-     "price": 5.49,
-     "normalPrice": 7,
-     "note": "4 stuks, m.u.v. gekleurd",
-     "products": [
-      "wi195821/red-bull-energy-drink",
-      "wi195842/red-bull-energy-drink-suikervrij",
-      "wi196194/red-bull-energy-drink-bosbes",
-      "wi237882/red-bull-energy-drink-tropisch-fruit",
-      "wi494478/red-bull-energy-drink-watermeloen",
-      "wi549745/red-bull-energy-drink-abrikoos-aardbei",
-      "wi568193/red-bull-energy-drink-juneberry",
-      "wi588064/red-bull-green-edition-sugarfree-curuba",
-      "wi588065/red-bull-pink-edition-sugarfree-bosvruchtensmaak",
-      "wi594036/red-bull-ice-edition-sugarfree",
-      "wi594041/red-bull-lilac-edition-sugarfree",
-      "wi601768/red-bull-fuji-appel-en-gember-smaak"
-     ]
-    },
-    {
-     "product": "Alle Affligem of Texels multipacks",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "m.u.v. gekleurd, de actieprijzen variëren van 5.54-8.54",
-     "products": [
-      "wi483494/affligem-blond-abdijbier",
-      "wi483496/affligem-blond-abdijbier-6-pack",
-      "wi489168/affligem-blond-0-0-abdijbier-6-pack",
-      "wi491903/affligem-blond-0-0-abdijbier-6-pack",
-      "wi492064/affligem-belgisch-wit-abdijbier-6-pack",
-      "wi492065/affligem-dubbel-abdijbier-6-pack",
-      "wi502898/affligem-belgisch-wit-0-0-abdijbier",
-      "wi502936/affligem-belgisch-wit-0-0-abdijbier-6-pack",
-      "wi505794/affligem-blond-abdijbier-6-pack",
-      "wi515111/affligem-tripel-abdijbier-6-pack",
-      "wi570509/affligem-blond-abdijbier",
-      "wi581584/affligem-vi-belgisch-brut",
-      "wi587337/affligem-tripel",
-      "wi587341/affligem-blond-abdijbier",
-      "wi597925/affligem-vi-donker-deluxe"
-     ]
-    },
-    {
-     "product": "Alle herfst- of winterbieren multipacks",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "de actieprijzen variëren van 5.24-7.49",
-     "products": [
-      "wi594112/herfst-kaasplank"
-     ]
-    },
-    {
-     "product": "Alle A-merk haarverzorging en -styling",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actieprijzen variëren van 2.19-19.99",
-     "products": [
-      "wi110467/andrelon-styling-haarmousse-perfecte-krul",
-      "wi126066/syoss-styling-mousse-curl-control",
-      "wi166831/syoss-styling-mousse-max-hold",
-      "wi187657/taft-styling-volume-powder",
-      "wi375729/syoss-styling-max-hold-wax",
-      "wi402793/etos-styling-mousse-mega-strong",
-      "wi474242/syoss-styling-hairspray-max-hold",
-      "wi600163/care-styling-gel-mega-strong",
-      "wi600164/care-styling-mousse-mega-strong"
-     ]
-    },
-    {
-     "product": "Listerine Cool Mint / Listerine Total Care",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 1.85,
-     "note": null,
-     "products": [
-      "wi177936/listerine-mondwater-total-care",
-      "wi194617/listerine-mondwater-cool-mint-mild",
-      "wi374532/listerine-total-care-tandbescherming-mondspoeling",
-      "wi556255/listerine-mondspoeling-cool-mint"
-     ]
-    },
-    {
-     "product": "Robijn wasverzachters",
-     "size": "Um 39 wasbeurten",
-     "deal": "2 stuks",
-     "price": 6.99,
-     "normalPrice": null,
-     "note": "tot 55% korting",
-     "products": [
-      "wi590107/lenor-wasverzachter-robijn-jasmijn",
-      "wi590109/robijn-wasverzachter-morgenfris",
-      "wi590110/robijn-wasverzachter-pink-sensation",
-      "wi590111/robijn-wasverzachter-passiebloem-en-bergamot",
-      "wi590112/robijn-wasverzachter-puur-en-zacht",
-      "wi590113/robijn-wasverzachter-zwitsal",
-      "wi590114/robijn-wasverzachter-spa-sensation",
-      "wi590115/robijn-wasverzachter-paradise-secret",
-      "wi590116/robijn-wasverzachter-kokos",
-      "wi590117/robijn-wasverzachter-beautiful-mystery",
-      "wi590118/robijn-wasverzachter-bohemian-blossom",
-      "wi590119/robijn-wasverzachter-tropical",
-      "wi590171/robijn-wasverzachter-jasmijn-en-sandelhout"
-     ]
-    },
-    {
-     "product": "HG Ontstopper Ontstopper",
-     "size": null,
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi139070/hg-duo-ontstopper",
-      "wi225126/hg-vloeibare-ontstopper",
-      "wi503588/hg-eco-ontstopper",
-      "wi89386/hg-vloeibare-ontstopper"
-     ]
-    },
-    {
-     "product": "Ajax / Antikal / Dettol allesreiniger en schoonmaaksprays",
-     "size": null,
-     "deal": "2+1 gratis",
-     "price": null,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi163693/ajax-eucalyptus-allesreiniger",
-      "wi163696/ajax-lentebloem-allesreiniger",
-      "wi164904/ajax-rode-bloemen-allesreiniger",
-      "wi166348/ajax-allesreiniger-fris",
-      "wi208746/dettol-allesreiniger-katoenfris",
-      "wi208747/dettol-allesreiniger-sprankelende-citroen",
-      "wi220228/dettol-allesreiniger-spray-sprankelende-citroen",
-      "wi220229/dettol-allesreiniger-spray-badkamer",
-      "wi221002/dettol-allesreiniger-spray-linnen-frisheid",
-      "wi323336/ajax-limoen-allesreiniger",
-      "wi387431/dettol-allesreiniger-original",
-      "wi395545/ajax-shower-power-spray",
-      "wi430719/ah-antikalk-tabletten-3-in-1",
-      "wi453754/dettol-allesreiniger-spray-keuken",
-      "wi479600/ajax-plant-based-schoonmaakdoekjes",
-      "wi479877/ajax-blauwe-jasmijn-allesreiniger",
-      "wi556426/antikal-toiletgel",
-      "wi566592/ajax-eucalyptus-spray",
-      "wi575657/dettol-allesreiniger-katoen",
-      "wi587684/antikal-original-gel-kalkreiniger",
-      "wi587703/antikal-fresh-spray",
-      "wi587704/antikal-original-spray",
-      "wi587705/antikal-badkamerspray-douche-express",
-      "wi597347/ajax-fete-des-fleurs-allesreininger"
-     ]
-    },
-    {
-     "product": "Lenor",
-     "size": "per stuk",
+     "product": "AH Excellent instant vanille-chocolate dennen-",
+     "size": "Pak 454 gram",
      "deal": null,
      "price": 4.99,
      "normalPrice": null,
-     "note": "tot 64% korting",
-     "products": [
-      "wi553541/lenor-fresh-air-wasverzachter-ochtendfris",
-      "wi553542/lenor-fresh-air-wasverzachter-stralende-zon",
-      "wi553543/lenor-fresh-air-wasverzachter-fleurige-bloesem",
-      "wi570777/lenor-zeebries-wasmiddelcapsules",
-      "wi570778/lenor-katoen-wasmiddelcapsules",
-      "wi570779/lenor-pods-gouden-orchidee-wasmiddelcapsules",
-      "wi570792/lenor-vloeibaar-wasmiddel-zeebries",
-      "wi570793/lenor-vloeibaar-wasmiddel-gouden-orchidee",
-      "wi570794/lenor-vloeibaar-wasmiddel-cotton",
-      "wi570795/lenor-vloeibaar-wasmiddel-amethist",
-      "wi570796/lenor-fresh-air-wasverzachter-tropical-sunset",
-      "wi570797/lenor-fresh-air-wasverzachter-moonlight",
-      "wi570798/lenor-fresh-air-wasverzachter-noorderlicht",
-      "wi583327/lenor-unstoppables-geurbooster-fris",
-      "wi583328/lenor-geurbooster-zeebries",
-      "wi583329/lenor-geurbooster-gouden-orchidee",
-      "wi583330/lenor-light-geurbooster-zijdebloesem-en-pioen",
-      "wi583331/lenor-light-geurbooster-katoen-fris",
-      "wi585548/lenor-wasverzachter-katoen",
-      "wi585549/lenor-wasverzachter-zeebries",
-      "wi585550/lenor-wasverzacher-gouden-orchidee",
-      "wi587913/lenor-geurparels-robijn-jasmijn",
-      "wi587914/lenor-unstoppables-geurbooster-bloemenfris",
-      "wi590106/lenor-wasverzachter-jasmijn-bloem",
-      "wi590107/lenor-wasverzachter-robijn-jasmijn"
-     ]
+     "note": "9 pers."
     },
     {
-     "product": "Alle Ariel pods+ en liquid+",
-     "size": null,
-     "deal": "2+3 gratis",
-     "price": null,
-     "normalPrice": 33.18,
-     "note": "De actieprijzen variëren van 33.18-55.98",
-     "products": [
-      "wi211023/ariel-3-in-1-pods-color-wasmiddelcapsules",
-      "wi211025/ariel-3-in-1-pods-original-wasmiddelcapsules",
-      "wi548630/ariel-4-in-1-pods-unstoppables-wascapsules",
-      "wi553545/ariel-3-in-1-pods-original-wasmiddelcapsules",
-      "wi553674/ariel-3-in-1-pods-color-wasmiddelcapsules",
-      "wi566579/ariel-3-in-1-pods-original-wasmiddelcapsules",
-      "wi573519/ah-liquid-snack-pakket",
-      "wi583260/ariel-4in1-pods-active-wasmiddelcapsules",
-      "wi585544/ariel-pods-original-the-big-one-wascapsules",
-      "wi585552/ariel-4in1-pods-black-wasmiddelcapsules",
-      "wi585553/ariel-4in1-pods-ultra-wasmiddelcapsules",
-      "wi585554/ariel-4in1-pods-unstoppables-wasmiddelcapsule",
-      "wi585555/ariel-4in1-pods-active-wasmiddelcapsules",
-      "wi585556/ariel-4in1-pods-black-wasmiddelcapsules",
-      "wi585558/ariel-pods-color-the-big-one-wascapsules",
-      "wi585560/ariel-pods-color-the-big-one-wascapsules",
-      "wi590103/ariel-4in1-pods-ultra-wasmiddelcapsules"
-     ]
-    },
-    {
-     "product": "Alle Oral-B elektrisch poetsen",
-     "size": null,
-     "deal": "55% korting",
-     "price": null,
-     "normalPrice": 10.79,
-     "note": "De actieprijzen variëren van 10.79-85.49"
-    },
-    {
-     "product": "Alle Edet toiletpapier",
-     "size": "16 en 24 rollen",
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actiejprijzen variëren van 3.69-17.99",
-     "products": [
-      "wi232361/edet-ultra-soft-4-laags-toiletpapier",
-      "wi233499/edet-ultra-soft-toiletpapier-stro-voordeelpak",
-      "wi365784/edet-kamille-vochtig-toiletpapier",
-      "wi367293/edet-amandelmelk-vochtig-toiletpapier",
-      "wi560708/edet-limited-edition-vochtig-toiletpapier",
-      "wi595089/edet-smart-3-laags-toiletpapier",
-      "wi595090/edet-ultra-smart-4-laags-toiletpapier"
-     ]
-    },
-    {
-     "product": "Edet Simply Soft",
-     "size": "24 rollen",
-     "deal": "VOORDEELPAK",
-     "price": null,
-     "normalPrice": null,
-     "note": "75% sterker"
-    },
-    {
-     "product": "Edet Ultra Soft",
-     "size": null,
-     "deal": "PAK JE ROL",
-     "price": null,
-     "normalPrice": null,
-     "note": null,
-     "products": [
-      "wi232361/edet-ultra-soft-4-laags-toiletpapier",
-      "wi233499/edet-ultra-soft-toiletpapier-stro-voordeelpak"
-     ]
-    },
-    {
-     "product": "Alle Dove en Axe deodorant",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 3.69,
-     "note": "De actieprijzen variëren van 3.69-11.99",
-     "products": [
-      "wi115590/axe-dark-temptation-deodorant-bodyspray",
-      "wi127798/dove-invisible-dry-deodorant-spray",
-      "wi185074/dove-mencare-invisible-dry-deodorant-spray",
-      "wi207099/axe-apollo-deodorant-bodyspray",
-      "wi224830/dove-mencare-clean-comfort-deodorant-spray",
-      "wi224832/axe-africa-deodorant-bodyspray",
-      "wi224836/dove-mencare-extra-fresh-deodorant-spray",
-      "wi233298/axe-black-deodorant-antiperspirant",
-      "wi233300/axe-black-deodorant-bodyspray",
-      "wi237285/dove-soft-feel-deodorant-spray",
-      "wi381910/dove-mencare-cool-fresh-deodorant-spray",
-      "wi410530/dove-pear-en-aloe-vera-deodorant-spray",
-      "wi419539/dove-original-0-deodorant-spray",
-      "wi429663/dove-invisible-care-deodorant-spray",
-      "wi429895/dove-mencare-extra-fresh-0-deodorant-spray",
-      "wi451001/dove-matcha-en-sakura-deodorant-spray",
-      "wi451006/axe-ice-chill-deodorant-bodyspray",
-      "wi451010/dove-coco-en-jasmine-deodorant-spray",
-      "wi462814/axe-mojito-en-cedarwood-deodorant-bodyspray",
-      "wi515571/dove-passievrucht-citroengras-deodorant-spray",
-      "wi549611/axe-aqua-bergamot-deodorant-bodyspray",
-      "wi549612/axe-blue-lavender-deodorant-bodyspray",
-      "wi549617/axe-copper-santal-deodorant-bodyspray",
-      "wi553640/dove-invisible-dry-compressed-deodorant-spray",
-      "wi565723/dove-deodorant-roller-invisible-dry",
-      "wi570241/axe-black-vanilla-deodorant-bodyspray",
-      "wi571137/axe-purple-patchouli-deodorant-bodyspray",
-      "wi571138/dove-mencare-eucalyptus-mint-deodorant",
-      "wi589301/axe-cherry-fizz-deodorant-bodyspray",
-      "wi589312/axe-peach-infusion-deodorant-bodyspray",
-      "wi80823/dove-original-deodorant-spray"
-     ]
-    },
-    {
-     "product": "Alle Reus wasmiddelen um 23 wasbeurten en Fleuril",
-     "size": null,
-     "deal": "2+3 gratis",
-     "price": null,
-     "normalPrice": 7.98,
-     "note": "De actieprijzen variëren van 7.98-49.98",
-     "products": [
-      "wi161651/camargue-fleur-de-sel",
-      "wi189378/fleuril-renew-color-en-fiber-vloeibaar-wasmiddel",
-      "wi196983/fleuril-renew-black-en-fiber-vloeibaar-wasmiddel",
-      "wi223868/robijn-fleur-en-fijn-waspoeder-kleur",
-      "wi387283/fleuril-renew-bloesem-vloeibaar-wasmiddel",
-      "wi397703/la-fleur-laroze-saint-emilion-grand-cru",
-      "wi553676/fleuril-renew-color-caps",
-      "wi587958/fleuril-renew-active-fresh-wasmiddel",
-      "wi587959/fleuril-renew-black-bloom-wasmiddel",
-      "wi587960/fleuril-renew-white-en-light-wasmiddel"
-     ]
-    },
-    {
-     "product": "Alle Dreft handafwas",
-     "size": "350-520 ml",
+     "product": "AH Excellent tiramisu specioos",
+     "size": "Pak 300 gram",
      "deal": null,
-     "price": 9.99,
+     "price": 3.99,
      "normalPrice": null,
-     "note": "4 stuks"
-    },
-    {
-     "product": "Alle WC-Eend",
-     "size": null,
-     "deal": "1+1 gratis",
-     "price": null,
-     "normalPrice": 3.75,
-     "note": "De actieprijzen variëren van 3.75-5.99",
-     "products": [
-      "wi129269/wc-eend-wc-eend-action-gel-pine",
-      "wi184609/wc-eend-wc-eend-action-gel-ocean",
-      "wi236734/wc-eend-wc-eend-action-gel-citrus",
-      "wi3013/wc-eend-wc-eend-nr-1-ontkalker",
-      "wi409707/wc-eend-fresh-discs-lime-zest-navul",
-      "wi514599/wc-eend-fresh-discs-lime-zest-houder",
-      "wi570283/wc-eend-fresh-discs-coloring-bluing-navulling",
-      "wi570943/wc-eend-toiletreiniger-coastal-forest",
-      "wi587099/wc-eend-fresh-discs-mango-verse-houder",
-      "wi587100/wc-eend-fresh-discs-mango-verse-duo-navulling"
-     ]
-    },
-    {
-     "product": "Alle Sun vaatwascapsules en Finish",
-     "size": null,
-     "deal": "2+3 gratis",
-     "price": null,
-     "normalPrice": 8.58,
-     "note": "De actieprijzen variëren van 8.58-66.98",
-     "products": [
-      "wi111759/finish-verfrisser-citroen",
-      "wi111769/finish-protector",
-      "wi161661/finish-integrale-machinereiniger",
-      "wi164895/finish-glansspoelmiddel",
-      "wi164902/finish-integrale-machinereiniger-citroen",
-      "wi452311/finish-machinereiniger-tijdens-de-wasbeurt",
-      "wi496091/finish-quantum-vaatwastabletten",
-      "wi517261/finish-ultimate-vaatwastabletten",
-      "wi517278/finish-ultimate-vaatwastabletten",
-      "wi550908/finish-ultimate-plus-vaatwastabletten",
-      "wi556443/sun-brilliant-shine-all-in-1-vaatwascapsules",
-      "wi556444/sun-brilliant-shine-all-in-1-vaatwascapsules",
-      "wi556445/sun-brilliant-shine-all-in-1-vaatwascapsules",
-      "wi570822/finish-ultimate-plus-vaatwastabletten",
-      "wi570946/finish-quantum-vaatwastabletten",
-      "wi576028/sun-brilliant-shine-plus-vaatwascapsules",
-      "wi576029/sun-brilliant-shine-plus-vaatwascapsules",
-      "wi576030/sun-brilliant-shine-plus-vaatwascapsules",
-      "wi587688/finish-ultimate-plus-vaatwastabletten-citroen",
-      "wi600237/sun-bicarbonate-vaatwascapsules"
-     ]
-    },
-    {
-     "product": "AH Excellent feeststol",
-     "size": "750 gram",
-     "deal": null,
-     "price": 2.99,
-     "normalPrice": 4.99,
-     "note": null
-    },
-    {
-     "product": "Alle A-merk zoet broodbeleg en pindakaas",
-     "size": null,
-     "deal": "2+1 gratis",
-     "price": null,
-     "normalPrice": null,
-     "note": "M.u.v. honing. De actiejprijzen variëren van 2.58-15.98",
-     "products": [
-      "wi150888/calve-pindakaas-light",
-      "wi220739/calve-pindakaas-pot",
-      "wi220740/calve-pindakaas-met-stukjes-pinda",
-      "wi232946/calve-pindakaas-pot",
-      "wi32847/calve-pindakaas-stukjes-pinda",
-      "wi3579/calve-pindakaas-pot",
-      "wi379003/calve-pindakaas-met-stukjes-pinda",
-      "wi511079/calve-pindakaas-100-pinda-s-fijn",
-      "wi511080/calve-pindakaas-100-pinda-s-grof"
-     ]
-    },
-    {
-     "product": "Alle rode wijnen tot 0.75 liter",
-     "size": "0.75L",
-     "deal": "25% korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actieprijzen variëren van 1.49-29.24"
-    },
-    {
-     "product": "Blue Home gourmetset",
-     "size": null,
-     "deal": null,
-     "price": 49.99,
-     "normalPrice": null,
-     "note": "Inclusief apart regelbare ingebouwde afzuiging [traploze], Gietaluminium grillpl"
-    },
-    {
-     "product": "AH Excellent tafellakens",
-     "size": "140 x 240 cm",
-     "deal": null,
-     "price": 9.99,
-     "normalPrice": null,
-     "note": "De prijzen variëren van 9.99-14.99",
-     "products": [
-      "wi599181/ah-excellent-tafellaken-hulst-140x24cm",
-      "wi599457/ah-excellent-tafellaken-kerstboom-wit",
-      "wi599458/ah-excellent-tafellaken-sneeuwvlok-wit",
-      "wi599524/ah-excellent-tafellaken-zwart-ster",
-      "wi599525/ah-excellent-tafellaken-hulst",
-      "wi599526/ah-excellent-tafellaken-figuurtjes",
-      "wi599527/ah-excellent-tafellaken-notenkraker",
-      "wi599541/ah-excellent-tafellaken-rode-figuurtje",
-      "wi599542/ah-excellent-tafellaken-blad-groen"
-     ]
-    },
-    {
-     "product": "AH Excellent servies met gouden rand",
-     "size": null,
-     "deal": null,
-     "price": 2.99,
-     "normalPrice": null,
-     "note": "op op, De prijzen variëren van 2.99-7.99"
-    },
-    {
-     "product": "AH Excellent servies met bloemen",
-     "size": null,
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": null,
-     "note": "op op, De prijzen variëren van 1.49-3.99"
-    },
-    {
-     "product": "AH Kerstster in pot potnaat 0 12 cm",
-     "size": null,
-     "deal": null,
-     "price": 5.99,
-     "normalPrice": 6.99,
      "note": "per stuk"
     },
     {
-     "product": "Alle AH Feestrozen",
+     "product": "AH Excellent kiwi tiramisu-balletjes",
+     "size": "Pak 8 stuks",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent witte chocolate dennenappels",
+     "size": "Pak 4 stuks",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent chocolate dennen-appels",
+     "size": "Pak 8 stuks",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent mini-pavlova's",
+     "size": "Pak 100 gram",
+     "deal": null,
+     "price": 1.79,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent pistocake",
+     "size": "Pak 210 gram",
+     "deal": null,
+     "price": 2.69,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent mini-hoontje kerstmis",
+     "size": "Pak 12 stuks",
+     "deal": null,
+     "price": 3.29,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Alle AH Excellent verse roomkaas spatulzakes",
      "size": null,
+     "deal": null,
+     "price": 8,
+     "normalPrice": null,
+     "note": "3 stuks"
+    },
+    {
+     "product": "AH Excellent slagroom Bouillabaisse chocolate of karamel",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per stuk",
+     "products": [
+      "wi461459/ah-karamel-zeezout-kruidnoten",
+      "wi587905/ah-karamel-zeezout-melkchocolade-crunchy",
+      "wi599319/ah-karamel-melkchocolade"
+     ]
+    },
+    {
+     "product": "AH Excellent kerstransjes-mix",
+     "size": "200 gram",
+     "deal": null,
+     "price": 2.49,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent amandel-kranjes",
+     "size": "200 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent popcorn",
+     "size": "100 gram",
+     "deal": null,
+     "price": 0.99,
+     "normalPrice": null,
+     "note": "vanaf"
+    },
+    {
+     "product": "AH Excellent kerstcrème-koekjes",
+     "size": "175 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent kerst-boomboomkoekhangers",
+     "size": "200 gram",
+     "deal": null,
+     "price": 2.49,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Robuste chips",
+     "size": "150 gram",
+     "deal": null,
+     "price": 1.29,
+     "normalPrice": null,
+     "note": "vanaf"
+    },
+    {
+     "product": "AH Excellent witts chocolade pretzel",
+     "size": "110 gram",
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent gevulde kranjes",
+     "size": "200 gram",
+     "deal": "2 stuks",
+     "price": 6,
+     "normalPrice": 6.58,
+     "note": null
+    },
+    {
+     "product": "AH Excellent kaasfondue Hollands met truffel",
+     "size": null,
+     "deal": null,
+     "price": 6.99,
+     "normalPrice": null,
+     "note": "vanaf"
+    },
+    {
+     "product": "AH Excellent tuxa toast zalmsnijden of extra rijksgoud",
+     "size": "100-110 gram",
+     "deal": null,
+     "price": 1.79,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent renderenren melkchocolade",
+     "size": "150 gram",
+     "deal": null,
+     "price": 3.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent kerstkransjes",
+     "size": "150 gram",
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent mini-alfabroodjes",
+     "size": null,
+     "deal": "3 stuks",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Jean Dumont Pouilly-Fumé",
+     "size": "Fles 0.75 liter",
+     "deal": "€4 korting",
+     "price": 12.99,
+     "normalPrice": 16.99,
+     "note": null,
+     "products": [
+      "wi396477/jean-dumont-pouilly-fume"
+     ]
+    },
+    {
+     "product": "Cantele Primitivo",
+     "size": "Fles 0.75 liter",
+     "deal": "25% korting",
+     "price": 4.99,
+     "normalPrice": 6.65,
+     "note": null,
+     "products": [
+      "wi583738/cantele-primitivo"
+     ]
+    },
+    {
+     "product": "Stellenbosch Chardonnay",
+     "size": "Fles 0.75 liter",
+     "deal": "€2 korting",
+     "price": 5.99,
+     "normalPrice": 7.99,
+     "note": null,
+     "products": [
+      "wi192805/rustenberg-stellenbosch-chardonnay"
+     ]
+    },
+    {
+     "product": "Antonin Rodet Bourgogne Pinot Noir",
+     "size": "Fles 0.75 liter",
+     "deal": "€2 korting",
+     "price": 9.99,
+     "normalPrice": 11.99,
+     "note": null,
+     "products": [
+      "wi365808/antonin-rodet-bourgogne-pinot-noir"
+     ]
+    },
+    {
+     "product": "Sant'Orsola Prosecco Gold",
+     "size": "Fles 0.75 liter",
+     "deal": "€3 korting",
+     "price": 9.99,
+     "normalPrice": 12.99,
+     "note": null
+    },
+    {
+     "product": "The Grapery Vermentino bio",
+     "size": "Fles 0.75 liter",
+     "deal": "€1.50 korting",
+     "price": 5.99,
+     "normalPrice": 7.49,
+     "note": null
+    },
+    {
+     "product": "Ulisse Pecorino Terre d'Abruzzo",
+     "size": "Fles 0.75 liter",
+     "deal": "€2 korting",
+     "price": 7.99,
+     "normalPrice": 9.99,
+     "note": null
+    },
+    {
+     "product": "Castaño Monastrell organic",
+     "size": "Fles 0.75 liter",
      "deal": "€1 korting",
-     "price": null,
-     "normalPrice": null,
-     "note": "De actiejprijzen variëren van 7.00-8.50"
+     "price": 3.99,
+     "normalPrice": 4.99,
+     "note": null,
+     "products": [
+      "wi440705/castano-monastrell-organic"
+     ]
     },
     {
-     "product": "Blue Home broadrooster beige",
+     "product": "Monte Bota Fora Tejo rood",
+     "size": "Fles 0.75 liter",
+     "deal": "25% korting",
+     "price": 4.99,
+     "normalPrice": 6.65,
+     "note": null
+    },
+    {
+     "product": "Campo Viejo Rioja Reserva",
+     "size": "Fles 0.75 liter",
+     "deal": "€2.50 korting",
+     "price": 7.49,
+     "normalPrice": 9.99,
+     "note": null,
+     "products": [
+      "wi195925/campo-viejo-rioja-reserva"
+     ]
+    },
+    {
+     "product": "BK Ovenschalen",
      "size": null,
      "deal": null,
-     "price": 21.99,
+     "price": 12.99,
      "normalPrice": null,
-     "note": "+500 Air Miles"
+     "note": "Werkplaats in 2 kleuren, Diverse formaten voor kleine en grote gerechten, Bij Ov"
     },
     {
-     "product": "Blue Home waterkoker beige",
-     "size": "1.7 liter",
-     "deal": null,
-     "price": 21.99,
-     "normalPrice": null,
-     "note": "+500 Air Miles"
-    },
-    {
-     "product": "Blue Home handmixer beige",
-     "size": "5 standen",
-     "deal": null,
-     "price": 19.99,
-     "normalPrice": null,
-     "note": "+500 Air Miles"
-    },
-    {
-     "product": "Blue Home melkopschuimer met kan beige",
+     "product": "AH Excellent taart- en dippotteau omkeersbaar ribbed",
      "size": null,
      "deal": null,
-     "price": 39.99,
-     "normalPrice": null,
-     "note": "+500 Air Miles"
-    },
-    {
-     "product": "Blue Home koffiecupmachine beige",
-     "size": "650 ml waterreservoir",
-     "deal": null,
-     "price": 59.99,
-     "normalPrice": null,
-     "note": "+500 Air Miles"
-    },
-    {
-     "product": "Blue Home nutri blender beige",
-     "size": null,
-     "deal": null,
-     "price": 39.99,
-     "normalPrice": null,
-     "note": "+500 Air Miles"
-    },
-    {
-     "product": "Blue Home airfryer 6 liter beige",
-     "size": null,
-     "deal": null,
-     "price": 49.99,
-     "normalPrice": null,
-     "note": "+500 Air Miles"
-    },
-    {
-     "product": "AH Excellent winter wonder reuzenrad",
-     "size": null,
-     "deal": null,
-     "price": 19.99,
+     "price": 11.99,
      "normalPrice": null,
      "note": "op=op"
     },
     {
-     "product": "AH Excellent winterdorp ijstaart",
+     "product": "Alle AH Excellent dinerkaarsen",
+     "size": "Doos 2 stuks",
+     "deal": "2e halve prijs",
+     "price": null,
+     "normalPrice": null,
+     "note": "Diverse kleuren en vormen, Variëren van 3 73-4 48"
+    },
+    {
+     "product": "AH Excellent champagne coupe ribbed glas",
      "size": null,
      "deal": null,
-     "price": 9.99,
+     "price": 4.49,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent suikerspinmachine",
+     "size": "Inclusief 30 houten stokjes",
+     "deal": null,
+     "price": 18.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "AH Excellent gouden plateautje",
+     "size": null,
+     "deal": null,
+     "price": 3.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Alle Aviko",
+     "size": null,
+     "deal": null,
+     "price": 2,
+     "normalPrice": null,
+     "note": "halve prijs",
+     "products": [
+      "wi165152/aviko-supercrunch-oven-pommes-frites",
+      "wi165210/aviko-aardappel-gratins-met-emmentaler-en-room",
+      "wi165278/aviko-supercrunch-originals-kreukel-friet",
+      "wi169184/aviko-supercrunch-originals-franse-friet",
+      "wi169185/aviko-franse-frites",
+      "wi169186/aviko-oma-s-smulfriet",
+      "wi169187/aviko-pommes-frites",
+      "wi169193/aviko-pommes-frites",
+      "wi173814/aviko-pom-duchesse",
+      "wi173815/aviko-aardappelbolletjes",
+      "wi173817/aviko-aardappel-dobbelsteentjes",
+      "wi183520/aviko-aardappelschijfjes",
+      "wi183521/aviko-aardappelkroketjes",
+      "wi185117/aviko-aardappelschotel-zwitserse-stijl",
+      "wi185120/aviko-aardappelschotel-hollandse-stijl",
+      "wi185145/aviko-aardappelschotel-griekse-stijl",
+      "wi187357/aviko-aardappel-gratin-met-tijm-en-rozemarijn",
+      "wi190586/aviko-supercrunch-originals-hollandse-friet",
+      "wi191927/aviko-rosti-original",
+      "wi195089/aviko-rosti-rondjes-naturel",
+      "wi208268/aviko-opa-s-ovenfriet",
+      "wi208269/aviko-vlaamse-friet",
+      "wi233058/aviko-zoete-aardappel-friet",
+      "wi233059/aviko-zoete-aardappel-blokjes",
+      "wi397800/aviko-supercrunch-airfryer-pommes-frites",
+      "wi430431/aviko-mini-aardappel-kroketjes",
+      "wi430432/aviko-rosti-mini",
+      "wi474188/aviko-supercrunch-airfryer-dunne-friet",
+      "wi489054/aviko-aardappelpuree",
+      "wi489297/aviko-lachebekjes",
+      "wi593653/aviko-wavy-blends-paprika",
+      "wi593654/aviko-wavy-blends-garlic-en-herbs"
+     ]
+    },
+    {
+     "product": "Alle Santa Maria",
+     "size": null,
+     "deal": "35% korting",
+     "price": null,
+     "normalPrice": null,
+     "note": null,
+     "products": [
+      "wi401080/santa-maria-tortilla-wraps-organic-bio-8x-medium",
+      "wi417518/santa-maria-tortilla-wraps-original-6x-large",
+      "wi417519/santa-maria-kruidenmix-fajita",
+      "wi417520/santa-maria-kruidenmix-burrito",
+      "wi417521/santa-maria-taco-schelpen",
+      "wi417522/santa-maria-kruidenmix-enchilada",
+      "wi417523/santa-maria-tortilla-wraps-original-8x-medium",
+      "wi417524/santa-maria-dipmix-guacamole",
+      "wi417525/santa-maria-tortilla-wraps-original-8x-small",
+      "wi417551/santa-maria-kruidenmix-taco",
+      "wi425868/santa-maria-kruidenmix-chicken-taco",
+      "wi425971/santa-maria-dip-mix-american-ranch",
+      "wi425972/santa-maria-tortilla-wraps-met-volkorentarwe-8x-med",
+      "wi425973/santa-maria-kruidenmix-crispy-chicken",
+      "wi425974/santa-maria-tortilla-wraps-garlic-en-herbs-8x-medium",
+      "wi437570/santa-maria-tortilla-wraps-corn-en-wheat-8x-medium",
+      "wi437574/santa-maria-nacho-chips-original",
+      "wi437576/santa-maria-dip-salsa-medium",
+      "wi437578/santa-maria-taco-sauce-mild",
+      "wi437580/santa-maria-kruidenmix-chili-con-carne",
+      "wi437716/santa-maria-dip-tex-mex-style",
+      "wi449684/santa-maria-green-jalapeno-relish",
+      "wi449685/santa-maria-dip-nacho-cheese-style",
+      "wi449686/santa-maria-chunky-wrap-salsa-hot",
+      "wi449695/santa-maria-chunky-wrap-salsa-medium",
+      "wi450135/santa-maria-hot-pepper-sauce",
+      "wi496270/santa-maria-tortilla-wraps-met-volkorentarwe-6x-larg",
+      "wi506246/santa-maria-kruidenmix-taco-no-salt-or-sugar",
+      "wi506247/santa-maria-kruidenmix-fajita-no-salt-or-sugar",
+      "wi506365/santa-maria-mini-taco-tubs",
+      "wi519194/santa-maria-nacho-chips-original",
+      "wi574178/santa-maria-tortilla-oat-wraps-6x-medium",
+      "wi591878/santa-maria-cheesy-taco-kruidenmix",
+      "wi591881/santa-maria-chipotle-chili-mayo",
+      "wi591882/santa-maria-lime-en-jalapeno-mayo"
+     ]
+    },
+    {
+     "product": "Alle Croky",
+     "size": null,
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": 2.49,
+     "note": "per stuk",
+     "products": [
+      "wi128264/croky-bolognese",
+      "wi128265/croky-paprika",
+      "wi128266/croky-naturel",
+      "wi238764/croky-partymix",
+      "wi408076/croky-rings-bolognese",
+      "wi408077/croky-rings-paprika",
+      "wi526359/croky-bolognese-voordeel-pack",
+      "wi553924/croky-paprika",
+      "wi590909/croky-patatas-fritas-ketchup",
+      "wi590910/croky-patatas-fritas-speciaal",
+      "wi590911/croky-tubes-nacho-cheese",
+      "wi590912/croky-mexicano"
+     ]
+    },
+    {
+     "product": "Alle Lipton Ice Tea 1,5 liter en 4-packs 250 ml",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 4.99,
+     "normalPrice": 5.98,
+     "note": null,
+     "products": [
+      "wi369374/swirl-pedaalemmerzakken-ocean-5-liter",
+      "wi579711/bourgini-keukenmachine-kitchen-zwart-4-5-liter",
+      "wi602822/tomado-frituurpan-2-5-liter-zwart"
+     ]
+    },
+    {
+     "product": "Alle Appelsientje 100% oo DubbelDrank litierpakken",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 3.99,
+     "normalPrice": 4.98,
+     "note": null
+    },
+    {
+     "product": "Alle AH Glutenvrij",
+     "size": null,
+     "deal": null,
+     "price": 2,
+     "normalPrice": null,
+     "note": "halve prijs",
+     "products": [
+      "wi228417/ah-glutenvrij-crackers",
+      "wi407789/ah-glutenvrij-volkoren-havermout",
+      "wi407850/ah-glutenvrij-double-cookies",
+      "wi407854/ah-glutenvrij-speculaas",
+      "wi407958/ah-glutenvrij-fusilli",
+      "wi408452/ah-glutenvrij-spaghetti",
+      "wi416957/ah-glutenvrij-brood-licht-meerzaden-half",
+      "wi416967/ah-glutenvrij-brood-donker-meerzaden-half",
+      "wi443276/ah-glutenvrij-muesli",
+      "wi494097/ah-glutenvrij-cornflakes",
+      "wi494120/ah-glutenvrij-volkoren-havervlokken",
+      "wi494121/ah-glutenvrij-vezelrijke-macaroni",
+      "wi494122/ah-glutenvrij-ontbijtpap",
+      "wi494240/ah-glutenvrij-vezelrijk-knackebrod",
+      "wi494241/ah-glutenvrij-ontbijtkoekreep",
+      "wi494410/ah-glutenvrij-mueslireep-chocolade",
+      "wi497604/ah-glutenvrij-witte-bollen",
+      "wi563544/ah-glutenvrij-truffel-kruidnoten",
+      "wi581463/ah-glutenvrij-croissants",
+      "wi587593/ah-glutenvrij-haverkoekjes-bosbes",
+      "wi587594/ah-glutenvrij-haverkoekjes-hazelnoot",
+      "wi587595/ah-glutenvrij-koekjes-citroen",
+      "wi587596/ah-glutenvrij-koekjes-amandel",
+      "wi587616/ah-glutenvrij-crackers-kaas",
+      "wi587850/ah-glutenvrij-chocolade-brownies",
+      "wi587851/ah-glutenvrij-roze-koeken",
+      "wi587852/ah-glutenvrij-desembrood-pompoen-en-zonnebloempitten",
+      "wi587856/ah-glutenvrij-cacao-hazelnoot-taart",
+      "wi587878/ah-glutenvrij-biologisch-american-pancakes",
+      "wi587880/ah-glutenvrij-biologisch-stroopwafels",
+      "wi587881/ah-glutenvrij-granolareep-pinda-en-amandel-blauwe-bes",
+      "wi587883/ah-glutenvrij-biologisch-crackers-sesam-en-chiazaad",
+      "wi587888/ah-glutenvrij-wraps",
+      "wi587891/ah-glutenvrij-brownies",
+      "wi589582/ah-glutenvrij-wit-brood-half",
+      "wi589583/ah-glutenvrij-madeleine-brood-half",
+      "wi589584/ah-glutenvrij-rozijnen-bollen",
+      "wi594226/ah-glutenvrije-borrelplank-pakket",
+      "wi599332/ah-excellent-glutenvrije-speculaas-cake",
+      "wi600012/ah-glutenvrij-kruidnoten-karamel-zeezout-smaak"
+     ]
+    },
+    {
+     "product": "Alle dierensnacks",
+     "size": null,
+     "deal": null,
+     "price": 2,
+     "normalPrice": null,
+     "note": "halve prijs"
+    },
+    {
+     "product": "Rosewood honden- of kattenspeeltjes",
+     "size": null,
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": "vanaf"
+    },
+    {
+     "product": "Alle Lindeman's Bin 0.75 liter***",
+     "size": "0.75 liter",
+     "deal": null,
+     "price": 5.29,
+     "normalPrice": 6.65,
+     "note": null
+    },
+    {
+     "product": "Alle Lindeman's Bin 0.75 liter***",
+     "size": "6 flessen à 0.75 liter",
+     "deal": null,
+     "price": 29.99,
+     "normalPrice": 39.9,
+     "note": null
+    },
+    {
+     "product": "Alle Doritos, Cheetos en Lay's Bugles valuepacks",
+     "size": "2 stuks",
+     "deal": null,
+     "price": 4.49,
+     "normalPrice": 5.98,
+     "note": null
+    },
+    {
+     "product": "Alle La Chouffe of Duvel multipacks*",
+     "size": null,
+     "deal": "25% korting",
+     "price": null,
+     "normalPrice": 6.14,
+     "note": "M.u.v. gekoeild",
+     "products": [
+      "wi177810/la-chouffe-blond-4-pack",
+      "wi399464/la-chouffe-kist-geschenkverpakking",
+      "wi448479/la-chouffe-blond",
+      "wi451192/la-chouffe-blond-4-pack",
+      "wi548578/la-chouffe-0-4-4-pack",
+      "wi596109/la-chouffe-blond-pakket"
+     ]
+    },
+    {
+     "product": "Alle Grolsch, Amstel, Bavaria of Warsteiner multipacks of kratenpakken***",
+     "size": null,
+     "deal": "25% korting",
+     "price": null,
+     "normalPrice": null,
+     "note": "M.u.v. 0,1 en gekoeild"
+    },
+    {
+     "product": "AH Kerst-arrangementen",
+     "size": null,
+     "deal": "€2 korting",
+     "price": null,
+     "normalPrice": 12.99,
+     "note": "verlengde houdbaarheid van €14-19.74"
+    },
+    {
+     "product": "AH Kerstbal-arrangementen",
+     "size": "per stuk",
+     "deal": null,
+     "price": 6.5,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "AH Excellent winter wonder trein",
+     "product": "Roetje 2-gangendiner",
      "size": null,
-     "deal": null,
-     "price": 19.99,
-     "normalPrice": null,
-     "note": "op=op",
-     "products": [
-      "wi599191/ah-excellent-winter-wonder-trein-uitbreidingsset",
-      "wi599216/ah-excellent-winter-wonder-trein-basisset"
-     ]
+     "deal": "tot 31% korting",
+     "price": 29.5,
+     "normalPrice": 43,
+     "note": "per persoon"
     },
     {
-     "product": "SAMSUNG Stofzuiger Jet™ 85S Complete Teal Green - VS70H25WET",
+     "product": "SAMKO Kruimelolief",
      "size": null,
      "deal": null,
-     "price": 299,
-     "normalPrice": 539,
-     "note": "per set, €240 lager dan de adviesprijs"
+     "price": 52,
+     "normalPrice": 119,
+     "note": "per stuk"
     },
     {
      "product": "PHILIPS Espressomachine 1200 Series EP1200/00",
@@ -6488,79 +6457,63 @@
      "deal": null,
      "price": 219,
      "normalPrice": 329,
-     "note": "per stuk, €110 lager dan de adviesprijs, +2000 Air Miles 199.00"
-    },
-    {
-     "product": "TOMADO Koelkast Tafelmodel TL1470ZB zwart",
-     "size": null,
-     "deal": null,
-     "price": 145,
-     "normalPrice": 269,
-     "note": "per stuk, €124 lager dan de adviesprijs"
-    },
-    {
-     "product": "WMF 30-delige Atria bestekset",
-     "size": "Voor 6 personen",
-     "deal": null,
-     "price": 75,
-     "normalPrice": 149,
-     "note": "€74 lager, +1000 Air Miles"
-    },
-    {
-     "product": "vtwonen 16-delige porseleinen serviesset",
-     "size": "Voor 4 personen",
-     "deal": null,
-     "price": 49,
-     "normalPrice": 129,
-     "note": "€80 lager"
-    },
-    {
-     "product": "SCHOTT ZWIESEL 8-delige wijnglazensset Tulip",
-     "size": "4x + 4x",
-     "deal": null,
-     "price": 29,
-     "normalPrice": 49,
-     "note": "€20 lager, +500 Air Miles"
-    },
-    {
-     "product": "moa Wijnkoelkast",
-     "size": "Tot 28 flessen",
-     "deal": null,
-     "price": 299,
-     "normalPrice": 449,
-     "note": "€150 lager"
-    },
-    {
-     "product": "Diesel Sound of the Brave giftset",
-     "size": null,
-     "deal": null,
-     "price": 35.99,
-     "normalPrice": 46,
-     "note": "Inclusief eau de toilette spray 50 ml en Showergel 75 ml"
-    },
-    {
-     "product": "Zadig & Voltaire This is Her! giftset",
-     "size": "100 ml",
-     "deal": null,
-     "price": 49.99,
-     "normalPrice": null,
-     "note": "Inclusief eau de parfum spray 50 ml en bodylotion 50 ml"
-    },
-    {
-     "product": "Narciso Rodriguez For Her",
-     "size": null,
-     "deal": null,
-     "price": 39.99,
-     "normalPrice": 56,
      "note": "per stuk"
     },
     {
-     "product": "Parfum voor hem Bilv Viktor & Rolf Spicebomb Extreme",
-     "size": "50 ml",
+     "product": "SAMKO Watertank Power Clean Pro",
+     "size": null,
      "deal": null,
-     "price": 49.99,
-     "normalPrice": 60,
-     "note": "De actieprijzen variëren van 37.99-49.99"
+     "price": 156,
+     "normalPrice": 249,
+     "note": "per stuk"
+    },
+    {
+     "product": "PHILIPS Dubbele airfryer NA150/00",
+     "size": null,
+     "deal": null,
+     "price": 94,
+     "normalPrice": 149,
+     "note": "per stuk"
+    },
+    {
+     "product": "SAMKO Steelstofzuiger inclusief twee opzetsukken",
+     "size": null,
+     "deal": null,
+     "price": 156,
+     "normalPrice": 249,
+     "note": "per stuk"
+    },
+    {
+     "product": "cloudpillo",
+     "size": "80 x 200 cm",
+     "deal": null,
+     "price": 159,
+     "normalPrice": 245,
+     "note": "€86 lager dan de adviesprijs"
+    },
+    {
+     "product": "cloudpillo",
+     "size": "80 x 200 cm",
+     "deal": null,
+     "price": 437,
+     "normalPrice": 795,
+     "note": "€358 lager dan de adviesprijs"
+    },
+    {
+     "product": "cloudpillo Original hoofdkussen",
+     "size": null,
+     "deal": null,
+     "price": 39,
+     "normalPrice": 89,
+     "note": "€50 lager dan de adviesprijs"
+    },
+    {
+     "product": "cloudpillo Recharge hoofdkussen",
+     "size": null,
+     "deal": null,
+     "price": 43,
+     "normalPrice": 99,
+     "note": "€56 lager dan de adviesprijs"
     }
    ]
   },
@@ -7716,134 +7669,174 @@
    "name": "Nettorama",
    "ok": true,
    "source": "https://www.nettorama.nl/actiefolder",
-   "scraped": "2026-12-07",
-   "validFrom": "2026-12-07",
-   "validUntil": "2026-12-13",
+   "scraped": "2026-12-14",
+   "validFrom": "2026-12-14",
+   "validUntil": "2026-12-20",
    "validUntilGuessed": false,
-   "pages": 20,
+   "pages": 19,
    "offers": [
     {
-     "product": "Handsinaasappels",
-     "size": "net 2 kilo",
-     "deal": null,
-     "price": 1.89,
-     "normalPrice": null,
-     "note": "DISCOUNTPRIJS!"
-    },
-    {
-     "product": "Varkenhaas",
+     "product": "Gemengd gehakt",
      "size": "500 gram",
      "deal": null,
-     "price": 4.99,
+     "price": 2.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Blauwe- of rode bessen of frambozen",
-     "size": "per schaal",
+     "product": "Calve pindakaas",
+     "size": "350 ml",
+     "deal": null,
+     "price": 1.5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Zac & Stich",
+     "size": null,
+     "deal": null,
+     "price": 1.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Glaasje Wildeman stoofperen",
+     "size": "per kilo",
+     "deal": null,
+     "price": 0.89,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Pitaya witte drakon",
+     "size": null,
      "deal": null,
      "price": 1.99,
      "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
-    },
-    {
-     "product": "Conferencepeeren",
-     "size": "per kilo",
-     "deal": null,
-     "price": 1.25,
-     "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
+     "note": "per stuk"
     },
     {
      "product": "Mango",
-     "size": "2 stuks",
+     "size": null,
      "deal": null,
-     "price": 2.5,
-     "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
-    },
-    {
-     "product": "Masafi dadels",
-     "size": "doos 500 gram",
-     "deal": "per doos",
-     "price": 2.49,
-     "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
-    },
-    {
-     "product": "Aardappelen",
-     "size": "5 kilo/zogenaamd kriel of delicatesse, s",
-     "deal": "per schaal",
-     "price": 1.69,
-     "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
-    },
-    {
-     "product": "Zoete aardappel",
-     "size": "600 gram",
-     "deal": null,
-     "price": 0.89,
-     "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
-    },
-    {
-     "product": "Rode puntpaprika",
-     "size": "zak 2 stuks",
-     "deal": "per zak",
      "price": 1.25,
      "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
+     "note": "per stuk"
     },
     {
-     "product": "Verpackte spinazie of gekrulde spinazie",
-     "size": "zak 400 gram",
-     "deal": "per zak",
-     "price": 1.49,
-     "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
-    },
-    {
-     "product": "Cherrytomaatjes",
-     "size": "per schaal",
+     "product": "Bessen- of rode bessen of frambozenen",
+     "size": "schaal 125 gram",
      "deal": null,
-     "price": 0.8,
+     "price": 1.99,
      "normalPrice": null,
-     "note": "UITGEKEND VOOR 80 CENT!"
+     "note": null
     },
     {
-     "product": "Verkakte spinazie of gekrulde spinazie",
-     "size": "250/pack 500 gram",
-     "deal": "per stuk",
+     "product": "Blauwe bessen",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Frambozen",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Rijksompoliten uitslap",
+     "size": "175 gram",
+     "deal": null,
+     "price": 2.89,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Polentino tomaten",
+     "size": "300 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Icebergsla",
+     "size": null,
+     "deal": null,
      "price": 0.89,
      "normalPrice": null,
-     "note": "WIJ BLIJVEN GOEDKOOP"
+     "note": "per stuk"
     },
     {
-     "product": "Boerenbgroenten, broccoli- of bloemkoolroosjes, wortels, sperziebonen, pompoenblokjes of champignons",
-     "size": "300-400 gram",
-     "deal": "EXTRA LANG LAAGI",
-     "price": 1.69,
+     "product": "Kanil appels",
+     "size": "zak 1,5 kilo",
+     "deal": null,
+     "price": 2.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Citroenae",
+     "size": "net 750 gram",
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Wortelen",
+     "size": "2 zanken",
+     "deal": null,
+     "price": 1,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Persijnasappels",
+     "size": "net 2 kilo",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lychee",
+     "size": "500 gram",
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Broccoli",
+     "size": "500 gram",
+     "deal": null,
+     "price": 0.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Spinazie",
+     "size": "per stuk",
+     "deal": null,
+     "price": 1.19,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Geschikte groenten, waaronder spruitkool, snijbonen en pompoensoep",
+     "size": "zak 350/400 gram",
+     "deal": null,
+     "price": 1.79,
      "normalPrice": null,
      "note": "per zak"
     },
     {
-     "product": "Groentmix, broccoli- of bloemkoolroosjes, wortels, sperziebonen, pompoenblokjes of champignons",
-     "size": "300-400 gram",
-     "deal": "EXTRA LANG LAAGI",
-     "price": 1.29,
-     "normalPrice": null,
-     "note": "per zak"
-    },
-    {
-     "product": "Andijvie fijn 250 gram boerenbad grof 300 gram Friséesla 500 gram Rucola 100 gram aardappelen 800 gram",
-     "size": null,
-     "deal": "EXTRA LANG LAAGI",
-     "price": 2.5,
-     "normalPrice": null,
-     "note": "2 zakken"
-    },
-    {
-     "product": "Verspaket maaltijd alle varianten",
+     "product": "Verspakket maaltijd alle varianten",
      "size": null,
      "deal": null,
      "price": 3.99,
@@ -7851,63 +7844,175 @@
      "note": "per stuk"
     },
     {
-     "product": "Pink Lady, Jass of Granny Smith appels schaal 6 sticks",
+     "product": "Andijvie fijn zak 250 gram, boerenkool grof zak 300 gram, hutspot klein zak 300 gram of Quik's stamppot aardappelen zak ",
      "size": null,
-     "deal": null,
-     "price": 2.49,
+     "deal": "2 zakken",
+     "price": 2.5,
      "normalPrice": null,
-     "note": "per schaal"
+     "note": null
     },
     {
-     "product": "Pitloos witte of rode druiven",
-     "size": "schaal 500 gram",
+     "product": "Groentemix, broccoli of bloemkoolhoofjes",
+     "size": "zak 150/400 gram",
      "deal": null,
-     "price": 4.5,
-     "normalPrice": null,
-     "note": "2 schalen"
-    },
-    {
-     "product": "Rode uien",
-     "size": null,
-     "deal": null,
-     "price": 0.99,
-     "normalPrice": null,
-     "note": "kilonet"
-    },
-    {
-     "product": "Saugroenten paprika, komkommer of tomaten",
-     "size": "schaal 200-275 gram",
-     "deal": null,
-     "price": 5,
-     "normalPrice": null,
-     "note": "3 schalen"
-    },
-    {
-     "product": "Bosspeen",
-     "size": null,
-     "deal": null,
-     "price": 0.99,
+     "price": 1.79,
      "normalPrice": null,
      "note": "per zak"
     },
     {
-     "product": "Beenham culinair natural of honing mosterd style of boerenbeenham culinair natural of gerookt",
-     "size": "500 gram",
+     "product": "Beerstakgroenten alle varianten (% Chinese stij)",
+     "size": "zak 400 gram",
+     "deal": null,
+     "price": 1.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Beerstakgroenten alle varianten (% Thaise stij)",
+     "size": "zak 400 gram",
+     "deal": null,
+     "price": 1.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Beerstakgroenten alle varianten (% Kerrie-champignon)",
+     "size": "zak 400 gram",
+     "deal": null,
+     "price": 1.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "KIES & MIX VLEES",
+     "size": "3 BAKJES",
+     "deal": null,
+     "price": 6,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gran Vita Mozzarella kaas blok",
+     "size": "100 GRAM",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gourmet plakjes",
+     "size": "100 GRAM",
+     "deal": null,
+     "price": 2.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Zalmfilet uitsnedenei",
+     "size": "250/400 GRAM",
+     "deal": null,
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Vleessoort filé",
+     "size": "2 STUKS",
      "deal": null,
      "price": 4.99,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Kipfilethaagjes naturel of brinjaal of kipfiletskjes",
-     "size": "250 gram",
+     "product": "Hamlapjes",
+     "size": "400 GRAM",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Ribeyes gerookt of kaasbereid",
+     "size": "300 GRAM",
+     "deal": null,
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gehakt bloemd bereid",
+     "size": "PER STUK",
+     "deal": null,
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gelderse kipfiletjes",
+     "size": "600 GRAM",
      "deal": null,
      "price": 3.99,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Ambachtelijke Hageworst/wourst",
+     "product": "Flychlawee met paprika of Groene kruidensl",
+     "size": "500 GRAM",
+     "deal": null,
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gerookt zalmfilet",
+     "size": "700/1000 GRAM",
+     "deal": null,
+     "price": 16.9,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gerookte gamba's",
+     "size": "PER STUK",
+     "deal": null,
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Halibut gesneden",
+     "size": "PER PAK",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Rood gerookt",
+     "size": "2 PAKKEN",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Heel brood",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Oreo koekjes",
+     "size": "4 stuks",
+     "deal": null,
+     "price": 2.5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Oreo koekjes",
      "size": "per stuk",
      "deal": null,
      "price": 1.99,
@@ -7915,1036 +8020,1092 @@
      "note": null
     },
     {
-     "product": "Gebraden roeibiet, rundervlees of jambon serrano",
-     "size": "100 gram",
-     "deal": null,
-     "price": 2.69,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Roompeat, hamburlet, krabbles, vlees- of groentekluos",
-     "size": "400 gram",
-     "deal": null,
-     "price": 2.29,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Runderlappen of runderpastei",
-     "size": "400 gram",
-     "deal": null,
-     "price": 5.29,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Schaphoeve beerderskaas olijf-tomaat of oud",
-     "size": "250 gram",
-     "deal": null,
-     "price": 2.29,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Beenham, kattengedel, bourgeondische omhelst of gemengd",
-     "size": "100 gram",
-     "deal": null,
-     "price": 1.75,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "KIES & MIX",
-     "size": "4 STUKS",
-     "deal": null,
-     "price": 0.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "HEEL BROOD",
-     "size": null,
-     "deal": null,
-     "price": 1.69,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "ZAK 8 STUKS Bollen",
-     "size": "8 STUKS",
-     "deal": null,
-     "price": 1.69,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "ZAK 4 STUKS Reuze muesli- of rozijnen- krentenbollen",
-     "size": "4 STUKS",
-     "deal": null,
-     "price": 1.69,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Bruin meergrain",
-     "size": null,
-     "deal": "HEEL BROOD",
-     "price": 1.79,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Volkoren",
-     "size": null,
-     "deal": "HEEL BROOD",
-     "price": 1.79,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Rozemarijn",
-     "size": null,
-     "deal": "HEEL BROOD",
-     "price": 1.79,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Halve appelstaart met uitgroom",
-     "size": "PER STUK",
+     "product": "Muffinbrood",
+     "size": "per stuk",
      "deal": null,
      "price": 3.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Halve- of volkoren krentenbollen",
-     "size": "3 STUKS",
-     "deal": "ONGEKEND VOOR 80 CENT!",
-     "price": 0.8,
+     "product": "Peppernoten",
+     "size": "4 stuks",
+     "deal": null,
+     "price": 1.99,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Almhof yoghurt, vla, kwark of roeeryoghurt",
-     "size": "500 gram",
-     "deal": "2 BEKERS",
-     "price": 2.5,
-     "normalPrice": null,
-     "note": "DISCOUNTPRIJS!"
-    },
-    {
-     "product": "Danio romige kwark alle varianten",
-     "size": "450 gram",
-     "deal": "2 BEKERS",
-     "price": 2.5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Danette Danette pistache of caramel",
-     "size": "pak 4 bakjes",
-     "deal": "PER PAK",
-     "price": 0.99,
-     "normalPrice": null,
-     "note": "OP=OP!"
-    },
-    {
-     "product": "Unilklaas milde geraskte kaas",
-     "size": "175-200 gram",
-     "deal": "OP=OP!",
-     "price": 1.69,
-     "normalPrice": null,
-     "note": "XL ZAK"
-    },
-    {
-     "product": "Tante Fanny taarL-S, quichesofder of roombotér",
-     "size": "pak 300/400 gram",
-     "deal": "PER PAK",
-     "price": 1.49,
-     "normalPrice": null,
-     "note": "OP=OP!"
-    },
-    {
-     "product": "Jonge kaas",
-     "size": null,
-     "deal": "DISCOUNTPRIJS! 1000 GRAM",
-     "price": 6,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Tiramisu bak",
-     "size": "500 gram",
-     "deal": "PER BAK",
-     "price": 2.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Ambachtelijke chocolademousse melk of wit",
-     "size": "bak 250 gram",
-     "deal": "PER BAK",
-     "price": 2.49,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Zuivelhoeve Boer'n yoghurt alle varianten",
-     "size": null,
-     "deal": "PER BEKER",
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "ONGEVKEND VOOR 80 CENT!"
-    },
-    {
-     "product": "gwoon® Diepvriesfruit alle varianten",
-     "size": "pak 25/250 gram",
-     "deal": "3 PAKKEN",
-     "price": 5,
-     "normalPrice": null,
-     "note": "DISCOUNTPRIJS!"
-    },
-    {
-     "product": "Topking vlamtosti",
+     "product": "Madeleine-achtige gebakjes",
      "size": "pak 2 stuks",
      "deal": null,
-     "price": 1.29,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Iglo ping & baar zeekaak sensatie alle varianten, OP=OP!",
-     "size": null,
-     "deal": "PER STUK",
      "price": 3.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Wagner pizza fina alle varianten",
+     "product": "Sinaasappel",
      "size": null,
-     "deal": "3 PAKKEN",
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Sigarenbroodje gestoofd rundvlees dobbelstendje pak 2x125 gram",
-     "size": null,
-     "deal": "PER PAK",
-     "price": 2.49,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Padifood bami of nasi goreng met groenten satésaus",
-     "size": null,
-     "deal": "PER SCHAAL",
-     "price": 3.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "HekHal OP-OP!",
-     "size": "100 GRAM",
-     "deal": null,
-     "price": 1.69,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Roze garnalen",
-     "size": null,
-     "deal": "PER PAK",
-     "price": 2.5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Zalmfilet met huid AH",
-     "size": "250 gram",
-     "deal": "PAK 2 STUKS",
-     "price": 4.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Noorse gerookt zalm",
-     "size": "pak 30 gram",
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": null,
-     "note": "per pak"
-    },
-    {
-     "product": "Jäger kaas",
-     "size": null,
-     "deal": "DISCOUNTPRIJS",
-     "price": 6,
-     "normalPrice": null,
-     "note": "per stuk"
-    },
-    {
-     "product": "Tocaccia",
-     "size": null,
-     "deal": "2 STUKS",
-     "price": 2.5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Gemengte vissalade",
-     "size": "pak 300 gram",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "per pak"
-    },
-    {
-     "product": "Kwekkeboom oven en airfryer kip bitterballenof Old Amsterdam croquetten",
-     "size": "pak 300 gram",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "per pak, OP-OP!"
-    },
-    {
-     "product": "Kaasplateau of Beet",
-     "size": "schaal ca. 300 gram",
-     "deal": null,
-     "price": 6,
-     "normalPrice": null,
-     "note": "per schaal"
-    },
-    {
-     "product": "Mediterranea Tomate pizza of knoflook cibatta",
-     "size": null,
-     "deal": "2 STUKS",
-     "price": 2.5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Kies & Mix Tapas diverse soorten combineer u vrijelijk",
-     "size": "5 stuks",
-     "deal": null,
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Duyvis tiger-, nootje- en borrelnootjes",
-     "size": "alle varianten, zak 275 gram",
-     "deal": null,
-     "price": 1.89,
-     "normalPrice": null,
-     "note": "per zak"
-    },
-    {
-     "product": "Old Amsterdam creme brie",
-     "size": "pak 150 gram",
-     "deal": "2 PAKJES",
-     "price": 2.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Gerookte eend gesneden",
-     "size": "pak",
-     "deal": "OP-OP!",
-     "price": 4.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Brouwerij van de Morcosaar Amstel 1870",
-     "size": "fles 750 ml",
-     "deal": "2 X FLESSEN",
-     "price": 6.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Spa",
-     "size": null,
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per fles"
-    },
-    {
-     "product": "Carbonell groene olijven zonder pit",
-     "size": "680 gram",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per zak"
-    },
-    {
-     "product": "Heinz tomato puree",
-     "size": "140 gram",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per blik"
-    },
-    {
-     "product": "gwoon Bloemkoolstukken",
-     "size": "1 kg",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per blik"
-    },
-    {
-     "product": "Bolletje Zoute Pepsels",
-     "size": null,
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per zak"
-    },
-    {
-     "product": "Bolletje Pepsels",
-     "size": null,
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per zak"
-    },
-    {
-     "product": "Van Gilse fris kistakhuizen",
-     "size": "6 x 10 gram",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per pak"
-    },
-    {
-     "product": "gwoon weetabix",
-     "size": "2 rollen",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "gwoon Zoetwatervissen",
-     "size": null,
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "per stuk"
-    },
-    {
-     "product": "Chio pom-bär of Heartbreakers classic",
-     "size": "60/80 gram",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": "OP=OP"
-    },
-    {
-     "product": "Smint duo boorsuiker per pak",
-     "size": "1 stuk, 50ml",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "gwoon Kattensnoep",
-     "size": "2 stuks of 100g",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Page wc-rol toiletpapier",
-     "size": "4 rollen",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Jaarbeursens per bakker",
-     "size": null,
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Wilhelmina peppermunt per zak",
-     "size": "250 gram",
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Primoro pasta",
-     "size": null,
-     "deal": null,
-     "price": 0.8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Pickwick 1-aam thee spices, herbals, green of rooibos",
-     "size": "15/20 zakjes",
-     "deal": null,
-     "price": 1.22,
-     "normalPrice": null,
-     "note": "2 PAKJES DISCOUNTPRIJS!"
-    },
-    {
-     "product": "Coca-Cola",
-     "size": "4 x 1.5 liter",
-     "deal": null,
-     "price": 7.99,
-     "normalPrice": null,
-     "note": "PER 4-PACK, alle varianten"
-    },
-    {
-     "product": "Dr. Oetker mix voor kwark- of muesli/aardbeien",
-     "size": "pak 370-420 gram",
-     "deal": null,
-     "price": 2.49,
-     "normalPrice": null,
-     "note": "PER PAK"
-    },
-    {
-     "product": "Oatly haverdrink",
-     "size": "alle varianten, litrpak",
-     "deal": null,
-     "price": 1.49,
-     "normalPrice": null,
-     "note": "PER PAK"
-    },
-    {
-     "product": "Kellogg's ontbijtgranen",
-     "size": "alle varianten, pak 330-410 gram",
-     "deal": null,
-     "price": 2.69,
-     "normalPrice": null,
-     "note": "PER PAK"
-    },
-    {
-     "product": "First Choice Cola",
-     "size": "4 x 1.5 liter",
-     "deal": null,
-     "price": 4.99,
-     "normalPrice": null,
-     "note": "PER 4-PACK, alle varianten"
-    },
-    {
-     "product": "Lassie TOVER",
-     "size": "3 pakken",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "DISCOUNTPRIJS"
-    },
-    {
-     "product": "Lassie ZILVER VLIES",
-     "size": "3 pakken",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "DISCOUNTPRIJS"
-    },
-    {
-     "product": "Heineken",
-     "size": null,
-     "deal": "25% EXTRA KORTING",
-     "price": 14.22,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Grolsch",
-     "size": null,
-     "deal": "25% EXTRA KORTING",
-     "price": 13.22,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Amstel",
-     "size": null,
-     "deal": "25% EXTRA KORTING",
-     "price": 13.47,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Warsteiner",
-     "size": null,
-     "deal": "25% EXTRA KORTING",
-     "price": 14.92,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Hertog",
-     "size": null,
-     "deal": "25% EXTRA KORTING",
-     "price": 12.25,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Mouisline AARDAPPELPUREE NATUURLIJK",
-     "size": null,
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "PER PAK"
-    },
-    {
-     "product": "Bertolli OLIE",
-     "size": null,
-     "deal": null,
-     "price": 4.99,
-     "normalPrice": null,
-     "note": "PER FLES"
-    },
-    {
-     "product": "Knorr Jacht Saus",
-     "size": null,
-     "deal": "2 zakjes",
+     "deal": "DISCOUNTPRIJS LITERFLES",
      "price": 0.99,
      "normalPrice": null,
-     "note": "DISCOUNTPRIJS!"
+     "note": null
     },
     {
-     "product": "Specialaal Bier",
-     "size": "2 x 1 flessen",
+     "product": "Meltutter brood",
+     "size": "2 zakken",
      "deal": null,
-     "price": 8.99,
+     "price": 2.5,
      "normalPrice": null,
-     "note": "EXTRA LANG LAAG!"
+     "note": null
     },
     {
-     "product": "Spa Touch",
-     "size": "per fles",
+     "product": "Kies & Mix",
+     "size": null,
      "deal": null,
      "price": 0.99,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Hertog Jan Grand Blonde of tripel of Tripel Karmeliet",
-     "size": "per pak",
+     "product": "Lurpak boter",
+     "size": "250g",
      "deal": null,
-     "price": 5.99,
+     "price": 1.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Straffe Hendrik",
-     "size": "per fles",
-     "deal": null,
-     "price": 7.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Bier assortiment",
-     "size": "xl fles",
-     "deal": null,
-     "price": 12.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Pepsi, 7UP of Rivella",
-     "size": "1.5 liter",
-     "deal": "3 flessen",
-     "price": 3.99,
-     "normalPrice": null,
-     "note": "DISCOUNTPRIJS"
-    },
-    {
-     "product": "Mars, Snickers of Twix",
-     "size": "pak 3 stuks",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Red Band of Venco XL",
-     "size": "zakje 235-280 gram",
-     "deal": null,
-     "price": 2.49,
-     "normalPrice": null,
-     "note": "XS ZAK"
-    },
-    {
-     "product": "BiFi original",
-     "size": null,
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "PER PAK"
-    },
-    {
-     "product": "gwoon® kies & mix!",
-     "size": "3 zakken",
-     "deal": null,
-     "price": 5,
-     "normalPrice": null,
-     "note": "150-250 gram"
-    },
-    {
-     "product": "gwoon® cashewnoten gezouten of naturel",
-     "size": "175 gram",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "PER BAK"
-    },
-    {
-     "product": "gwoon® biologisch hazelnoten noten mix",
-     "size": "200 gram",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": "PER ZAK"
-    },
-    {
-     "product": "Pampers alle varianten",
-     "size": "2 pakken",
-     "deal": null,
-     "price": 12.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Sun pre-sport vaatwastabletten lemon",
-     "size": "XXL 64",
-     "deal": null,
-     "price": 9.99,
-     "normalPrice": null,
-     "note": "OH-OP"
-    },
-    {
-     "product": "Brea chardonnay wijnbrand blanc fles",
-     "size": "750 ml",
-     "deal": "2 FLESSEN",
-     "price": 6.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Brea pinot gris blanc",
-     "size": "750 ml",
-     "deal": "2 FLESSEN",
-     "price": 6.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Brea primitivo",
-     "size": "750 ml",
-     "deal": "2 FLESSEN",
-     "price": 6.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Lala + Lügli appenzeller mzk",
-     "size": "750 ml",
-     "deal": "2 FLESSEN",
-     "price": 5.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Lala + Lügli sauvignon blanc",
-     "size": "750 ml",
-     "deal": "2 FLESSEN",
-     "price": 5.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Lala + Lügli chablis mzk",
-     "size": "750 ml",
-     "deal": "PER FLES",
-     "price": 3.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Remila BAKKEN BRADEN",
-     "size": null,
-     "deal": "5 FLESSEN",
-     "price": 1.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Page toiletpapier compleet schoon",
-     "size": "2 x 16 rollen",
-     "deal": null,
-     "price": 8.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Bergé d'Oro appenzeller colombard",
-     "size": null,
-     "deal": "PER FLES",
-     "price": 4.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Castillo de Fuendejalon Colares tinto",
-     "size": null,
-     "deal": "PER FLES",
-     "price": 4.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Vini Chianti",
-     "size": "750 ml",
-     "deal": "2 FLESSEN",
-     "price": 7.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Dreft 3 in 1 power spray",
-     "size": "fles 500 ml",
-     "deal": "2 stuks",
-     "price": 7.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Andrélon shampoo of conditioner",
-     "size": null,
-     "deal": "2 stuks",
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Sanicur bad & douschgel",
-     "size": "original of sensitive, herkjes",
-     "deal": "2 stuks",
-     "price": 4,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Diversos deo",
-     "size": "blk 150 ml",
-     "deal": "2 stuks",
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Dobro afwasmiddel citroen",
-     "size": "fles 500 ml",
-     "deal": "2 stuks",
-     "price": 2.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Sun vaatwas tabletten all in 1",
-     "size": "normaal of lemon, pak 10 stuks",
-     "deal": "2 pakken",
-     "price": 5.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Lenor pods",
-     "size": "alle varianten",
-     "deal": "2 pakken",
-     "price": 9,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Dove deo of deodorant",
-     "size": "alle varianten, 50-450 ml",
-     "deal": "2 stuks",
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Always",
-     "size": "alle varianten",
-     "deal": null,
-     "price": 7,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Finish powerpasti",
-     "size": "utilizzare 1x scandetti, fit 70 stuks",
-     "deal": null,
-     "price": 9.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Robijn wasverzachter",
-     "size": "alle varianten, 750 ml",
-     "deal": "3 STUKS",
-     "price": 6,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Dreft platinum vaatjes",
-     "size": "tabletten uit 110 gram",
-     "deal": "MEGA PAK",
-     "price": 10.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Lenor geurkoster",
-     "size": "pak 115 gram of wasverzachter flacon 882",
-     "deal": "2 STUKS",
-     "price": 8,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Axe deo de douchegel",
-     "size": "alle varianten, 150/250 ml",
-     "deal": "2 STUKS",
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Stahlotox",
-     "size": "alle varianten, gel/tube of fles 75/200 ",
-     "deal": null,
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Gamier loving blends conditioner, shampoo of kaarmaker",
-     "size": "alle varianten",
-     "deal": "2 STUKS",
-     "price": 5,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Elvive shampoo of conditioner",
-     "size": "alle varianten, 250-300 ml",
-     "deal": "2 STUKS",
-     "price": 7,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Oral-B",
-     "size": "alle varianten, tube 75 ml",
-     "deal": "3 STUKS",
-     "price": 6,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Libresse",
-     "size": "alle varianten",
-     "deal": "2 STUKS",
-     "price": 4,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "A-merken (various)",
-     "size": null,
-     "deal": "10% extra korting bij 2 stuks",
-     "price": null,
-     "normalPrice": null,
-     "note": "bóvenop onze lage prijzen, lage prijs garantie, op ruim 2.500 A-merken bij Netto"
-    },
-    {
-     "product": "Hertensbiefstuk OP-OP",
-     "size": "100 gram",
-     "deal": null,
-     "price": 2.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Geslachte eend-halve 1/2 stuk",
-     "size": "100 gram",
-     "deal": null,
-     "price": 1.99,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Eendenlever OP-OP",
-     "size": "100 gram",
-     "deal": null,
-     "price": 2.49,
-     "normalPrice": null,
-     "note": null
-    },
-    {
-     "product": "Gerookte eend gesneden pak 95 gram OP-OP",
-     "size": "per pak",
+     "product": "Lurpak boter",
+     "size": "per stuk",
      "deal": null,
      "price": 4.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Wildzwijnspicereuxi OP-OP",
-     "size": "100 gram",
+     "product": "Rode bessen",
+     "size": "per pak",
      "deal": null,
      "price": 2.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "JUMBO",
+     "product": "Doughnuts aardbeien",
+     "size": "2 blukken",
+     "deal": null,
+     "price": 2.5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Runderdeels uit leesfabriek",
+     "size": "300 gram",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Kaaskroketjes of uitsmijters",
+     "size": "10 stuks",
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": null,
+     "note": "per bak"
+    },
+    {
+     "product": "Sandwich brood naturel",
+     "size": "250 gram",
+     "deal": null,
+     "price": 1.89,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Vleesalade mix",
+     "size": "500 gram",
+     "deal": null,
+     "price": 3.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Pasta salade",
      "size": null,
-     "deal": "BIJ 2 STUKS 10% EXTRA KORTING",
-     "price": 83.3,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Forel",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Runderham antipasti",
+     "size": null,
+     "deal": null,
+     "price": 2.49,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Brood met noten en zaden",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per pak"
+    },
+    {
+     "product": "Brood gesneden",
+     "size": null,
+     "deal": null,
+     "price": 0.99,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Kerststol",
+     "size": null,
+     "deal": null,
+     "price": 0.99,
+     "normalPrice": null,
+     "note": "per kruip"
+    },
+    {
+     "product": "Slagroom of nssouslaai",
+     "size": "250 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Vergeer Gouda",
+     "size": "XL PAK",
+     "deal": null,
+     "price": 3.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Old Amsterdam",
+     "size": null,
+     "deal": null,
+     "price": 4.22,
+     "normalPrice": null,
+     "note": "per stuk"
+    },
+    {
+     "product": "Parlano",
+     "size": "2 STUKS",
+     "deal": null,
+     "price": 2.5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Mekunie Stag Room",
+     "size": null,
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": null,
+     "note": "per beker"
+    },
+    {
+     "product": "Melkunie kaas snackpot",
+     "size": null,
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": "per beker"
+    },
+    {
+     "product": "Halim",
+     "size": null,
+     "deal": "DISCOUNTPRIJS!",
+     "price": 0.99,
+     "normalPrice": null,
+     "note": "per bak"
+    },
+    {
+     "product": "Aviko Aardappelkroketten",
+     "size": "2 ZAKKEN",
+     "deal": null,
+     "price": 3.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Strid Duck Nacho Cheese Bites",
+     "size": "2 PAKKEN",
+     "deal": null,
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Zuivelhoeve Boer'n via",
+     "size": null,
+     "deal": null,
+     "price": 1,
+     "normalPrice": null,
+     "note": "per beker"
+    },
+    {
+     "product": "Desem",
+     "size": "3 STUKS",
+     "deal": null,
+     "price": 1.5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Desem Chocolade",
+     "size": null,
+     "deal": null,
+     "price": 2.49,
+     "normalPrice": null,
+     "note": "per bak"
+    },
+    {
+     "product": "Philadelphia",
+     "size": null,
+     "deal": null,
+     "price": 1.79,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Kaasplankjes of hard kaasplankjes",
+     "size": "schaal 400 gram",
+     "deal": null,
+     "price": 6,
+     "normalPrice": null,
+     "note": "per schaal"
+    },
+    {
+     "product": "Johma salads",
+     "size": null,
+     "deal": null,
+     "price": 3.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Heks'n Kaas",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Zandvlei gesneden",
+     "size": "250 gram",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Buitelandse kaas",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 3.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Johma Kips-sate",
+     "size": null,
+     "deal": null,
+     "price": 1.49,
+     "normalPrice": null,
+     "note": "discountprijs per bak"
+    },
+    {
+     "product": "Kies mix & variety",
+     "size": null,
+     "deal": "3 stuks",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Van Onna Tomatensoep",
+     "size": null,
+     "deal": null,
+     "price": 0.99,
+     "normalPrice": null,
+     "note": "per pot"
+    },
+    {
+     "product": "Appelbeignets",
+     "size": null,
+     "deal": null,
+     "price": 2.5,
+     "normalPrice": null,
+     "note": "4 stuks"
+    },
+    {
+     "product": "Brut Dargent",
+     "size": null,
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": "per fles"
+    },
+    {
+     "product": "Scharreleleieren S/M",
+     "size": "20 stuks",
+     "deal": null,
+     "price": 3.22,
+     "normalPrice": null,
+     "note": "DISCOUNTPRIJS"
+    },
+    {
+     "product": "Stazieondebonbons",
+     "size": null,
+     "deal": "PER STUK",
+     "price": 6.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Espressomachine",
+     "size": null,
+     "deal": "KILOZAK",
+     "price": 13.95,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Princes Gourmetbrood",
+     "size": null,
+     "deal": "PER BLUK",
+     "price": 1.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Jan zonder uitsmijter pizza's",
+     "size": null,
+     "deal": "PER PAK",
+     "price": 1.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Noorsche gerookte zalm",
+     "size": null,
+     "deal": "DISCOUNTPRIJS",
+     "price": 0.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Noorsche gerookte zalm",
+     "size": null,
+     "deal": "PER PAK",
+     "price": 3.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gerookte Atlantische Zalmmidlet",
+     "size": null,
+     "deal": "PER PAK",
+     "price": 3.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Ambachtelijke chocoladebonbons",
+     "size": null,
+     "deal": "PER BAK",
+     "price": 2.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Diemerking witte wijn",
+     "size": null,
+     "deal": "PER FLES",
+     "price": 4.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Brandy",
+     "size": null,
+     "deal": "PER FLES",
+     "price": 8.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Jumbo",
+     "size": null,
+     "deal": "2 stuks 10% extra korting",
+     "price": 107.82,
      "normalPrice": null,
      "note": null
     },
     {
      "product": "Nettorama",
      "size": null,
-     "deal": "BIJ 2 STUKS 10% EXTRA KORTING",
-     "price": 58.56,
+     "deal": null,
+     "price": 75.25,
+     "normalPrice": 83.64,
+     "note": null
+    },
+    {
+     "product": "Douwe Egberts",
+     "size": null,
+     "deal": "DISCOUNTPRIJS PER ZAK",
+     "price": 8.49,
      "normalPrice": null,
      "note": null
     },
     {
-     "product": "Coolbest fruitdrink",
-     "size": "literpak",
-     "deal": "DISCOUNTPRIJS! PER PAK",
-     "price": 0.79,
+     "product": "Heineken",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 14.22,
      "normalPrice": null,
-     "note": "alle fruitdrink varianten"
+     "note": null
+    },
+    {
+     "product": "Bitburg",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 15.29,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Grolsch",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 13.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Warsteiner",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 13.41,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Amstel",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 12.25,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Jupiler",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 14.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Affligem",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 9.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Bavaria",
+     "size": "25 x 2 stuks",
+     "deal": "25% extra korting",
+     "price": 6.48,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Heineken",
+     "size": null,
+     "deal": "PER BAAL",
+     "price": 9.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Maes Malt & witte selectie",
+     "size": null,
+     "deal": "PER DOOS",
+     "price": 3.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "LU Bastogne koek",
+     "size": "2 PAKKEN",
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "LU Bastogne koek",
+     "size": null,
+     "deal": "PER PAK",
+     "price": 4.89,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Maggi sausen assortiment",
+     "size": "3 pakjes",
+     "deal": "DISCOUNTPRIJS",
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Crema",
+     "size": null,
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": "PER FLES"
+    },
+    {
+     "product": "Bonduelle",
+     "size": null,
+     "deal": "3 BLIJKJES",
+     "price": 2.5,
+     "normalPrice": null,
+     "note": "PER BLIK"
+    },
+    {
+     "product": "Del Monte sappen",
+     "size": null,
+     "deal": null,
+     "price": 1.22,
+     "normalPrice": null,
+     "note": "PER BLIK"
+    },
+    {
+     "product": "Coca-Cola",
+     "size": "4 x 1,5 liter",
+     "deal": null,
+     "price": 7.99,
+     "normalPrice": null,
+     "note": "PER 4-PACK"
+    },
+    {
+     "product": "First Choice Cola",
+     "size": "4 x 1,5 liter",
+     "deal": null,
+     "price": 4.99,
+     "normalPrice": null,
+     "note": "PER 4-PACK"
+    },
+    {
+     "product": "gwoon mild en vol van smaak",
+     "size": null,
+     "deal": "DISCOUNTPRIJS PER ZAK",
+     "price": 1.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Bos witte wijn",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 6.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Bos rosé wijn",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 6.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Bos rode wijn",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 6.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Castilla fles wijn",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lido + Liebl Spumante",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lido + Liebl Spumante Rosato",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Runge d'Oro oppersommelier",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "witte wijn",
+     "size": "750 ml",
+     "deal": "PER FLES",
+     "price": 3.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "rosé wijn",
+     "size": "750 ml",
+     "deal": "PER FLES",
+     "price": 3.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "rode wijn",
+     "size": "750 ml",
+     "deal": "PER FLES",
+     "price": 4.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "witte wijn",
+     "size": "750 ml",
+     "deal": "PER FLES",
+     "price": 4.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Salesi rode wijn",
+     "size": "750 ml",
+     "deal": "PER FLES",
+     "price": 7.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Salesi rode wijn",
+     "size": "750 ml",
+     "deal": "2 FLESSSEN",
+     "price": 7.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Blini regent soep",
+     "size": null,
+     "deal": "PER BLIK",
+     "price": 0.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Melina pittige pastinaak",
+     "size": "250 g",
+     "deal": "PER PAK",
+     "price": 0.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Aarti passislade peertjes",
+     "size": "420 g",
+     "deal": "PER POT",
+     "price": 2.69,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Raak",
+     "size": null,
+     "deal": null,
+     "price": 1.89,
+     "normalPrice": null,
+     "note": "per fles"
+    },
+    {
+     "product": "Côte d'Or",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "per reep"
+    },
+    {
+     "product": "Twix, Mars",
+     "size": "2 zakken",
+     "deal": null,
+     "price": 3.49,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gwoon Kies & Mix",
+     "size": "3 zakken",
+     "deal": null,
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Gwoon",
+     "size": "per bak",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Leffe",
+     "size": "6-pack",
+     "deal": "DISCOUNTPRIJS",
+     "price": 5.99,
+     "normalPrice": null,
+     "note": "CONSUMENTENBOND BEWUST"
+    },
+    {
+     "product": "Clio Party Mix",
+     "size": null,
+     "deal": null,
+     "price": 0.99,
+     "normalPrice": null,
+     "note": "PER ZAK"
+    },
+    {
+     "product": "Duyvis Fritzi",
+     "size": "2 pakken",
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lay's",
+     "size": null,
+     "deal": null,
+     "price": 1.99,
+     "normalPrice": null,
+     "note": "PER BAK"
+    },
+    {
+     "product": "Speciaal Bier",
+     "size": "2 XL flessen",
+     "deal": "EXTRA LANG LAAG",
+     "price": 8.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Robijn Wasverzachter",
+     "size": null,
+     "deal": "DISCOUNTPRIJS PER PES",
+     "price": 4.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Sun",
+     "size": "2 PAKKEN",
+     "deal": null,
+     "price": 5.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Pampers",
+     "size": null,
+     "deal": "DISCOUNTPRIJS",
+     "price": 12.99,
+     "normalPrice": null,
+     "note": "2 PAKKEN"
+    },
+    {
+     "product": "Andalan Shampoo",
+     "size": "2 STUKS",
+     "deal": null,
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Dreft",
+     "size": "2 FLESSEN",
+     "deal": null,
+     "price": 2.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "gwoon® Schoonmaakpapier décor",
+     "size": "40 WASSEN ROLLEN",
+     "deal": "DISCOUNTPRIJS PER PES",
+     "price": 1.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Ariel Wasmiddel XXL FLES",
+     "size": null,
+     "deal": null,
+     "price": 10,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Sanicur bad & douchegel original of sensitive, starlex",
+     "size": null,
+     "deal": "3 FLESKEN",
+     "price": 4,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Wella spray of mousse",
+     "size": "200-400 ml",
+     "deal": "2 STUKS",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Elvive shampoo of conditioner alle varianten",
+     "size": "250m-400 ml",
+     "deal": "3 STUKS",
+     "price": 7,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lenor geurkoster pak 10 gram of waterverfrisser flakon 420 ml",
+     "size": null,
+     "deal": "3 STUKS",
+     "price": 8,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Fleuri vloeistof wasmiddel flauw 500 ml",
+     "size": null,
+     "deal": "3 STUKS",
+     "price": 13,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Dreft 3 in 1 power spray fles",
+     "size": "500 ml",
+     "deal": "2 STUKS",
+     "price": 7.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Dove deo of douchegel alle varianten",
+     "size": "50-400 ml",
+     "deal": "2 STUKS",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Always alle varianten maandverband of inlegkruisjes",
+     "size": null,
+     "deal": "2 STUKS",
+     "price": 7,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lenor pads alle varianten",
+     "size": null,
+     "deal": "2 PAKKEN",
+     "price": 9,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Robijn wasmiddel vloeistof, pods of ballen & krachtop",
+     "size": "10-33 waspeulen",
+     "deal": "2 STUKS",
+     "price": 12,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Dreft platinum vaatwas tabletten pak",
+     "size": "11 stuks",
+     "deal": "PER PAK",
+     "price": 10.22,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Robijn wasverzachter alle varianten, flauw 100-750 ml",
+     "size": null,
+     "deal": "3 STUKS",
+     "price": 6,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Rexona deo bus 150 ml",
+     "size": null,
+     "deal": "2 STUKS",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Libresse alle varianten",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 4,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Modelline die verzorging per fles of fire 750ml of fire",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Omo vloeibaar wasmiddel alle of wit, fles 50g/1000 ml",
+     "size": null,
+     "deal": "2 flessen",
+     "price": 6,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Finish powerballs ultimate all in one tabs",
+     "size": null,
+     "deal": null,
+     "price": 9.99,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Ariel waspowder of pods alle varianten",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 7,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Axe deodorant alle varianten, 150/250 ml",
+     "size": null,
+     "deal": "2 stuks",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Oral-B alle varianten, tube 75 ml",
+     "size": null,
+     "deal": "3 stuks",
+     "price": 6,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Aquafresh tandpasta controle, tube 75 ml",
+     "size": null,
+     "deal": "3 stuks",
+     "price": 2,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Garnier loving blends conditioner, shampoo of hairmask alle varianten",
+     "size": null,
+     "deal": "3 stuks",
+     "price": 5,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Dubro afwasmiddel citroën fles 500 ml",
+     "size": null,
+     "deal": "2 flessen",
+     "price": 2.29,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Tena alle varianten",
+     "size": null,
+     "deal": "2 pakken",
+     "price": 7,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Robijn wasverzachter concentraat of parfumvrij, fles 332 ml",
+     "size": null,
+     "deal": "2 flessen",
+     "price": 7,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Reso wasmiddel color of wit, fles 833 ml",
+     "size": null,
+     "deal": "2 flessen",
+     "price": 7,
+     "normalPrice": null,
+     "note": null
+    },
+    {
+     "product": "Lay's naturel, paprika of cheese onion",
+     "size": "175 gram",
+     "deal": "DISCOUNTPRIJS PER ZAK",
+     "price": 0.89,
+     "normalPrice": null,
+     "note": null
     }
    ]
   }

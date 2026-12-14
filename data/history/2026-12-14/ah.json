@@ -1,0 +1,1244 @@
+{
+ "name": "Albert Heijn",
+ "ok": true,
+ "source": "https://folder.ah.nl/bonus-week-51-2026/",
+ "scraped": "2026-12-14",
+ "validFrom": "2026-12-14",
+ "validUntil": "2026-12-20",
+ "validUntilGuessed": false,
+ "pages": 27,
+ "offers": [
+  {
+   "product": "Alle A-merk lijstjes en -bonbons",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 2.19,
+   "note": null
+  },
+  {
+   "product": "AH Excellent gerookte zalm",
+   "size": "300 gram",
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent gerookte zalm",
+   "size": "300 gram",
+   "deal": "50% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle AH Zaanlander 48+ in plakken van de verpakking",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Calvé en Hellmann's sauzen",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Roerbakgroenten",
+   "size": "400 gram",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "AH Vastkoekende aardappelen",
+   "size": "3 kilo",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Lurpak",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 2.89,
+   "note": null
+  },
+  {
+   "product": "Alle Heks'nkaas 200 gram",
+   "size": "200 gram",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Innocent 80-330 ml",
+   "size": "80-330 ml",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Starbucks ijskoffie gekookt",
+   "size": "220ml",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Campina via literpakken en kwark 500 gram",
+   "size": "500 gram",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Kwekkeboom oven & airfryer snacks",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "Dapperies"
+  },
+  {
+   "product": "Alle Knorr wereldgerechten, Cup-a-Soup, Good snacks & maaltijdmixen",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Samyang",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Alle Fever-Tree 0.5 liter",
+   "size": "0.5 liter",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Café Royal",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 4.49,
+   "note": null
+  },
+  {
+   "product": "Alle illy",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 5.49,
+   "note": null
+  },
+  {
+   "product": "Mijn Bonus Box",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": "Kies elke week 5 persoonlijke Bonusaanbiedingen in de AH app"
+  },
+  {
+   "product": "Alle Pepsi 7UP, Rivella en Sisi 1.5 liter flessen",
+   "size": "1.5L",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 2.79,
+   "note": "De actieprijs blijkbaar van 2.79-3.19"
+  },
+  {
+   "product": "Alle 0.0 Groelsch, Amstel, Bavaria en Warsteiner",
+   "size": "6x 330ml",
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Tempo",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": 1.89,
+   "note": "van 1.89-3.39"
+  },
+  {
+   "product": "Hamsterééééen Meer dan 1000 2e producten gratis",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Perfect Fit en Sheba maaltijdzakjes",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Dreft vaatwascapsules en handafwas",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle A-merk handzeep",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Nestlé pap",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Oral-B tandenborstel en Aquafresh",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle A-merk geurkaarsen, diffusers en -theelichtjes",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Varta niet-oplaadbare batterijen",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Loving Blends en Elvive",
+   "size": null,
+   "deal": "2e gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Tomatenpasta gezeefd",
+   "size": "Pak 500 gram",
+   "deal": null,
+   "price": 0.58,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Tortilla naturel wraps medium",
+   "size": "8 stuks",
+   "deal": null,
+   "price": 0.95,
+   "normalPrice": null,
+   "note": "Altijd laag!"
+  },
+  {
+   "product": "AH Terra kidneybonen",
+   "size": "Blik 400 gram",
+   "deal": null,
+   "price": 0.65,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Terra plantaardig rughahkt",
+   "size": "Pak 200 gram",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Terra plantaardig kipstuges",
+   "size": "Pak 300 gram",
+   "deal": null,
+   "price": 2.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Gemengd gehakt",
+   "size": "Pak 300 gram",
+   "deal": null,
+   "price": 2.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Scharrelkipdijfiletblokjes",
+   "size": "Zak 300 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Groene kiwi's",
+   "size": "bak 1 kilo",
+   "deal": "€1 korting",
+   "price": null,
+   "normalPrice": 4.99,
+   "note": null
+  },
+  {
+   "product": "AH Blauwe bessen",
+   "size": "300 gram",
+   "deal": null,
+   "price": 3.69,
+   "normalPrice": null,
+   "note": "per bak"
+  },
+  {
+   "product": "AH Meloen",
+   "size": null,
+   "deal": "30% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "alleen beschikbaar in de aangegeven weken: 2.09-2.58"
+  },
+  {
+   "product": "AH Avocado",
+   "size": "3 stuks",
+   "deal": "33% korting",
+   "price": 2.99,
+   "normalPrice": 4.47,
+   "note": null
+  },
+  {
+   "product": "AH Mandarijnen",
+   "size": "2 stuks",
+   "deal": "tot wel 30% korting",
+   "price": 3.99,
+   "normalPrice": 5.7,
+   "note": "net 1 kilo en mandarijnen met blad bak 650 gram"
+  },
+  {
+   "product": "AH (Biologisch) Zoete kleine appeltjes",
+   "size": "zak 1 kilo",
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "De actieprijs varieert van 2.24-3.23"
+  },
+  {
+   "product": "AH Snoepgroente tomaat",
+   "size": "500 gram",
+   "deal": "39% korting",
+   "price": 3.99,
+   "normalPrice": 6.58,
+   "note": "2 bakken"
+  },
+  {
+   "product": "Alle AH Gesneden 2- tot 4-persoonsversppakketten",
+   "size": null,
+   "deal": "€1 korting",
+   "price": null,
+   "normalPrice": 5.49,
+   "note": null
+  },
+  {
+   "product": "AH Scharrelkipgehakt naturel",
+   "size": "500 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": 6.49,
+   "note": null
+  },
+  {
+   "product": "Alle AH Spreepepies",
+   "size": null,
+   "deal": "2e halve prijs",
+   "price": null,
+   "normalPrice": null,
+   "note": "alleen van 2.83-7.48"
+  },
+  {
+   "product": "Alle AH Stampotten 2-vaks maaltijden",
+   "size": "500 gram",
+   "deal": null,
+   "price": 3.75,
+   "normalPrice": 4.39,
+   "note": null
+  },
+  {
+   "product": "AH Runderggehakt",
+   "size": "500 gram",
+   "deal": null,
+   "price": 4.49,
+   "normalPrice": 5.29,
+   "note": null
+  },
+  {
+   "product": "Alle Bonduelle 255-400 gram en diepvriesgroenten",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": 3.99,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Bonduelle jonge Veldertjes",
+   "size": null,
+   "deal": "54% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "2 stuks"
+  },
+  {
+   "product": "AH Biologisch flesompoen",
+   "size": null,
+   "deal": "30% korting",
+   "price": null,
+   "normalPrice": 2.09,
+   "note": null
+  },
+  {
+   "product": "Johna",
+   "size": "175 gram",
+   "deal": "51% korting",
+   "price": 3.99,
+   "normalPrice": 4.58,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Almhof Choco",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Chocomel",
+   "size": "240-52.15",
+   "deal": "2+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Pickwick 1-kopsthee 15-20 zakjes",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Blue Band halvarine palmolievrij voordeelpak",
+   "size": "500 gram",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 2.19,
+   "note": "per stuk"
+  },
+  {
+   "product": "Unox ragout",
+   "size": null,
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": 5.98,
+   "note": "2 stuks"
+  },
+  {
+   "product": "AH Excellent feeststol",
+   "size": "500 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": 3.79,
+   "note": null
+  },
+  {
+   "product": "Alle AH Goudse kaas in stukken van de zelfbedieningsafdeling",
+   "size": null,
+   "deal": "3+1 gratis",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle AH Bakkerbrood Les Pains heel",
+   "size": null,
+   "deal": "2 stuks",
+   "price": 3.49,
+   "normalPrice": 5.38,
+   "note": null
+  },
+  {
+   "product": "AH Voorkamstuk van de vleesafdeling",
+   "size": "per 100 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": 3.97,
+   "note": null
+  },
+  {
+   "product": "Alle Danerolles",
+   "size": null,
+   "deal": "2e halve prijs",
+   "price": 2,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle AH Borrelbroden",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": 5.98,
+   "note": "2 stuks"
+  },
+  {
+   "product": "Alle A-merk oliën",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": 8.04,
+   "note": "variëren van 0.84-14.99"
+  },
+  {
+   "product": "Alle AH Hummus, spread & dips en salades van de versafdelinge",
+   "size": null,
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": 10.99,
+   "note": "3 stuks, *Kluv Heintjes"
+  },
+  {
+   "product": "Alle AH Excellent Greenfields carpaccio",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": 4.19,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent luxe ragout",
+   "size": null,
+   "deal": "vanaf",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent mini bladers deepbakjes kerstboom",
+   "size": "Pak 4 stuks",
+   "deal": "2 stuks",
+   "price": 3.29,
+   "normalPrice": 3.98,
+   "note": null
+  },
+  {
+   "product": "AH Excellent mini bladers deepbakjes hamster-vorm",
+   "size": "Pak 6 stuks",
+   "deal": "2 stuks",
+   "price": 3.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent elitesoli getennoas-honing",
+   "size": "Pak 250 gram",
+   "deal": "2 pers.",
+   "price": 3.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent rol petitecaramelle-sarde liem",
+   "size": "Pak 250 gram",
+   "deal": "2 pers.",
+   "price": 3.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent Greenfields carpaccio-bonbon truffel",
+   "size": "Pak 4 stuks",
+   "deal": "2 pers.",
+   "price": 7.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent zahn-amusses",
+   "size": "Schaal 135 gram",
+   "deal": "3-4 pers.",
+   "price": 6.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent zahn en crout",
+   "size": "Pak 250 gram",
+   "deal": "3-4 pers.",
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent gekleurde groenten",
+   "size": "Zak 400 gram",
+   "deal": "2 pers.",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent varkensfilet-rollada naturel",
+   "size": "Ongeveer 570 gram",
+   "deal": "3-4 pers.",
+   "price": 5.99,
+   "normalPrice": 12,
+   "note": null
+  },
+  {
+   "product": "AH Excellent varkensfilet-rollada naturel",
+   "size": "8 pers.",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent haesbaeck met rozemarijn en kaas",
+   "size": "Schaal 650 gram",
+   "deal": "per stuk",
+   "price": 2.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent mini pommes duchesses",
+   "size": "Doos 600 gram",
+   "deal": "per stuk",
+   "price": 3.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent beenham met honing-mosterdasus",
+   "size": "Schaal 1250 gram",
+   "deal": "6 pers.",
+   "price": 14.88,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent roetie",
+   "size": "Bak 350 gram",
+   "deal": "per stuk",
+   "price": 3.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent porchetta-rollada",
+   "size": "Schaal 800 gram",
+   "deal": "8 pers.",
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent haricots verts met spek",
+   "size": "Doos 500 gram",
+   "deal": "per stuk",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent glitterspray",
+   "size": "Pak 4-6 gram",
+   "deal": null,
+   "price": 1.59,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AH Excellent suikerspin goud",
+   "size": "Pak 40 gram",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent winterdorp-ijstaart",
+   "size": "Diepvries Pak 673 gram",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "8 pers."
+  },
+  {
+   "product": "AH Excellent kerstboom-ijstaart goud",
+   "size": "Diepvries Pak 455 gram",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "6 pers."
+  },
+  {
+   "product": "AH Excellent appelstrudel",
+   "size": "Diepvries Pak 600 gram",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "5-6 pers."
+  },
+  {
+   "product": "AH Excellent instant vanille-chocolate dennen-",
+   "size": "Pak 454 gram",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "9 pers."
+  },
+  {
+   "product": "AH Excellent tiramisu specioos",
+   "size": "Pak 300 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent kiwi tiramisu-balletjes",
+   "size": "Pak 8 stuks",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent witte chocolate dennenappels",
+   "size": "Pak 4 stuks",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent chocolate dennen-appels",
+   "size": "Pak 8 stuks",
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent mini-pavlova's",
+   "size": "Pak 100 gram",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent pistocake",
+   "size": "Pak 210 gram",
+   "deal": null,
+   "price": 2.69,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent mini-hoontje kerstmis",
+   "size": "Pak 12 stuks",
+   "deal": null,
+   "price": 3.29,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Alle AH Excellent verse roomkaas spatulzakes",
+   "size": null,
+   "deal": null,
+   "price": 8,
+   "normalPrice": null,
+   "note": "3 stuks"
+  },
+  {
+   "product": "AH Excellent slagroom Bouillabaisse chocolate of karamel",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent kerstransjes-mix",
+   "size": "200 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent amandel-kranjes",
+   "size": "200 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent popcorn",
+   "size": "100 gram",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "vanaf"
+  },
+  {
+   "product": "AH Excellent kerstcrème-koekjes",
+   "size": "175 gram",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent kerst-boomboomkoekhangers",
+   "size": "200 gram",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Robuste chips",
+   "size": "150 gram",
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "vanaf"
+  },
+  {
+   "product": "AH Excellent witts chocolade pretzel",
+   "size": "110 gram",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent gevulde kranjes",
+   "size": "200 gram",
+   "deal": "2 stuks",
+   "price": 6,
+   "normalPrice": 6.58,
+   "note": null
+  },
+  {
+   "product": "AH Excellent kaasfondue Hollands met truffel",
+   "size": null,
+   "deal": null,
+   "price": 6.99,
+   "normalPrice": null,
+   "note": "vanaf"
+  },
+  {
+   "product": "AH Excellent tuxa toast zalmsnijden of extra rijksgoud",
+   "size": "100-110 gram",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent renderenren melkchocolade",
+   "size": "150 gram",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent kerstkransjes",
+   "size": "150 gram",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent mini-alfabroodjes",
+   "size": null,
+   "deal": "3 stuks",
+   "price": 5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Jean Dumont Pouilly-Fumé",
+   "size": "Fles 0.75 liter",
+   "deal": "€4 korting",
+   "price": 12.99,
+   "normalPrice": 16.99,
+   "note": null
+  },
+  {
+   "product": "Cantele Primitivo",
+   "size": "Fles 0.75 liter",
+   "deal": "25% korting",
+   "price": 4.99,
+   "normalPrice": 6.65,
+   "note": null
+  },
+  {
+   "product": "Stellenbosch Chardonnay",
+   "size": "Fles 0.75 liter",
+   "deal": "€2 korting",
+   "price": 5.99,
+   "normalPrice": 7.99,
+   "note": null
+  },
+  {
+   "product": "Antonin Rodet Bourgogne Pinot Noir",
+   "size": "Fles 0.75 liter",
+   "deal": "€2 korting",
+   "price": 9.99,
+   "normalPrice": 11.99,
+   "note": null
+  },
+  {
+   "product": "Sant'Orsola Prosecco Gold",
+   "size": "Fles 0.75 liter",
+   "deal": "€3 korting",
+   "price": 9.99,
+   "normalPrice": 12.99,
+   "note": null
+  },
+  {
+   "product": "The Grapery Vermentino bio",
+   "size": "Fles 0.75 liter",
+   "deal": "€1.50 korting",
+   "price": 5.99,
+   "normalPrice": 7.49,
+   "note": null
+  },
+  {
+   "product": "Ulisse Pecorino Terre d'Abruzzo",
+   "size": "Fles 0.75 liter",
+   "deal": "€2 korting",
+   "price": 7.99,
+   "normalPrice": 9.99,
+   "note": null
+  },
+  {
+   "product": "Castaño Monastrell organic",
+   "size": "Fles 0.75 liter",
+   "deal": "€1 korting",
+   "price": 3.99,
+   "normalPrice": 4.99,
+   "note": null
+  },
+  {
+   "product": "Monte Bota Fora Tejo rood",
+   "size": "Fles 0.75 liter",
+   "deal": "25% korting",
+   "price": 4.99,
+   "normalPrice": 6.65,
+   "note": null
+  },
+  {
+   "product": "Campo Viejo Rioja Reserva",
+   "size": "Fles 0.75 liter",
+   "deal": "€2.50 korting",
+   "price": 7.49,
+   "normalPrice": 9.99,
+   "note": null
+  },
+  {
+   "product": "BK Ovenschalen",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": "Werkplaats in 2 kleuren, Diverse formaten voor kleine en grote gerechten, Bij Ov"
+  },
+  {
+   "product": "AH Excellent taart- en dippotteau omkeersbaar ribbed",
+   "size": null,
+   "deal": null,
+   "price": 11.99,
+   "normalPrice": null,
+   "note": "op=op"
+  },
+  {
+   "product": "Alle AH Excellent dinerkaarsen",
+   "size": "Doos 2 stuks",
+   "deal": "2e halve prijs",
+   "price": null,
+   "normalPrice": null,
+   "note": "Diverse kleuren en vormen, Variëren van 3 73-4 48"
+  },
+  {
+   "product": "AH Excellent champagne coupe ribbed glas",
+   "size": null,
+   "deal": null,
+   "price": 4.49,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent suikerspinmachine",
+   "size": "Inclusief 30 houten stokjes",
+   "deal": null,
+   "price": 18.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "AH Excellent gouden plateautje",
+   "size": null,
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "per stuk"
+  },
+  {
+   "product": "Alle Aviko",
+   "size": null,
+   "deal": null,
+   "price": 2,
+   "normalPrice": null,
+   "note": "halve prijs"
+  },
+  {
+   "product": "Alle Santa Maria",
+   "size": null,
+   "deal": "35% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Alle Croky",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 2.49,
+   "note": "per stuk"
+  },
+  {
+   "product": "Alle Lipton Ice Tea 1,5 liter en 4-packs 250 ml",
+   "size": null,
+   "deal": "2 stuks",
+   "price": 4.99,
+   "normalPrice": 5.98,
+   "note": null
+  },
+  {
+   "product": "Alle Appelsientje 100% oo DubbelDrank litierpakken",
+   "size": null,
+   "deal": "2 stuks",
+   "price": 3.99,
+   "normalPrice": 4.98,
+   "note": null
+  },
+  {
+   "product": "Alle AH Glutenvrij",
+   "size": null,
+   "deal": null,
+   "price": 2,
+   "normalPrice": null,
+   "note": "halve prijs"
+  },
+  {
+   "product": "Alle dierensnacks",
+   "size": null,
+   "deal": null,
+   "price": 2,
+   "normalPrice": null,
+   "note": "halve prijs"
+  },
+  {
+   "product": "Rosewood honden- of kattenspeeltjes",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "vanaf"
+  },
+  {
+   "product": "Alle Lindeman's Bin 0.75 liter***",
+   "size": "0.75 liter",
+   "deal": null,
+   "price": 5.29,
+   "normalPrice": 6.65,
+   "note": null
+  },
+  {
+   "product": "Alle Lindeman's Bin 0.75 liter***",
+   "size": "6 flessen à 0.75 liter",
+   "deal": null,
+   "price": 29.99,
+   "normalPrice": 39.9,
+   "note": null
+  },
+  {
+   "product": "Alle Doritos, Cheetos en Lay's Bugles valuepacks",
+   "size": "2 stuks",
+   "deal": null,
+   "price": 4.49,
+   "normalPrice": 5.98,
+   "note": null
+  },
+  {
+   "product": "Alle La Chouffe of Duvel multipacks*",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": 6.14,
+   "note": "M.u.v. gekoeild"
+  },
+  {
+   "product": "Alle Grolsch, Amstel, Bavaria of Warsteiner multipacks of kratenpakken***",
+   "size": null,
+   "deal": "25% korting",
+   "price": null,
+   "normalPrice": null,
+   "note": "M.u.v. 0,1 en gekoeild"
+  },
+  {
+   "product": "AH Kerst-arrangementen",
+   "size": null,
+   "deal": "€2 korting",
+   "price": null,
+   "normalPrice": 12.99,
+   "note": "verlengde houdbaarheid van €14-19.74"
+  },
+  {
+   "product": "AH Kerstbal-arrangementen",
+   "size": "per stuk",
+   "deal": null,
+   "price": 6.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Roetje 2-gangendiner",
+   "size": null,
+   "deal": "tot 31% korting",
+   "price": 29.5,
+   "normalPrice": 43,
+   "note": "per persoon"
+  },
+  {
+   "product": "SAMKO Kruimelolief",
+   "size": null,
+   "deal": null,
+   "price": 52,
+   "normalPrice": 119,
+   "note": "per stuk"
+  },
+  {
+   "product": "PHILIPS Espressomachine 1200 Series EP1200/00",
+   "size": null,
+   "deal": null,
+   "price": 219,
+   "normalPrice": 329,
+   "note": "per stuk"
+  },
+  {
+   "product": "SAMKO Watertank Power Clean Pro",
+   "size": null,
+   "deal": null,
+   "price": 156,
+   "normalPrice": 249,
+   "note": "per stuk"
+  },
+  {
+   "product": "PHILIPS Dubbele airfryer NA150/00",
+   "size": null,
+   "deal": null,
+   "price": 94,
+   "normalPrice": 149,
+   "note": "per stuk"
+  },
+  {
+   "product": "SAMKO Steelstofzuiger inclusief twee opzetsukken",
+   "size": null,
+   "deal": null,
+   "price": 156,
+   "normalPrice": 249,
+   "note": "per stuk"
+  },
+  {
+   "product": "cloudpillo",
+   "size": "80 x 200 cm",
+   "deal": null,
+   "price": 159,
+   "normalPrice": 245,
+   "note": "€86 lager dan de adviesprijs"
+  },
+  {
+   "product": "cloudpillo",
+   "size": "80 x 200 cm",
+   "deal": null,
+   "price": 437,
+   "normalPrice": 795,
+   "note": "€358 lager dan de adviesprijs"
+  },
+  {
+   "product": "cloudpillo Original hoofdkussen",
+   "size": null,
+   "deal": null,
+   "price": 39,
+   "normalPrice": 89,
+   "note": "€50 lager dan de adviesprijs"
+  },
+  {
+   "product": "cloudpillo Recharge hoofdkussen",
+   "size": null,
+   "deal": null,
+   "price": 43,
+   "normalPrice": 99,
+   "note": "€56 lager dan de adviesprijs"
+  }
+ ]
+}
