@@ -1,0 +1,1004 @@
+{
+ "name": "Aldi",
+ "ok": true,
+ "source": "https://www.aldi.nl/aanbiedingen.html",
+ "scraped": "2026-12-22",
+ "validFrom": null,
+ "validUntil": "2026-12-28",
+ "validUntilGuessed": true,
+ "pages": 26,
+ "offers": [
+  {
+   "product": "Gemarineerde schouderhaas",
+   "size": "4 stuks, 450 g",
+   "deal": "-22%",
+   "price": 3.49,
+   "normalPrice": 4.49,
+   "note": null
+  },
+  {
+   "product": "Black Angus Diamants",
+   "size": "58, 200 g",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Flame roasted zalm",
+   "size": "100 g",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Zalmfilets op huid",
+   "size": "4 stuks, 300 g",
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": 11.7,
+   "note": null
+  },
+  {
+   "product": "Hollandse garnalen",
+   "size": "100 g",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "GOURMET Flame roasted zalm",
+   "size": "100 g",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GOLDEN SEAFOOD Zalmfilets op huid",
+   "size": "2 stuks, 500 g",
+   "deal": null,
+   "price": 7.99,
+   "normalPrice": 11.98,
+   "note": null
+  },
+  {
+   "product": "GOLDEN SEAFOOD Hollandse garnalen",
+   "size": "100 g",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "MY VAY Vegan kip",
+   "size": "3 stuks, 270 g",
+   "deal": "-20%",
+   "price": 1.49,
+   "normalPrice": 2.15,
+   "note": null
+  },
+  {
+   "product": "Mandarijnen",
+   "size": "1 kg",
+   "deal": "-20%",
+   "price": 1.59,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Elstar appels",
+   "size": "1,5 kg",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "DIESER WILDEMAN Stoofperen",
+   "size": "1 kg",
+   "deal": "-20%",
+   "price": 1.59,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "DIETER WILLEMSEN Stoofperen",
+   "size": "1 kg",
+   "deal": "-20%",
+   "price": 1.59,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Blauwe bessen",
+   "size": "150 g",
+   "deal": null,
+   "price": 3.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Granaatappels",
+   "size": "70 g",
+   "deal": "-20%",
+   "price": 1.99,
+   "normalPrice": 2.49,
+   "note": null
+  },
+  {
+   "product": "Galiameloenen",
+   "size": null,
+   "deal": "-15%",
+   "price": 1.69,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Eetrijpe avocado's",
+   "size": null,
+   "deal": "-20%",
+   "price": 1.99,
+   "normalPrice": 2.49,
+   "note": null
+  },
+  {
+   "product": "Mini-cherry-trostomaten",
+   "size": null,
+   "deal": "-20%",
+   "price": 2.39,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Galiameloen",
+   "size": null,
+   "deal": "-15%",
+   "price": 1.69,
+   "normalPrice": 1.99,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Broccoli",
+   "size": "500 g",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": "kg = 1.98"
+  },
+  {
+   "product": "Filet americain",
+   "size": "150 g",
+   "deal": "NU VOOR",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": "kg = 9.93"
+  },
+  {
+   "product": "Provençaalse of pittige kipfilet",
+   "size": "125 g",
+   "deal": "-17%",
+   "price": 1.89,
+   "normalPrice": 2.29,
+   "note": "kg = 15.12"
+  },
+  {
+   "product": "DELFINI Gekookte achterham",
+   "size": "250 g",
+   "deal": "0F=0F",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "kg = 6.76"
+  },
+  {
+   "product": "Filet americain",
+   "size": "150 g",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 7.92,
+   "note": "NU VOOR"
+  },
+  {
+   "product": "Gekookte achterham",
+   "size": "250 g",
+   "deal": "0%-0P",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": "DELFIN"
+  },
+  {
+   "product": "Salami",
+   "size": "80 g",
+   "deal": "0%-0P",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "GUT DREI EICH"
+  },
+  {
+   "product": "Croissant",
+   "size": "5 stuks, 240 g",
+   "deal": "-16%",
+   "price": 1.29,
+   "normalPrice": 1.54,
+   "note": "DAYLICIOUS"
+  },
+  {
+   "product": "Extra vezelrijk volkorenbrood",
+   "size": null,
+   "deal": "-17%",
+   "price": 1.89,
+   "normalPrice": 2.29,
+   "note": "Heel"
+  },
+  {
+   "product": "ASIA GREEN GARDEN Babi pangang",
+   "size": "300 g",
+   "deal": "0P=0P",
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "kg = 1.25"
+  },
+  {
+   "product": "CUCINA Penne of fusilli",
+   "size": "1 kg",
+   "deal": "VANAF",
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "kg = 1.29"
+  },
+  {
+   "product": "Kabanos",
+   "size": "120 g",
+   "deal": "0P=0P",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "kg = 16.58"
+  },
+  {
+   "product": "BIO Biologische fruitpuree 4-pack",
+   "size": "4x100 g",
+   "deal": "0P=0P",
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "kg = 6.23"
+  },
+  {
+   "product": "Product",
+   "size": "1 kg",
+   "deal": null,
+   "price": 1.29,
+   "normalPrice": null,
+   "note": "VANAF"
+  },
+  {
+   "product": "Product",
+   "size": "120 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": 14.58,
+   "note": "OP=OP"
+  },
+  {
+   "product": "4-pack",
+   "size": "4x100 g",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": 4.23,
+   "note": "OP=OP"
+  },
+  {
+   "product": "ALL SEASONS Perzikschijven",
+   "size": "1 = 2.24",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "ASIA GREEN GARDEN Garnalen",
+   "size": "135 g",
+   "deal": null,
+   "price": 2.29,
+   "normalPrice": 16.96,
+   "note": "OP=OP"
+  },
+  {
+   "product": "BISCOTTO OF HEERLIJCK BANKET Koeken",
+   "size": null,
+   "deal": null,
+   "price": 1.69,
+   "normalPrice": 1.99,
+   "note": "TOT -18%"
+  },
+  {
+   "product": "MERBA Bitterkoekjes",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "BISCOTTO Roomboterkrakelingen",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 1.72,
+   "note": "-13%"
+  },
+  {
+   "product": "BISCOTTO OF HEERLIJCK BANKET Koeken",
+   "size": "250-272 g",
+   "deal": "TOT -18%",
+   "price": 1.69,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "MERBA Bitterkoekjes",
+   "size": "200 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "BISCOTTO Roomboterkrakelingen",
+   "size": "per stuk: 200 g",
+   "deal": "-13%",
+   "price": 1.49,
+   "normalPrice": 1.72,
+   "note": null
+  },
+  {
+   "product": "Luxe pralines",
+   "size": "200 g",
+   "deal": "OP=OP",
+   "price": 4.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "SUN SNACKS Hand cookies",
+   "size": "150 g",
+   "deal": "OP=OP",
+   "price": 1.29,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Brasil of",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Brasil of",
+   "size": "10 capsules",
+   "deal": "OP=OP",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "RIVER Ice tea 6-pack",
+   "size": "6x0.5l",
+   "deal": "TOT -15%",
+   "price": 2.99,
+   "normalPrice": 3.56,
+   "note": null
+  },
+  {
+   "product": "GOLDEN POWER Energydrink",
+   "size": "0.5l",
+   "deal": "-31%",
+   "price": 0.89,
+   "normalPrice": 1.29,
+   "note": null
+  },
+  {
+   "product": "SOLO 4-laags toiletpapier",
+   "size": "16 rollen",
+   "deal": "OP=OP",
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "POWER FORCE Wc-blokken 3-pack",
+   "size": "3-pack",
+   "deal": "OP=OP",
+   "price": 2.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UNA Luchtverfrisser",
+   "size": "250 ml",
+   "deal": "OP=OP",
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "SOLO 4-laags toiletpapier",
+   "size": "18 rollen",
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "POWER FORCE Wc-blokken 3-pack",
+   "size": "3-pack",
+   "deal": null,
+   "price": 2.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UNA Luchtverfrisser",
+   "size": "250 ml",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HOME CREATION 3-pack gels",
+   "size": "3-pack",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "LACURA Hydrogel",
+   "size": "50 stuks",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "TRADER JOE'S Muffins",
+   "size": null,
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "ECHTE BOTEN Gezoetengeroomboterbloemen",
+   "size": "500 g",
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UNDOX Soep in zak",
+   "size": "570 ml",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "HAK Spliterwten",
+   "size": "300 g",
+   "deal": null,
+   "price": 1.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROMA Bakken en braden",
+   "size": "250 g/750 ml",
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "UNOX Soep in zak",
+   "size": "570 ml",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": 3.49,
+   "note": null
+  },
+  {
+   "product": "HAK Spliterwten",
+   "size": "500 g",
+   "deal": "OP=OP",
+   "price": 1.19,
+   "normalPrice": 2.28,
+   "note": null
+  },
+  {
+   "product": "CROMA Bakken en braden",
+   "size": "250 g/750 ml",
+   "deal": "VANAF",
+   "price": 1.49,
+   "normalPrice": 1.97,
+   "note": null
+  },
+  {
+   "product": "PEPE Olijfolie",
+   "size": "250 ml",
+   "deal": "OP=OP",
+   "price": 3.19,
+   "normalPrice": 12.78,
+   "note": null
+  },
+  {
+   "product": "CANISUS Appel-kaneel rozijn",
+   "size": "330 g",
+   "deal": "OP=OP",
+   "price": 1.99,
+   "normalPrice": 6.02,
+   "note": null
+  },
+  {
+   "product": "REESE'S Peanut butter bar of dipped peanuts",
+   "size": "10 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "REESE'S Peanut butter cups, sticks of overload",
+   "size": null,
+   "deal": null,
+   "price": 1.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "NESTLÉ 4-pack Rolo of 5-pack Nuts",
+   "size": null,
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "SPORTLIFE Kauwgom",
+   "size": "95-102 g",
+   "deal": "2 VOOR",
+   "price": 4.5,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GEN KI Japanse snack",
+   "size": "75-100 g",
+   "deal": null,
+   "price": 1.19,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GEN KI Japanse snack",
+   "size": "40-75 g",
+   "deal": null,
+   "price": 1.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GEN KI Japanse snack",
+   "size": "101 g",
+   "deal": null,
+   "price": 0.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Pinda's",
+   "size": "225-235 g",
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Limonada",
+   "size": "0.5 l",
+   "deal": null,
+   "price": 2.59,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Vlekverwrijderaar",
+   "size": "250 ml",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Max power afwasmiddel",
+   "size": "420 ml",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Wasperfum",
+   "size": "942 ml",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Product",
+   "size": "750 ml",
+   "deal": null,
+   "price": 3.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Product",
+   "size": "450 ml",
+   "deal": null,
+   "price": 2.49,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Product",
+   "size": "362 ml",
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "REUS Waspoeder wasmiddel",
+   "size": "1.75 kg",
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Product",
+   "size": "680 g",
+   "deal": null,
+   "price": 5.79,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "Product",
+   "size": "700 g",
+   "deal": "TOT -24%",
+   "price": 0.99,
+   "normalPrice": 1.35,
+   "note": null
+  },
+  {
+   "product": "Product",
+   "size": "404 g",
+   "deal": "-33%",
+   "price": 1.99,
+   "normalPrice": 2.99,
+   "note": null
+  },
+  {
+   "product": "Gesneden kastanjechampignons",
+   "size": null,
+   "deal": "-16%",
+   "price": 1.49,
+   "normalPrice": 1.79,
+   "note": null
+  },
+  {
+   "product": "Smeerkaas",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Luxe sap",
+   "size": "1 l",
+   "deal": "-24%",
+   "price": 2.49,
+   "normalPrice": 3.29,
+   "note": null
+  },
+  {
+   "product": "Champignonsaus",
+   "size": "200 ml",
+   "deal": "-27%",
+   "price": 1.29,
+   "normalPrice": 1.79,
+   "note": null
+  },
+  {
+   "product": "Tomatenbasilicumsoep",
+   "size": "570 ml",
+   "deal": "-26%",
+   "price": 1.69,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "GOURMET Luxe sap",
+   "size": "1 L",
+   "deal": "24% korting",
+   "price": 2.49,
+   "normalPrice": 3.29,
+   "note": null
+  },
+  {
+   "product": "GOURMET Champignonsaus",
+   "size": "200 ml",
+   "deal": "37% korting",
+   "price": 1.29,
+   "normalPrice": 1.79,
+   "note": null
+  },
+  {
+   "product": "GOURMET Tomatenbasilicumsoep",
+   "size": "570 ml",
+   "deal": "26% korting",
+   "price": 1.69,
+   "normalPrice": 2.29,
+   "note": null
+  },
+  {
+   "product": "JEAN BÂTON Zwarte truffel",
+   "size": "385 ml",
+   "deal": "OP=OP",
+   "price": 3.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "GOURMET Tapenade",
+   "size": "130 g",
+   "deal": "25% korting",
+   "price": 1.49,
+   "normalPrice": 1.99,
+   "note": null
+  },
+  {
+   "product": "Truffels",
+   "size": "200 g",
+   "deal": "-16%",
+   "price": 2.49,
+   "normalPrice": 2.99,
+   "note": null
+  },
+  {
+   "product": "Schuimrol",
+   "size": null,
+   "deal": "-27%",
+   "price": 3.79,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "IJstaart",
+   "size": null,
+   "deal": "-24%",
+   "price": 1.69,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Specialiteitenbrood",
+   "size": "150 ml",
+   "deal": "-20%",
+   "price": 0.79,
+   "normalPrice": 0.99,
+   "note": null
+  },
+  {
+   "product": "Champagne Brut Veuve Durand, Frankrijk",
+   "size": null,
+   "deal": "-25%",
+   "price": 10.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Prosecco Grande Alberone Rosé, Italië",
+   "size": null,
+   "deal": null,
+   "price": 5.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Sparkling rosé alcoholvrij",
+   "size": null,
+   "deal": null,
+   "price": 3.49,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Champagne Brut Veuve Durand, Frankrijk",
+   "size": "0.75L",
+   "deal": "25% korting",
+   "price": 10.49,
+   "normalPrice": 13.99,
+   "note": null
+  },
+  {
+   "product": "RAVINI Limoncello",
+   "size": "0.7L",
+   "deal": "tot 25% korting",
+   "price": 4.49,
+   "normalPrice": 5.99,
+   "note": null
+  },
+  {
+   "product": "SUBLIMO Servetten",
+   "size": "20 stuks",
+   "deal": null,
+   "price": 0.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "AMBIANO Elektrische",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "CROFTON Aluminium deksel",
+   "size": null,
+   "deal": null,
+   "price": 14.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "HELITTA Easy therm filter koffiezetapparaat",
+   "size": null,
+   "deal": null,
+   "price": 39.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON Keukenccessoire",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CROFTON Aardappelschilmesje",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UP2FASHION Gebreide cardigan",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "CRANE Fleecevest of troyer",
+   "size": null,
+   "deal": null,
+   "price": 12.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UP2FASHION Broek",
+   "size": null,
+   "deal": null,
+   "price": 9.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "BRUNO BANANI Boxershorts",
+   "size": null,
+   "deal": null,
+   "price": 17.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "UP2FASHION Leesbril",
+   "size": null,
+   "deal": null,
+   "price": 1.99,
+   "normalPrice": null,
+   "note": null
+  },
+  {
+   "product": "Badmat",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 9.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Rôtérend warmeluchtverdeler",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 14.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Baff Bombz-badbruisbal",
+   "size": null,
+   "deal": "OP=OP",
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "Per stuk"
+  },
+  {
+   "product": "Baff Bombz-badbruisbal",
+   "size": null,
+   "deal": null,
+   "price": 2.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CASALUX Wandnachtisch-projector",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CASALUX Wandnachtlamp met projector",
+   "size": null,
+   "deal": null,
+   "price": 4.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CASALUX RGB ledvloerlamp",
+   "size": null,
+   "deal": null,
+   "price": 29.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  },
+  {
+   "product": "CASALUX Accu-pendellamp",
+   "size": null,
+   "deal": null,
+   "price": 14.99,
+   "normalPrice": null,
+   "note": "OP=OP"
+  }
+ ]
+}
