@@ -1,10 +1,10 @@
 {
  "format": 1,
- "generated": "2026-12-27T11:21:57.506Z",
+ "generated": "2026-12-28T13:35:21.209Z",
  "shops": {
   "hoogvliet": {
    "name": "Hoogvliet",
-   "ok": true,
+   "ok": false,
    "source": "https://www.hoogvliet.com/aanbiedingen",
    "scraped": "2026-12-22",
    "validFrom": "2026-12-22",
@@ -2934,11 +2934,13 @@
      "normalPrice": null,
      "note": "Alleen in winkel"
     }
-   ]
+   ],
+   "error": "vision API: invalid x-api-key",
+   "failedOn": "2026-12-28"
   },
   "jumbo": {
    "name": "Jumbo",
-   "ok": true,
+   "ok": false,
    "source": "https://www.jumbo.com/aanbiedingen",
    "scraped": "2026-12-22",
    "validFrom": null,
@@ -4812,11 +4814,13 @@
       "licor-43-spritz-lemon-250ml-775625BLK"
      ]
     }
-   ]
+   ],
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.jumbo.com/aanbiedingen\", waiting until \"domcontentloaded\"\n",
+   "failedOn": "2026-12-28"
   },
   "ah": {
    "name": "Albert Heijn",
-   "ok": true,
+   "ok": false,
    "source": "https://folder.ah.nl/bonus-week-52-2026/",
    "scraped": "2026-12-21",
    "validFrom": "2026-12-21",
@@ -7191,11 +7195,13 @@
      "normalPrice": null,
      "note": "Private Lease, vanaf per maand"
     }
-   ]
+   ],
+   "error": "vision API: invalid x-api-key",
+   "failedOn": "2026-12-28"
   },
   "aldi": {
    "name": "Aldi",
-   "ok": true,
+   "ok": false,
    "source": "https://www.aldi.nl/aanbiedingen.html",
    "scraped": "2026-12-26",
    "validFrom": null,
@@ -8131,11 +8137,13 @@
      "normalPrice": null,
      "note": "OP=OP"
     }
-   ]
+   ],
+   "error": "vision API: invalid x-api-key",
+   "failedOn": "2026-12-28"
   },
   "nettorama": {
    "name": "Nettorama",
-   "ok": true,
+   "ok": false,
    "source": "https://www.nettorama.nl/actiefolder",
    "scraped": "2026-12-21",
    "validFrom": "2026-12-21",
@@ -9335,7 +9343,9 @@
      "normalPrice": null,
      "note": "per stuk"
     }
-   ]
+   ],
+   "error": "vision API: invalid x-api-key",
+   "failedOn": "2026-12-28"
   }
  }
 }
