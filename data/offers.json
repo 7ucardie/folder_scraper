@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-29T12:57:23.132Z",
+ "generated": "2026-12-30T12:09:06.781Z",
  "shops": {
   "hoogvliet": {
    "name": "Hoogvliet",
@@ -2936,7 +2936,7 @@
     }
    ],
    "error": "vision API: invalid x-api-key",
-   "failedOn": "2026-12-29"
+   "failedOn": "2026-12-30"
   },
   "jumbo": {
    "name": "Jumbo",
@@ -4815,8 +4815,8 @@
      ]
     }
    ],
-   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.jumbo.com/aanbiedingen\", waiting until \"domcontentloaded\"\n",
-   "failedOn": "2026-12-29"
+   "error": "vision API: invalid x-api-key",
+   "failedOn": "2026-12-30"
   },
   "ah": {
    "name": "Albert Heijn",
@@ -7197,7 +7197,7 @@
     }
    ],
    "error": "vision API: invalid x-api-key",
-   "failedOn": "2026-12-29"
+   "failedOn": "2026-12-30"
   },
   "aldi": {
    "name": "Aldi",
@@ -8139,7 +8139,7 @@
     }
    ],
    "error": "vision API: invalid x-api-key",
-   "failedOn": "2026-12-29"
+   "failedOn": "2026-12-30"
   },
   "nettorama": {
    "name": "Nettorama",
@@ -9345,7 +9345,7 @@
     }
    ],
    "error": "vision API: invalid x-api-key",
-   "failedOn": "2026-12-29"
+   "failedOn": "2026-12-30"
   }
  }
 }
